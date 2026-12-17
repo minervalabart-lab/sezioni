@@ -265,7 +265,18 @@
     if (lab.dataset.done === name) return;
     lab.dataset.done = name; lab.dataset.sec = name;
     lab.innerHTML = '<span class="mz-dot" style="background:' + c + (o && o !== "transparent" ? ";box-shadow:0 0 0 1.5px " + o : "") + '"></span>';
-    lab.appendChild(document.createTextNode(name)); lab.style.color = ink; lab.classList.add("mz-seclab");
+    var cur = document.createElement("span"); cur.className = "mz-cur"; cur.textContent = name;
+    lab.appendChild(cur); lab.style.color = ink; lab.classList.add("mz-seclab");
+    /* le altre sezioni della stessa porta, più piccole e cliccabili */
+    var lang = IT() ? "it" : "en", sib = document.createElement("span"); sib.className = "mz-sib";
+    if (gate) [].forEach.call(gate.querySelectorAll(".mla-mn-panel > ul > li > a"), function (x) {
+      if (x === a || x.getAttribute("href") === a.getAttribute("href")) return;
+      var n = x.querySelector("[data-mla-en]"), l = document.createElement("a");
+      l.href = x.getAttribute("href"); if (x.target) { l.target = x.target; l.rel = "noopener"; }
+      l.textContent = n ? n.getAttribute("data-mla-" + lang) : x.textContent.trim();
+      sib.appendChild(l);
+    });
+    if (sib.children.length) lab.appendChild(sib);
   }
   new MutationObserver(function () { var l = document.getElementById("showcaseLabel"); if (l && !l.querySelector(".mz-dot")) l.dataset.done = ""; sectionLabel(); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"], childList: true, subtree: true, characterData: false });
