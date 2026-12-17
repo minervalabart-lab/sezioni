@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><base target="_top"/><title>History · The ages | MinervaLab Art</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&amp;display=swap" referrerpolicy="no-referrer" rel="stylesheet"/><style>:root{--paper:#FFFEF7;--cream:#F7F1E5;--cream2:#EFE5D2;--sand:#E6D6BB;--ink:#2a2320;--ink2:#54463c;--navy:#2C4A6B;--navy2:#1d3350;--terra:#C17A5A;--acc:#A35A3A;--gold:#B08A45;--line:rgba(44,74,107,.16);--pf:Titillium Web,Arial,Helvetica,sans-serif;--cg:Titillium Web,Arial,Helvetica,sans-serif;--orn-w:290px;--orn-gap:30px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--cream);color:var(--ink)}
+body{font-family:var(--cg);font-size:21px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-feature-settings:"liga" 1,"kern" 1}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:rgba(193,122,90,.55);text-underline-offset:3px}
+a:hover{color:var(--acc)}
+p{margin:0 0 14px}
+em{font-style:italic}
+.kicker{font-family:var(--pf);font-size:12.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--acc);margin:0 0 12px;display:flex;align-items:center;gap:12px}
+.kicker:before{content:"";width:34px;height:1px;background:currentColor;opacity:.7}
+.kicker.c{justify-content:center}.kicker.c:after{content:"";width:34px;height:1px;background:currentColor;opacity:.7}
+.tt{margin:0 0 18px;line-height:1.05;font-weight:700}
+.tt .m{display:block;font-family:var(--pf);font-weight:700;text-transform:uppercase;letter-spacing:.045em;color:var(--ink);font-size:clamp(30px,4vw,54px)}
+.tt .s{display:block;font-family:var(--cg);font-style:italic;font-weight:600;letter-spacing:.005em;text-transform:none;color:var(--navy);font-size:clamp(21px,2.3vw,31px);line-height:1.2;margin-top:.32em}
+.tt .s .a{color:var(--terra);font-weight:600}
+.tt .s .b{color:var(--navy);font-weight:700}
+.tt.c{text-align:center}
+.rule{width:70px;height:2px;background:linear-gradient(90deg,var(--terra),var(--navy));margin:0 0 22px}
+.tt.c + .rule{margin-left:auto;margin-right:auto}
+.dc::first-letter{font-family:var(--pf);font-weight:700;font-size:78px;line-height:.8;float:left;padding:8px 12px 0 0;color:var(--terra)}
+.dc.b::first-letter{color:var(--navy)}
+.src{font-size:15.5px;line-height:1.45;color:var(--acc);font-style:italic;margin:10px 0 0}
+.src b{font-style:normal;font-family:var(--pf);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-right:6px}
+.cap{font-size:15px;line-height:1.4;color:var(--ink2);padding:8px 2px 0}
+.cap i{color:var(--acc)}
+.sc{font-variant-caps:all-small-caps;letter-spacing:.08em}
+/* sezioni */
+.sec{padding:64px 0 56px;position:relative}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.shell{position:relative}
+/* la colonna centrale è un container: i layout interni seguono la SUA larghezza, non quella della finestra (con gli ornamenti è 620-890 px) */
+.main{container-type:inline-size;container-name:main;min-width:0}
+/* ornamenti: nascosti sotto 1180; grandi nei gutter da 1180 in su (media query sul viewport dell'embed) */
+.orn{display:none;pointer-events:none}
+.orn-in{width:var(--orn-w)}
+.orn-in img{
+  width:100%;height:auto;display:block;background:transparent;border:0;padding:0;
+  mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 10%,#000 90%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 5%,#000 95%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 10%,#000 90%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 5%,#000 95%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect;
+  filter:drop-shadow(0 10px 18px rgba(44,74,107,.10));
+}
+@media(min-width:1180px){
+  :root{--orn-w:230px;--orn-gap:30px}
+  .shell:has(> .orn:not([hidden])){
+    display:grid;
+    grid-template-columns:var(--orn-w) minmax(0,1fr) var(--orn-w);
+    gap:0 var(--orn-gap);
+    max-width:1360px;margin:0 auto;padding:0 18px;
+  }
+  .shell > .orn:not([hidden]){display:block;position:relative;align-self:start;min-height:0}
+  .shell:has(> .orn:not([hidden])) .wrap{padding:0}
+  .shell:has(> .orn:not([hidden])) .main{min-width:0}
+}
+@media(min-width:1280px){
+  :root{--orn-w:250px;--orn-gap:30px}
+  .shell:has(> .orn:not([hidden])){max-width:1420px}
+  .shell > .orn:not([hidden]){min-height:460px}
+}
+@media(min-width:1400px){
+  :root{--orn-w:290px;--orn-gap:30px}
+  .shell:has(> .orn:not([hidden])){
+    grid-template-columns:var(--orn-w) minmax(0,1fr) var(--orn-w);
+    max-width:1560px;padding:0 16px;
+  }
+  .shell > .orn:not([hidden]){min-height:520px}
+}
+/* bottoni e link */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--pf);font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#fff;background:var(--navy);padding:14px 22px;text-decoration:none;border-radius:2px;transition:background .2s}
+.btn:hover{background:var(--acc);color:#fff}
+.btn.t{background:var(--terra)}.btn.t:hover{background:var(--navy)}
+.btn.o{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.btn.o:hover{background:var(--navy);color:#fff}
+.soon{opacity:.75;cursor:default;pointer-events:none}
+.soon:after{content:"presto online";font-family:var(--cg);font-style:italic;text-transform:none;letter-spacing:0;font-size:14px;margin-left:6px;opacity:.9}
+.chip{display:inline-block;font-family:var(--pf);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border:1px solid var(--line);color:var(--navy);text-decoration:none;background:rgba(255,254,247,.7);border-radius:20px;white-space:nowrap}
+a.chip:hover{border-color:var(--terra);color:var(--acc)}
+@media(max-width:820px){body{font-size:19.5px}.sec{padding:46px 0 40px}.wrap{padding:0 18px}.dc::first-letter{font-size:62px}}
+
+/* documentari a tutta larghezza (fuori dalla colonna con gli ornamenti): box video grandi, 2 per riga */
+.docs-g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important}
+.docs .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
+.docs .mini{grid-template-columns:1fr;gap:10px;padding:10px 10px 14px}
+.docs .mini b{font-size:19px}
+.docs .mini span{font-size:15.5px}
+.docs .mini .th:after{margin:-20px 0 0 -14px;border-left-width:30px;border-top-width:20px;border-bottom-width:20px}
+.docs-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.docs-itin{margin-top:40px}
+.docs-itin-h{margin:0 0 22px}
+.docs-itin-h .tt{margin-bottom:0}
+.docs-itin-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.docs-itin .feat{margin:0}
+@media(max-width:1000px){.docs-g{grid-template-columns:1fr!important}.docs-itin-g{grid-template-columns:1fr}}
+@media(max-width:560px){.docs .list{grid-template-columns:1fr}.docs .mini{grid-template-columns:130px 1fr}}
+
+.docs{background:radial-gradient(120% 140% at 20% 0%,#6b2f2c 0%,#4a1f22 55%,#3a1a1d 100%);color:#F6EBDD;position:relative}
+.docs:before,.docs:after{content:"";position:absolute;left:0;right:0;height:16px;background:repeating-linear-gradient(90deg,transparent 0 14px,rgba(246,235,221,.22) 14px 30px);background-size:30px 8px;background-repeat:repeat-x;background-position:0 4px}
+.docs:before{top:0}.docs:after{bottom:0}
+.docs .kicker{color:#E8B89A}
+.docs .tt .m{color:#FFF6E8}.docs .tt .s{color:#d9e3ee}.docs .tt .s .a{color:#E8B89A}.docs .tt .s .b{color:#fff}
+.docs-h{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:40px;align-items:end;margin-bottom:26px}
+.docs-h p{font-size:19px;color:#ecdccb;margin:0}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.legend span{font-family:var(--pf);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border:1px solid rgba(246,235,221,.35);border-radius:20px;color:#f6ebdd}
+.docs-g{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px}
+.feat{background:#2b1416;border:1px solid rgba(232,184,154,.35);box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.player{position:relative;aspect-ratio:16/9;background:#140a0b;overflow:hidden}
+.player img{width:100%;height:100%;object-fit:contain;opacity:.92}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;padding:0}
+.play i{width:84px;height:84px;border-radius:50%;background:rgba(255,246,232,.94);box-shadow:0 8px 26px rgba(0,0,0,.45);position:relative;transition:transform .2s}
+.play i:after{content:"";position:absolute;left:34px;top:26px;border-left:24px solid #6b2f2c;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.play:hover i{transform:scale(1.07)}
+.badge{position:absolute;left:14px;top:14px;font-family:var(--pf);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;background:#C17A5A;color:#fff;padding:5px 10px}
+.dur{position:absolute;right:12px;bottom:12px;background:rgba(20,10,11,.8);color:#fff;font-family:var(--pf);font-size:12px;padding:4px 9px;letter-spacing:.08em}
+.feat-t{padding:20px 24px 22px}
+.feat-t .ep{font-family:var(--pf);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#E8B89A}
+.feat-t h3{font-family:var(--pf);font-weight:500;font-size:30px;line-height:1.15;margin:6px 0 8px;color:#FFF6E8}
+.feat-t p{font-size:18.5px;color:#ecdccb;margin:0 0 8px}
+.feat-t .srcv{font-size:15px;font-style:italic;color:#d9c4ad}
+.feat-t .srcv a{color:#E8B89A}
+.list{display:flex;flex-direction:column;gap:14px}
+.mini{display:grid;grid-template-columns:170px 1fr;gap:14px;background:rgba(43,20,22,.7);border:1px solid rgba(246,235,221,.18);padding:10px;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:border-color .2s,background .2s}
+.mini:hover,.mini.on{border-color:#E8B89A;background:rgba(80,35,35,.85)}
+.mini .th{position:relative;aspect-ratio:16/9;overflow:hidden}
+.mini .th img{width:100%;height:100%;object-fit:contain}
+.mini .th:after{content:"";position:absolute;left:50%;top:50%;margin:-14px 0 0 -10px;border-left:22px solid rgba(255,246,232,.95);border-top:14px solid transparent;border-bottom:14px solid transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.mini b{display:block;font-family:var(--pf);font-weight:500;font-size:17.5px;line-height:1.2;color:#FFF6E8;margin:2px 0 4px}
+.mini span{display:block;font-size:15px;line-height:1.35;color:#e5d2bf}
+.mini em{display:block;font-style:normal;font-family:var(--pf);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#E8B89A}
+.docs-f{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px;padding-top:16px;border-top:1px solid rgba(246,235,221,.2)}
+.docs-f p{margin:0;font-size:14.5px;color:#d9c4ad;max-width:760px;line-height:1.45}
+.docs-f .btn{background:#E8B89A;color:#3a1a1d}
+/* epoche */
+.ep-sec{background:var(--paper)}
+.ep-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:40px;align-items:end;margin-bottom:24px}
+.ep-h p{margin:0;font-size:19.5px;color:var(--ink2)}
+.ruler{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8px 0 0;padding-top:16px}
+.ruler:before{content:"";position:absolute;left:0;right:0;top:34px;height:2px;background:linear-gradient(90deg,var(--navy),var(--terra),var(--navy))}
+.node{position:relative;background:none;border:0;cursor:pointer;text-align:center;padding:0 6px 14px;font:inherit;color:var(--ink)}
+.node i{display:block;width:22px;height:22px;margin:7px auto 12px;border-radius:50%;background:var(--paper);border:2px solid var(--navy);transition:all .2s;position:relative;z-index:1}
+.node b{display:block;font-family:var(--pf);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;line-height:1.3;color:var(--navy2)}
+.node span{display:block;font-size:15.5px;font-style:italic;color:var(--acc);margin-top:3px}
+.node:hover i{background:#f3dccd}
+.node.on i{background:var(--terra);border-color:var(--terra);box-shadow:0 0 0 6px rgba(193,122,90,.18)}
+.node.on b{color:var(--acc)}
+.panel{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:38px;background:var(--cream);border:1px solid var(--line);border-top:4px solid var(--navy);padding:30px 32px 28px;margin-top:6px}
+.js .panel{display:none}.js .panel.on{display:grid}
+.panel + .panel{margin-top:18px}.js .panel + .panel{margin-top:6px}
+.panel figure{margin:0}
+.panel figure img{width:100%;aspect-ratio:56/22;object-fit:contain;box-shadow:0 10px 26px rgba(42,35,32,.18)}
+.pd{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.pd li{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:16.5px;line-height:1.35}
+.pd b{font-family:var(--pf);color:var(--terra);font-size:15px}
+.panel h3{margin:0 0 12px;line-height:1.1}
+.panel h3 .m{font-family:var(--pf);text-transform:uppercase;letter-spacing:.05em;font-size:30px;color:var(--ink);display:block}
+.panel h3 .s{font-family:var(--cg);font-style:italic;font-weight:500;font-size:22px;color:var(--navy);display:block;margin-top:6px}
+.panel h3 .s .a{color:var(--terra);font-weight:600}
+.panel p{font-size:19.5px}
+.panel .kicker,.docs .kicker{font-size:12.5px;white-space:nowrap}
+.panel .src{font-size:15.5px}
+.reads{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.reads a{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--terra);padding:9px 12px;font-size:16.5px;line-height:1.3;color:var(--ink)}
+.reads a:hover{border-color:var(--navy);border-left-color:var(--navy)}
+.reads a em{display:block;font-style:normal;font-family:var(--pf);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:2px}
+.reads-t{font-family:var(--pf);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--navy);margin:18px 0 0}
+.signori{margin:16px 0 4px}
+.sg{display:flex;height:34px;border-radius:2px;overflow:hidden;border:1px solid var(--line)}
+.sg span{display:flex;align-items:center;justify-content:center;font-family:var(--pf);font-size:11px;letter-spacing:.06em;color:#fff;white-space:nowrap;overflow:hidden;padding:0 4px}
+.sg-y{display:flex;justify-content:space-between;font-size:13.5px;color:var(--acc);margin-top:4px;font-family:var(--pf)}
+/* pannello epoca: immagine a tutta larghezza in alto, date in un riquadro a destra con il testo che gli scorre accanto */
+.panel{grid-template-columns:1fr!important;gap:22px}
+.panel .pfig img{aspect-ratio:56/20}
+.ptx .pd{float:right;width:min(42%,300px);margin:4px 0 16px 28px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--terra);padding:4px 14px}
+.ptx .pd li:last-child{border-bottom:0}
+.ptx .pd li{grid-template-columns:84px 1fr}
+.ptx .signori,.ptx .reads,.ptx .reads-t{clear:both}
+@container main (max-width:900px){.ep-h{grid-template-columns:1fr;gap:14px}.panel{padding:24px 24px 22px}}
+@container main (max-width:560px){.ptx .pd{float:none;width:auto;margin:10px 0 14px}.reads{grid-template-columns:1fr}}
+@media(max-width:1000px){.docs-h,.ep-h{grid-template-columns:1fr;gap:14px}.docs-g{grid-template-columns:1fr}.panel{grid-template-columns:1fr;gap:20px}}
+@media(max-width:820px){
+ .ruler{display:flex;overflow-x:auto;gap:4px;scroll-snap-type:x mandatory;padding-bottom:4px;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.node{flex:0 0 150px;scroll-snap-align:start}
+ .panel{padding:22px 18px}.reads{grid-template-columns:1fr}.feat-t h3{font-size:24px}.mini{grid-template-columns:130px 1fr}
+ .sg span{font-size:0}
+}
+</style>
+
+</head><body><div class="shell no-orn"><div class="main"><section class="sec ep-sec" id="epoche"><div class="wrap">
+<div class="ep-h"><div><p class="kicker">The navigator</p><h2 class="tt"><span class="m">The ages</span><span class="s">six ages, from the lagoon of <span class="a">Classe</span> to the city of <span class="b">today</span></span></h2><aside class="reason" id="domanda-epoche">
+<p class="rk">A question to take with you</p>
+<p>Who decides where one age ends and another begins: round centuries, or the facts that change the landscape, the alliances and the way people live?</p>
+</aside></div>
+<p>Choose an age on the timeline: for each one, a synthesis with the sources, the dates to remember and the articles, series and dossiers on the site that tell it.</p></div>
+<div class="ruler" role="tablist"><button aria-selected="true" class="node on" data-t="ep-antichita" role="tab" type="button"><i></i><b>Antiquity</b><span>fino al 402</span></button><button aria-selected="false" class="node" data-t="ep-tardoantica" role="tab" type="button"><i></i><b>Tardoantica ed esarcale</b><span>402 – 751</span></button><button aria-selected="false" class="node" data-t="ep-medioevo" role="tab" type="button"><i></i><b>Middle Ages</b><span>VIII – XV sec.</span></button><button aria-selected="false" class="node" data-t="ep-estense" role="tab" type="button"><i></i><b>Este Ferrara</b><span>1441 – 1598</span></button><button aria-selected="false" class="node" data-t="ep-moderna" role="tab" type="button"><i></i><b>Early modern period</b><span>1598 – 1860</span></button><button aria-selected="false" class="node" data-t="ep-contemporanea" role="tab" type="button"><i></i><b>Contemporary period</b><span>1860–today</span></button></div><div class="panel on" id="ep-antichita" role="tabpanel">
+<figure class="pfig"><img alt="Mosaic of the port of Classe with the walls, the towers and the ships at anchor" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ravenna,_sant%27apollinare_nuovo,_il_porto_di_classe_(inizio_del_VI_secolo).jpg" height="722" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ravenna,_sant%27apollinare_nuovo,_il_porto_di_classe_(inizio_del_VI_secolo).jpg?width=2000" width="2000"/><figcaption class="cap">The port of Classe, with the walls and the ships at anchor: mosaic of Sant'Apollinare Nuovo, beginning of the sixth century.</figcaption></figure>
+<div class="ptx"><p class="kicker">fino al 402</p><h3><span class="m">Antiquity and Roman Ravenna</span><span class="s">the city of the <span class="a">marshes</span> and the fleet of Classe</span></h3><ul class="pd"><li><b>VI–III a.C.</b><span>Spina, Etruscan emporium of the Delta</span></li><li><b>89 a.C.</b><span>Ravenna municipio romano</span></li><li><b>49 a.C.</b><span>Caesar moves towards the Rubicon</span></li><li><b>43 d.C.</b><span>Claudius’s walls and the Porta Aurea</span></li></ul><p class="dc">The ancients did not know for certain who had founded Ravenna: Strabo reports a Thessalian tradition; modern research looks to the Umbrians and probably the Etruscans, and archaeology documents a pile-dwelling settlement of the fifth–fourth century BC. When Adria and Spina, the Etruscan city of the Delta, declined, Ravenna took their place as the emporium of a coast with no other ports.</p><p>A Roman municipium from 89 BC, it was Caesar’s point of departure towards the Rubicon in 49 BC. Augustus established at Classe the base of the fleet destined for the eastern Mediterranean, linked to the Po by the Fossa Augusta; under Claudius, in AD 43, the city was given new walls and the gate later called Aurea.</p><p class="src"><b>Sources</b>Strabo, Geography V 1, 7 and V 1, 11; Treccani, “Ravenna”; Dante, Paradiso VI 61–63; RavennAntica, Ancient Port of Classe.</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a href="/ravenna"><em>Dossier</em>Ravenna, the city on the water</a><a href="/archeologia"><em>Archaeology</em>Spina and the Po Delta</a></div></div></div><div class="panel" id="ep-tardoantica" role="tabpanel">
+<figure class="pfig"><img alt="Detail of the mosaic of Theodora in San Vitale: the diadem and the pearls" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Meister_von_San_Vitale_in_Ravenna_008.jpg" height="2000" src="https://commons.wikimedia.org/wiki/Special:FilePath/Meister_von_San_Vitale_in_Ravenna_008.jpg?width=2000" width="1541"/><figcaption class="cap">The empress Theodora in the panel of San Vitale, c. 547.</figcaption></figure>
+<div class="ptx"><p class="kicker">402 – 751</p><h3><span class="m">Ravenna tardoantica ed esarcale</span><span class="s">three courts in a century and a half: <span class="a">Roma</span>, the Goths, <span class="a">Bisanzio</span></span></h3><ul class="pd"><li><b>402</b><span>capitale dell'Impero d'Occidente</span></li><li><b>493</b><span>capital of the Ostrogothic kingdom</span></li><li><b>547 · 549</b><span>San Vitale e Sant'Apollinare in Classe</span></li><li><b>751</b><span>fine dell'Esarcato</span></li></ul><p class="dc">In 402 Honorius moved the court to Ravenna; from 425 Galla Placidia governed in the name of Valentinian III, and the city’s bishop obtained metropolitan rights. In 476 the city passed to Odoacer, in 493 to Theodoric, who had the palace, the palatine church and his own mausoleum built there.</p><p>In 540 Belisarius took it for Justinian: from then on it was the centre of Byzantine government in Italy and, from the end of the sixth century, the seat of the exarch. Bishop Maximian consecrated San Vitale in 547 and Sant'Apollinare in Classe in 549. In 751 it was taken by the Lombards of Aistulf; in 756 Pepin’s Franks gave it to the Church of Rome.</p><p class="src"><b>Sources</b>Treccani, «Ravenna», «Galla Placidia», «Teodorico», «Giustiniano»; DBI, «Massimiano, santo» (Pilara 2008).</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a data-ep="ravenna-esarcale-1" href="https://minervalabart.com/ravenna#ravenna-esarcale-1"><em>Serie · ep. 1</em>Capital of an Italy in fragments</a><a data-ep="ravenna-esarcale-2" href="https://minervalabart.com/ravenna#ravenna-esarcale-2"><em>Serie · ep. 2</em>Autocephaly</a><a data-ep="ravenna-esarcale-3" href="https://minervalabart.com/ravenna#ravenna-esarcale-3"><em>Series · ep. 3</em>Society and the end of the exarchate</a><a href="/ravenna"><em>Dossier</em>The eight UNESCO monuments</a></div></div></div><div class="panel" id="ep-medioevo" role="tabpanel">
+<figure class="pfig"><img alt="The small neoclassical temple that holds Dante’s tomb in Ravenna" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ravenna,_tomba_di_Dante_(03).jpg" height="1333" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ravenna,_tomba_di_Dante_(03).jpg?width=2000" width="2000"/><figcaption class="cap">Dante’s tomb in Ravenna, in the neoclassical building by Camillo Morigia (1780).</figcaption></figure>
+<div class="ptx"><p class="kicker">VIII – XV sec.</p><h3><span class="m">Middle Ages</span><span class="s">arcivescovi, comuni e signori: i <span class="a">da Polenta</span> e i primi <span class="a">Este</span></span></h3><ul class="pd"><li><b>1184</b><span>the Este inherit at Ferrara</span></li><li><b>1264</b><span>Obizzo II lord of Ferrara</span></li><li><b>1275</b><span>the da Polenta lords of Ravenna</span></li><li><b>1321</b><span>Dante’s death in Ravenna</span></li><li><b>1438</b><span>the council at Ferrara</span></li></ul><p class="dc">In Ravenna the archbishops governed in practice, defending the autonomy of their Church from Rome; between the tenth and eleventh centuries two reformers were born there, Romuald, founder of the Camaldolese, and Peter Damian. From 1275 the city had the da Polenta as its lords: at the court of Guido Novello Dante spent his last years and died there in the night between 13 and 14 September 1321.</p><p>In Ferrara the Este built their legitimacy in stages: a civic inheritance (1184), an appointment by the people, with Obizzo II as lord in 1264, the vicariate of the Holy See in 1332. In 1391 the university was born; in 1438 Niccolò III hosted the council of union between the Churches.</p><p class="src"><b>Sources</b>Enciclopedia Dantesca, “Ravenna”; Treccani, “Ravenna”, “Este”, “Ferrara”; DBI, “Alighieri, Dante”, “Niccolò III d'Este”.</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a href="/letteratura"><em>Literature</em>Dante and letters</a><a href="/ravenna"><em>Dossier</em>Ravenna in the Middle Ages</a><a href="/accadde-oggi"><em>Calendario</em>On this day</a></div></div></div><div class="panel" id="ep-estense" role="tabpanel">
+<figure class="pfig"><img alt="Bronze medal with the profile of Leonello d'Este" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Pisanello,_Leonello_d%27Este,_1407-1450,_Marquess_of_Ferrara_1441_(obverse),_c._1443,_NGA_44326.jpg" height="1965" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pisanello,_Leonello_d%27Este,_1407-1450,_Marquess_of_Ferrara_1441_(obverse),_c._1443,_NGA_44326.jpg?width=2000" width="2000"/><figcaption class="cap">Pisanello, medal of Leonello d'Este, around 1443. National Gallery of Art, Washington.</figcaption></figure>
+<div class="ptx"><p class="kicker">1441 – 1598</p><h3><span class="m">Este Ferrara</span><span class="s">da <span class="a">Leonello</span> alla <span class="a">devoluzione</span></span></h3><ul class="pd"><li><b>1442</b><span>Leonello reopens the Studio</span></li><li><b>1471</b><span>Borso duke of Ferrara</span></li><li><b>1492</b><span>inizia l'Addizione Erculea</span></li><li><b>1512</b><span>Alfonso I at Ravenna with the French</span></li><li><b>1598</b><span>the devolution</span></li></ul><p class="dc">A pupil of Guarino da Verona, Leonello (lord from 1441) reopened the Studio with the decree of 17 January 1442. Borso, his successor from 1450, was duke of Modena and Reggio by grant of Frederick III (1452) and duke of Ferrara by investiture of Paul II, in Rome, on 14 April 1471. Ercole I made music a court institution and from 1492 doubled the city with the Addizione.</p><p>Alfonso I, duke from 1505, destroyed the Venetian fleet at Polesella (1509) and stayed with France; from 1534 Ercole II had to hold together vassalage to the pope and the emperor and the French party gathered around his wife, Renée of France. With the death of Alfonso II (1597) the legitimate line died out: in 1598 the duchy returned to the Church and Cesare d'Este moved the capital to Modena.</p><div aria-label="Lords and dukes of Ferrara, 1441–1598" class="signori"><div class="sg"><span style="flex:9;background:#2C4A6B" title="Leonello 1441-1450">Leonello</span><span style="flex:21;background:#C17A5A" title="Borso 1450-1471">Borso</span><span style="flex:34;background:#1d3350" title="Ercole I 1471-1505">Ercole I</span><span style="flex:29;background:#A35A3A" title="Alfonso I 1505-1534">Alfonso I</span><span style="flex:25;background:#3d6187" title="Ercole II 1534-1559">Ercole II</span><span style="flex:38;background:#8c4a30" title="Alfonso II 1559-1597">Alfonso II</span><span style="flex:1;background:#B08A45" title="1598"></span></div><div class="sg-y"><span>1441</span><span>1471</span><span>1505</span><span>1534</span><span>1559</span><span>1598</span></div></div><p class="src"><b>Sources</b>DBI, “Leonello d'Este”, “Borso d'Este”, “Ercole I d'Este”; E. Belligni, “Renée of France”; Treccani, “Ferrara”.</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a href="/leonello"><em>Ritratto</em>Leonello d'Este, humanist prince</a><a href="/novembre"><em>Dossier</em>Ferrara 1441, the month of Leonello</a><a data-ep="bibbia-borso-1" href="https://minervalabart.com/arte#bibbia-borso-1"><em>Serie · Arte</em>The Bible of Borso d'Este</a><a data-ep="musica-ercole-1" href="https://minervalabart.com/musica#musica-ercole-1"><em>Serie · Musica</em>The chapel of Ercole I</a><a data-ep="rossetti-addizione-1" href="https://minervalabart.com/geografia#rossetti-addizione-1"><em>Serie · Geografia</em>Rossetti e l'Addizione Erculea</a><a data-ep="este-francia-1" href="https://minervalabart.com/storia#este-francia-1"><em>Serie · Storia</em>The Este and France</a></div></div></div><div class="panel" id="ep-moderna" role="tabpanel">
+<figure class="pfig"><img alt="Engraving with the perspective plan of Ferrara closed by its walls, around 1600" height="922" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ferrara-1600.jpg?width=2000" width="1200"/><figcaption class="cap">Plan of Ferrara around 1600, shortly after the devolution to the Papal State.</figcaption></figure>
+<div class="ptx"><p class="kicker">1598 – 1860</p><h3><span class="m">Early modern period</span><span class="s">two cities of the <span class="a">Papal States</span></span></h3><ul class="pd"><li><b>1598</b><span>Ferrara to the Papal State</span></li><li><b>1599-1604</b><span>the cutting at Porto Viro</span></li><li><b>1737-1780</b><span>the Canale Corsini</span></li><li><b>1797</b><span>Department of the Rubicon</span></li><li><b>1860</b><span>annexation of Ravenna</span></li></ul><p class="dc">After the devolution Ferrara entered the Papal State; the library and most of the court registers followed the Este to Modena. With the cutting of the Po at Porto Viro (1599–1604) the ports of Ferrara went into crisis, and the decline of the delta region lasted more than a century.</p><p>Ravenna had been papal since 1509; the Biblioteca Classense was born there on the initiative of the Camaldolese abbot Pietro Canneti, between 1737 and 1780 the Canale Corsini was opened, and in 1780 Camillo Morigia rebuilt Dante’s tomb. A Department of the Rubicon in the Napoleonic years, then papal once more, the city knew the Carboneria, which Lord Byron frequented in 1820–21; on 18 March 1860 its annexation to the Kingdom of Sardinia was ratified.</p><p class="src"><b>Sources</b>Treccani, “Ferrara”, “Ravenna”; Byron and Risorgimento Museums; sources of the MinervaLab Art series.</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a href="/geografia"><em>Geography</em>The maps of Ferrara through the centuries</a><a href="/ravenna"><em>Dossier</em>Venezia e i papi</a><a data-ep="este-francia-3" href="https://minervalabart.com/storia#este-francia-3"><em>Series · ep. 3</em>1554 and Ippolito II</a></div></div></div><div class="panel" id="ep-contemporanea" role="tabpanel">
+<figure class="pfig"><img alt="The long corso Ercole I d'Este in Ferrara, lined with palaces" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Corso_Ercole_I_d%27Este_Ferrara.jpg" height="2000" src="https://commons.wikimedia.org/wiki/Special:FilePath/Corso_Ercole_I_d%27Este_Ferrara.jpg?width=2000" width="1333"/><figcaption class="cap">Ferrara, corso Ercole I d'Este, l'asse dell'Addizione riconosciuto dall'UNESCO.</figcaption></figure>
+<div class="ptx"><p class="kicker">1860–today</p><h3><span class="m">Contemporary period</span><span class="s">la <span class="a">memory</span> diventa patrimonio</span></h3><ul class="pd"><li><b>1923</b><span>the Bible of Borso returns to Italy</span></li><li><b>1944</b><span>liberation of Ravenna</span></li><li><b>1995 · 1999</b><span>Ferrara and the Delta, UNESCO</span></li><li><b>1996</b><span>Ravenna, UNESCO</span></li></ul><p class="dc">On 1 May 1923 Giovanni Treccani bought the Bible of Borso in Paris, when it risked leaving Europe, and on 3 November he gave it to the State. Ravenna was liberated on 4 December 1944 by a coordinated action between Arrigo Boldrini’s 28th Garibaldi Brigade and the 5th Canadian Division; after the war the discovery of methane transformed the port.</p><p>Ferrara has been a UNESCO World Heritage Site since 1995, with the extension to the Po Delta in 1999; the eight Early Christian monuments of Ravenna since 1996. Since November 2024 Palazzo Guiccioli has housed the Byron Museum and the Museum of the Risorgimento.</p><p class="src"><b>Sources</b>DBI, “Treccani degli Alfieri, Giovanni” (2019); Storia e Memoria di Bologna, “The Liberation of Ravenna”; UNESCO, sites 733 and 788; Byron and Risorgimento Museums.</p>
+<p class="reads-t">Read it on MinervaLab Art</p><div class="reads"><a data-ep="bibbia-borso-3" href="https://minervalabart.com/arte#bibbia-borso-3"><em>Series · ep. 3</em>The journey and Treccani’s gift</a><a data-ep="rossetti-addizione-3" href="https://minervalabart.com/geografia#rossetti-addizione-3"><em>Series · ep. 3</em>Da Zevi all'UNESCO</a><a href="/ravenna"><em>Dossier</em>The contemporary city</a></div></div></div>
+</div></section></div></div><script>
+(function(){
+  var W=window,P=null,F=null;
+  try{ if(W.parent!==W && W.parent.document && W.frameElement){P=W.parent;F=W.frameElement} }catch(e){P=null}
+  W.ML={P:P,F:F};
+  if(!P)return;
+  try{
+    F.setAttribute('data-ml-embed','1');
+    F.setAttribute('scrolling','no');
+    /* solo se la sezione contiene SOLO questo blocco: lo allarghiamo e togliamo altezze fisse (non tocca le altre sezioni) */
+    var sec=F.closest('section');
+    if(sec && sec.querySelectorAll('.layout-element').length===1 && sec.querySelectorAll('iframe').length===1){
+      sec.setAttribute('data-ml-sec','1');
+      var PD=P.document;
+      if(!PD.getElementById('ml-embed-css2')){
+        var st=PD.createElement('style');st.id='ml-embed-css2';
+        st.textContent=[
+         '[data-ml-sec]{padding:0!important;min-height:0!important;height:auto!important}',
+         '[data-ml-sec]>.block-layout{display:block!important;width:100%!important;max-width:none!important;min-height:0!important;height:auto!important;padding:0!important;margin:0!important}',
+         '[data-ml-sec] .layout-element{display:block!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;transform:none!important}',
+         '[data-ml-sec] .grid-embed{width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important}',
+         'iframe[data-ml-embed]{display:block!important;width:100%!important;max-width:none!important;border:0!important;margin:0!important;overflow:hidden!important}'
+        ].join('\n');
+        PD.head.appendChild(st);
+      }
+    }
+  }catch(e){}
+  var last=0;
+  function fit(){
+    var b=document.body; if(!b)return;
+    var h=Math.ceil(b.getBoundingClientRect().height);
+    if(h>50 && Math.abs(h-last)>1){last=h;F.style.setProperty('height',h+'px','important');F.setAttribute('height',h)}
+  }
+  W.ML.fit=fit;
+  W.ML.scrollTo=function(el){try{var r=el.getBoundingClientRect(),fr=F.getBoundingClientRect();P.scrollTo({top:P.scrollY+fr.top+r.top-90,behavior:'smooth'})}catch(e){}};
+  function ready(){fit(); if(W.ResizeObserver){new ResizeObserver(fit).observe(document.body)} W.addEventListener('load',fit); P.addEventListener('resize',fit); setTimeout(fit,400); setTimeout(fit,1500)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+})();
+
+(function(){
+  var M=window.ML||{},P=M.P;
+  if(!P)return;
+  function frameOf(id){
+    var fr=P.document.querySelectorAll('iframe');
+    for(var i=0;i<fr.length;i++){try{var d=fr[i].contentDocument;if(d&&d.getElementById(id))return fr[i];}catch(e){}}
+    return null;
+  }
+  function go(id){
+    var f=frameOf(id);if(!f)return false;
+    var d=f.contentDocument,el=d.getElementById(id),y=f.getBoundingClientRect().top+(P.pageYOffset||0);
+    if(el&&el!==d.querySelector('.ml'))y+=el.getBoundingClientRect().top;
+    try{P.scrollTo({top:Math.max(0,y-90),behavior:'smooth'})}catch(e){P.scrollTo(0,Math.max(0,y-90))}
+    try{P.history.replaceState(null,'','#'+id)}catch(e){}
+    return true;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[data-ep]'):null;if(!a)return;
+    try{
+      var u=new URL(a.href),here=P.location;
+      if(u.host===here.host&&u.pathname.replace(/\/+$/,'')===here.pathname.replace(/\/+$/,'')&&go(a.getAttribute('data-ep')))e.preventDefault();
+    }catch(x){}
+  });
+  try{
+    var h=decodeURIComponent((P.location.hash||'').slice(1));
+    if(h&&document.getElementById(h)){setTimeout(function(){go(h)},700);setTimeout(function(){go(h)},2000);}
+  }catch(e){}
+})();
+
+(function(){document.documentElement.classList.add('js');
+ var ns=[].slice.call(document.querySelectorAll('.node')),ps=[].slice.call(document.querySelectorAll('.panel'));
+ ns.forEach(function(n){n.addEventListener('click',function(){var t=n.getAttribute('data-t');
+  ns.forEach(function(x){var on=x===n;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false')});
+  ps.forEach(function(p){p.classList.toggle('on',p.id===t)}); if(window.ML&&ML.fit)setTimeout(ML.fit,30);});});
+})();
+</script>
+
+
+</body></html>

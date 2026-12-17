@@ -1,0 +1,72 @@
+/* MinervaLab Art — Reader «rivista» (17/12/2026) */
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap");
+.mla-reader-overlay.mag{background:#e9e4da}
+.mla-reader-overlay.mag .mla-rd-article{max-width:none;padding:14px 10px 10px}
+.mz{position:relative}
+.mz-stage{display:flex;align-items:center;justify-content:center;gap:10px}
+.mz-spread{display:flex;gap:6px;justify-content:center;filter:drop-shadow(0 10px 22px rgba(40,30,20,.22))}
+.mz-spread.mz-in-r{animation:mzR .38s ease}.mz-spread.mz-in-l{animation:mzL .38s ease}
+@keyframes mzR{from{opacity:.25;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes mzL{from{opacity:.25;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.mz-nav{flex:none;width:44px;height:64px;border:1px solid #cfc4b0;background:#faf6ee;color:#3a2e24;font-size:28px;border-radius:4px;cursor:pointer}
+.mz-nav:disabled{opacity:.3;cursor:default}.mz-nav:focus-visible{outline:2px solid #9A3D21}
+.mz-pg{position:relative;background:#fffdf8;color:#1e1a17;display:flex;flex-direction:column;padding:4.2% 6% 3.2%;font-family:"EB Garamond",Georgia,serif;line-height:1.42;overflow:hidden;box-sizing:border-box}
+.mz-pg.even{background:linear-gradient(90deg,#fffdf8 92%,#f1ebdf)}.mz-pg.odd{background:linear-gradient(270deg,#fffdf8 92%,#f1ebdf)}
+.mz-blank{background:#f6f1e7}
+.mz-rh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #1e1a17;padding-bottom:4px;margin-bottom:12px;font-family:Cabin,system-ui,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#4a3f35}
+.mz-rh b{font-family:"EB Garamond",Georgia,serif;font-size:15px;letter-spacing:.04em;color:#9A3D21}.mz-rh i{text-transform:none;letter-spacing:0;font-style:italic}
+.mz-in{flex:1;display:flex;flex-direction:column;min-height:0}
+.mz-open{margin-bottom:12px}
+.mz-k{font-family:Cabin,system-ui,sans-serif;font-size:.68em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9A3D21;margin:0 0 4px}
+.mz-t{font-family:"EB Garamond",Georgia,serif;font-weight:600;font-size:2.05em;line-height:1.04;margin:0 0 6px;color:#1a1612}
+.mz-l{font-style:italic;font-size:1.02em;line-height:1.3;margin:0 0 10px;color:#3a2e24}
+.mz-row{display:flex;gap:8px;margin:0 0 4px}
+.mz-row figure{margin:0;display:flex;flex-direction:column;min-width:0}
+.mz-row img{flex:1;min-height:0;width:100%;object-fit:cover;display:block;cursor:zoom-in}
+.mz-row figcaption,.mz-fig figcaption{font-family:Cabin,system-ui,sans-serif;font-size:9.5px;line-height:1.25;color:#6b5e52;padding-top:3px;max-height:2.6em;overflow:hidden}
+.mz-cols{flex:1;min-height:0;column-gap:1.6em;column-rule:1px solid #e3dccf;column-fill:auto;overflow:hidden;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.mz-cols p{margin:0;text-indent:1.2em}
+.mz-cols h3+p,.mz-cols .mz-drop,.mz-cols .mz-cont,.mz-cols figure+p{text-indent:0}
+.mz-cols .mz-split{text-align-last:justify}
+.mz-cols h3{font-family:"EB Garamond",Georgia,serif;font-size:1.18em;font-weight:600;margin:.7em 0 .25em;color:#9A3D21;break-after:avoid;text-align:left}
+.mz-drop::first-letter{float:left;font-size:3.6em;line-height:.82;padding:.06em .08em 0 0;color:#9A3D21;font-weight:600}
+.mz-fig{margin:.5em 0 .7em;break-inside:avoid;text-align:center}
+.mz-fig img{max-width:100%;display:inline-block;cursor:zoom-in}
+.mz-pf{display:flex;justify-content:space-between;border-top:1px solid #d8cfbf;padding-top:4px;margin-top:8px;font-family:Cabin,system-ui,sans-serif;font-size:10px;color:#6b5e52}
+.mz-pg.even .mz-pf{flex-direction:row}.mz-pg.odd .mz-pf{flex-direction:row-reverse}
+.mz-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1200px;margin:12px auto 0;padding:0 6px;font-size:13px;color:#3a2e24}
+.mz-ttl{font-weight:600}.mz-cnt{font-weight:400;color:#6b5e52}
+.mz-tools{display:flex;gap:10px;align-items:center}
+.mz-num{width:4.2em;padding:4px 6px;font-size:16px;border:1px solid #cfc4b0;border-radius:3px}
+.mz-fs{border:1px solid #1e1a17;background:#fff;padding:6px 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.mz-wait{text-align:center;color:#6b5e52;padding:40px}
+.mla-reader-overlay:fullscreen{overflow:auto}
+@media(max-width:700px){.mz-nav{position:absolute;top:40%;z-index:2;width:34px;height:48px;opacity:.85}.mz-prev{left:0}.mz-next{right:0}.mz-pg{padding:5% 5% 4%}}
+@media (prefers-reduced-motion:reduce){.mz-spread.mz-in-r,.mz-spread.mz-in-l{animation:none}}
+/* pulsante Leggi accanto ad Ascolta */
+.rd-read{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--sec,#7a2e2e);background:var(--sec,#7a2e2e);color:#f7f1e6;border-radius:999px;padding:5px 12px 5px 9px;font:600 12px/1 "Cabin",sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;vertical-align:middle;margin-left:6px;flex:none}
+.rd-head .rd-read{margin-top:10px}.rd-read .rd-ic{font-size:12px;letter-spacing:0}.rd-read:hover{filter:brightness(1.12)}.rd-read:focus-visible{outline:2px solid #c9a25e;outline-offset:2px}
+.mz-cols p.mz-verse{white-space:pre-line;text-align:left;text-indent:0;margin:0 0 .7em;hyphens:manual}
+
+/* ascolto: Read e Listen sulla riga dell’occhiello, player chiuso a riposo (17/12 17:41) */
+.pod-box.poem-pod{margin-top:4px;margin-bottom:22px}
+.pod-box.poem-pod[hidden]{display:none!important}
+.art-kick.has-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.kick-tools{display:inline-flex;align-items:center;gap:6px;flex:none;text-transform:none;letter-spacing:0}
+.kick-tools .rd-read,.kick-tools .rd-btn{margin:0}
+.rd-read.ph{display:none!important}
+
+/* pagina mostrata dentro il Builder: niente secondo menu né secondo footer (17/12) */
+html.mla-embed .mla-mn-top,html.mla-embed .mla-mn-burger,html.mla-embed .mla-mn-panel,html.mla-embed .mla-mn-all{display:none!important}
+html.mla-embed footer.mla-ft{display:none!important}
+
+/* colonna laterale «da rivista» (18/12) */
+.art-aside.mz-flow{position:relative;display:block;padding-top:0;padding-bottom:0}
+.art-aside.mz-flow > .side-box{position:absolute;left:0;right:clamp(12px,1.6vw,28px);top:0;margin:0}
+.art-body.mz-wide figure.in-testo.mz-moved{display:none}
+.art-body:not(.mz-wide) ~ .art-aside .mz-from-text{display:none}
+.art-aside .side-hl{border-left:3px solid var(--sec,#8A3A1E);padding:2px 0 2px 14px}
+.art-aside .side-hl blockquote{margin:0;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:19px;line-height:1.38;color:var(--ink,#1E1A17);background:linear-gradient(transparent 62%,rgba(201,162,94,.28) 62%);display:inline}
+.art-aside .side-hl figcaption{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sec,#8A3A1E);margin-top:8px}
+.art-aside .mz-from-text img{max-height:260px;cursor:zoom-in}
+.art-aside .mz-from-text figcaption span{display:block;font-size:11.5px;opacity:.7}

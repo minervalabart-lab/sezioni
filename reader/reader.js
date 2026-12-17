@@ -13,8 +13,8 @@
 
   /* moduli 17/12: Reader «rivista» + lente comune */
   (function () {
-    var v = "?v=1752";
-    [["link", "reader/rivista.css"], ["link", "reader/lente.css"], ["script", "reader/lente.js"], ["script", "reader/rivista.js"], ["script", "reader/ascolto.js"]].forEach(function (m) {
+    var v = "?v=1845";
+    [["link", "reader/rivista.css"], ["link", "reader/lente.css"], ["script", "reader/lente.js"], ["script", "reader/rivista.js"], ["script", "reader/ascolto.js"], ["script", "reader/margini.js"]].forEach(function (m) {
       if (document.querySelector('[data-mla-mod="' + m[1] + '"]')) return;
       var e = document.createElement(m[0]); e.setAttribute("data-mla-mod", m[1]);
       if (m[0] === "link") { e.rel = "stylesheet"; e.href = BASE_PREFIX + m[1] + v; } else { e.src = BASE_PREFIX + m[1] + v; e.defer = true; }

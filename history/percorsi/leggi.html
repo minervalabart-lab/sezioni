@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script data-mla-shim>(function(){function mk(){var m={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null},get length(){return Object.keys(m).length}}}["localStorage","sessionStorage"].forEach(function(n){try{var s=window[n];s.getItem("__mla")}catch(e){try{Object.defineProperty(window,n,{value:mk(),configurable:true})}catch(_){}}})})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ravenna and the Este · History · MinervaLab Art</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../reader/lente.css">
+<style>
+:root{--sec:#8A3A1E;--ink:#1E1A17;--bg:#F7F2E8;--hair:#d8cfbf}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Cabin,system-ui,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:#1E1A17;color:#f6f3ed}
+.bar a,.bar button{color:#f6f3ed;font:600 13px/1 Cabin,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);border-radius:999px;padding:7px 12px;cursor:pointer;min-height:32px;display:inline-flex;align-items:center}
+.bar a:hover,.bar button:hover{background:rgba(255,255,255,.16)}
+.bar .t{flex:1;min-width:180px;font-size:14px;font-weight:600;letter-spacing:.02em;opacity:.95}
+.bar .t small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#e3b98a;margin-bottom:2px}
+.bar .lg button[aria-pressed=true]{background:#f6f3ed;color:#1E1A17}
+.bar .pn{display:flex;gap:6px}
+iframe{display:block;width:100%;border:0;min-height:80vh;background:var(--bg)}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1100px;margin:0 auto;padding:22px 16px 40px;border-top:1px solid var(--hair)}
+.foot a{color:var(--sec);font-weight:600;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.bar a:focus-visible,.bar button:focus-visible,.foot a:focus-visible{outline:2px solid #e3b98a;outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar" role="navigation" aria-label="Ravenna and the Este">
+  <a id="back" href="../../viewer/index.html?chapter=ravenna-este">← History</a>
+  <div class="t"><small id="k">Ravenna and the Este</small><span id="ttl"></span></div>
+  <span class="pn"><a id="prev" href="#" aria-label="Previous">‹</a><a id="next" href="#" aria-label="Next">›</a></span>
+  <span class="lg"><button type="button" data-l="en">ENG</button> <button type="button" data-l="it">ITA</button></span>
+</div>
+<iframe id="doc" title=""></iframe>
+<div class="foot"><a id="prev2" href="#"></a><a id="next2" href="#"></a></div>
+<script src="../../reader/lente.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var n = q.get("n") || "01";
+  var lang = q.get("lang") || (function () { try { return localStorage.getItem("mla_lang") || ""; } catch (e) { return ""; } })() || "en";
+  if (lang !== "it") lang = "en";
+  var fr = document.getElementById("doc"), L = null, keys = [];
+  function url(k, l) { return "leggi.html?n=" + k + "&lang=" + l; }
+  function paint() {
+    var it = L[n]; if (!it) { n = keys[0]; it = L[n]; }
+    var i = keys.indexOf(n), p = keys[i - 1], x = keys[i + 1];
+    document.documentElement.lang = lang;
+    document.getElementById("ttl").textContent = it[lang];
+    document.getElementById("k").textContent = lang === "it" ? "Ravenna e gli Este" : "Ravenna and the Este";
+    document.title = it[lang] + " · History · MinervaLab Art";
+    fr.title = it[lang];
+    document.getElementById("back").textContent = lang === "it" ? "← Storia" : "← History";
+    [["prev", p, "‹"], ["next", x, "›"]].forEach(function (a) {
+      var e = document.getElementById(a[0]); e.style.visibility = a[1] ? "visible" : "hidden";
+      if (a[1]) { e.href = url(a[1], lang); e.title = L[a[1]][lang]; }
+    });
+    var e2 = document.getElementById("prev2"), e3 = document.getElementById("next2");
+    e2.textContent = p ? "‹ " + L[p][lang] : ""; e2.href = p ? url(p, lang) : "#";
+    e3.textContent = x ? L[x][lang] + " ›" : ""; e3.href = x ? url(x, lang) : "#";
+    [].forEach.call(document.querySelectorAll("[data-l]"), function (b) { b.setAttribute("aria-pressed", b.dataset.l === lang ? "true" : "false"); });
+    fr.src = lang + "/" + it.file;
+  }
+  function fit() {
+    try {
+      var d = fr.contentDocument; if (!d || !d.body) return;
+      var h = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+      if (h > 50) fr.style.height = h + "px";
+    } catch (e) {}
+  }
+  fr.addEventListener("load", function () {
+    fit(); var k = 0, t = setInterval(function () { fit(); if (++k > 20) clearInterval(t); }, 500);
+    try {
+      var d = fr.contentDocument;
+      new ResizeObserver(fit).observe(d.body);
+      d.addEventListener("click", function (ev) {
+        var im = ev.target.closest && ev.target.closest("img");
+        if (!im || ev.target.closest("a") || !window.MLALente) return;
+        var all = [].slice.call(d.querySelectorAll("img")).filter(function (m) { return m.naturalWidth > 200; });
+        if (all.indexOf(im) < 0) return;
+        ev.preventDefault();
+        window.MLALente.open(all.map(function (m) { var f = m.closest("figure"), c = f && f.querySelector("figcaption"); return { src: m.currentSrc || m.src, cap: c ? c.textContent.trim() : (m.alt || "") }; }), all.indexOf(im));
+      }, true);
+    } catch (e) {}
+    window.scrollTo(0, 0);
+  });
+  [].forEach.call(document.querySelectorAll("[data-l]"), function (b) {
+    b.addEventListener("click", function () { lang = b.dataset.l; try { localStorage.setItem("mla_lang", lang); } catch (e) {} history.replaceState(null, "", url(n, lang)); paint(); });
+  });
+  fetch("elenco.json").then(function (r) { return r.json(); }).then(function (j) { L = j; keys = Object.keys(j).sort(); paint(); });
+})();
+</script>
+</body>
+</html>

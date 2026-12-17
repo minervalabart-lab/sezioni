@@ -492,7 +492,7 @@
 
     var figHtml = art.image
       ? '<figure class="art-fig"><div class="frame"><img src="' + esc(resolveAsset(art.image)) + '" alt="' + esc(title) + '"><span class="minilogo" aria-hidden="true">ART</span></div>' +
-        (art.image_caption ? "<figcaption>" + esc(art.image_caption) + "</figcaption>" : "") + "</figure>"
+        ((state.lang === "it" ? (art.image_caption_it || art.image_caption) : art.image_caption) ? "<figcaption>" + esc(state.lang === "it" ? (art.image_caption_it || art.image_caption) : art.image_caption) + "</figcaption>" : "") + "</figure>"
       : "";
 
     var podHtml = "";
@@ -558,7 +558,7 @@
 
     document.getElementById("viewMain").innerHTML =
       '<article class="article-wrap">' +
-      '  <p class="art-kick">' + esc(art.kicker) + "</p>" +
+      '  <p class="art-kick">' + esc(state.lang === "it" ? (art.kicker_it || art.kicker) : art.kicker) + "</p>" +
       '  <h1 class="art-title">' + esc(title) + "</h1>" +
       (lead ? '  <p class="art-lead">' + esc(lead) + "</p>" : "") +
       figHtml +
@@ -582,13 +582,14 @@
     if (!boxes.length) return "";
     return '<aside class="art-aside" aria-label="Related images and notes">' + boxes.map(function (b) {
       if (b.type === "quote") {
-        return '<figure class="side-box side-quote"><blockquote>' + esc(b.text) + "</blockquote>" + (b.author ? "<figcaption>" + esc(b.author) + "</figcaption>" : "") + "</figure>";
+        return '<figure class="side-box side-quote"><blockquote>' + esc(b.text) + "</blockquote>" + (b.author ? "<figcaption>" + esc(state.lang === "it" && /^From this article/i.test(b.author) ? b.author.replace(/^From this article/i, "Dall\u2019articolo") : b.author) + "</figcaption>" : "") + "</figure>";
       }
       if (b.type === "bio") {
         return '<div class="side-box side-bio"><p class="side-k">Biography</p><p class="side-name">' + esc(b.name) + (b.dates ? ' <span>' + esc(b.dates) + "</span>" : "") + '</p><p class="side-text">' + esc(b.text) + "</p>" + (b.href ? '<a href="' + esc(b.href) + '">Read the article →</a>' : "") + "</div>";
       }
-      var inner = '<img src="' + esc(resolveAsset(b.img)) + '" alt="' + esc(b.caption) + '" loading="lazy">' +
-        "<figcaption><b>" + esc(b.caption) + "</b>" + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption>";
+      var cap = state.lang === "it" ? (b.caption_it || b.caption) : b.caption;
+      var inner = '<img src="' + esc(resolveAsset(b.img)) + '" alt="' + esc(cap) + '" loading="lazy">' +
+        "<figcaption><b>" + esc(cap) + "</b>" + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption>";
       return '<figure class="side-box">' + (b.href ? '<a href="' + esc(b.href) + '">' + inner + "</a>" : inner) + "</figure>";
     }).join("") + "</aside>";
   }
