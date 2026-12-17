@@ -47,3 +47,11 @@
 .rd-read{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--sec,#7a2e2e);background:var(--sec,#7a2e2e);color:#f7f1e6;border-radius:999px;padding:5px 12px 5px 9px;font:600 12px/1 "Cabin",sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;vertical-align:middle;margin-left:6px;flex:none}
 .rd-head .rd-read{margin-top:10px}.rd-read .rd-ic{font-size:12px;letter-spacing:0}.rd-read:hover{filter:brightness(1.12)}.rd-read:focus-visible{outline:2px solid #c9a25e;outline-offset:2px}
 .mz-cols p.mz-verse{white-space:pre-line;text-align:left;text-indent:0;margin:0 0 .7em;hyphens:manual}
+
+/* ascolto: Read e Listen sulla riga dell’occhiello, player chiuso a riposo (17/12 17:41) */
+.pod-box.poem-pod{margin-top:4px;margin-bottom:22px}
+.pod-box.poem-pod[hidden]{display:none!important}
+.art-kick.has-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.kick-tools{display:inline-flex;align-items:center;gap:6px;flex:none;text-transform:none;letter-spacing:0}
+.kick-tools .rd-read,.kick-tools .rd-btn{margin:0}
+.rd-read.ph{display:none!important}

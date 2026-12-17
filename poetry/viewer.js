@@ -103,7 +103,7 @@
   function resolveAsset(rel) {
     if (!rel) return "";
     if (/^https?:\/\//.test(rel)) return rel;
-    if (rel.startsWith("riferimenti/")) return "../../" + rel;
+    if (rel.startsWith("riferimenti/")) return "../" + rel;
     if (rel.startsWith("audio/")) return "../" + rel;
     return "../" + rel;
   }
@@ -303,7 +303,7 @@
         var ttl = state.lang === "it" ? (a.title_it || a.title) : a.title;
         var abs = state.lang === "it" ? (a.abstract_it || a.abstract) : a.abstract;
         var fig = a.image
-          ? '<figure><img src="' + esc(resolveAsset(a.image)) + '" alt="' + esc(ttl) + '" loading="lazy"><span class="minilogo" aria-hidden="true">POETRY</span></figure>'
+          ? '<figure><img src="' + esc(resolveAsset(a.image)) + '" alt="' + esc(ttl) + '" loading="lazy"></figure><span class="minilogo" aria-hidden="true">POETRY</span>'
           : "";
         var audTag = a.audio && a.audio.en ? '<span class="audio-tag">♪ ' + esc(t("audioAvail")) + "</span>" : "";
         return (
@@ -492,7 +492,7 @@
 
     var figCap = state.lang === "it" ? (art.image_caption_it || art.image_caption) : art.image_caption;
     var figHtml = art.image
-      ? '<figure class="art-fig"><div class="frame"><img src="' + esc(resolveAsset(art.image)) + '" alt="' + esc(title) + '"><span class="minilogo" aria-hidden="true">POETRY</span></div>' +
+      ? '<figure class="art-fig"><div class="frame"><img src="' + esc(resolveAsset(art.image)) + '" alt="' + esc(title) + '"></div><span class="minilogo" aria-hidden="true">POETRY</span>' +
         (figCap ? "<figcaption>" + esc(figCap) + "</figcaption>" : "") + "</figure>"
       : "";
 

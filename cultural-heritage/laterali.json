@@ -7,7 +7,7 @@
     },
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i29.webp",
+      "img": "../riferimenti/history_landing_v2/img/i29.webp",
       "caption": "Palazzo Schifanoia, Ferrara",
       "credit": "Public domain · MinervaLab Art archive"
     },
@@ -20,7 +20,7 @@
   "where-to-see-este-ferrara": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i28.webp",
+      "img": "../riferimenti/history_landing_v2/img/i28.webp",
       "caption": "Historical plan of Ferrara, c. 1600",
       "credit": "Public domain · MinervaLab Art archive"
     },
@@ -38,7 +38,7 @@
   "palazzo-schifanoia-ferrara": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i33.webp",
+      "img": "../riferimenti/history_landing_v2/img/i33.webp",
       "caption": "Castello Estense, Ferrara",
       "credit": "Public domain · MinervaLab Art archive"
     },
@@ -51,7 +51,7 @@
   "heritage-of-words-and-sound": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i37.webp",
+      "img": "../riferimenti/history_landing_v2/img/i37.webp",
       "caption": "Medal of Leonello d’Este by Pisanello (1444)",
       "credit": "Pisanello · Public domain"
     },

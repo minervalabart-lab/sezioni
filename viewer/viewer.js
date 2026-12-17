@@ -103,7 +103,7 @@
   function resolveAsset(rel) {
     if (!rel) return "";
     if (/^https?:\/\//.test(rel)) return rel;
-    if (rel.startsWith("riferimenti/")) return "../../" + rel;
+    if (rel.startsWith("riferimenti/")) return "../" + rel;
     if (rel.startsWith("laterali_img/")) return rel;
     if (rel.startsWith("audio/")) return "../" + rel;
     return "../" + rel;

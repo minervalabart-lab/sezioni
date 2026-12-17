@@ -31,7 +31,7 @@
     },
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i11.webp",
+      "img": "../riferimenti/history_landing_v2/img/i11.webp",
       "caption": "Gandhi leading the Salt March, March 1930",
       "credit": "Unknown photographer · Wikimedia Commons · Public domain"
     }
@@ -50,7 +50,7 @@
     },
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i03.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i03.jpg",
       "caption": "The eruption of 1631 and the procession of San Gennaro",
       "credit": "Domenico Gargiulo · Wikimedia Commons · Public domain"
     },
@@ -80,7 +80,7 @@
   "st-2027-04_roma": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i01.webp",
+      "img": "../riferimenti/history_landing_v2/img/i01.webp",
       "caption": "The Palatine Hill, Rome",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -98,7 +98,7 @@
   "st-rivista_p02_storia_italia": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i02.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i02.jpg",
       "caption": "Coronation of Charlemagne, medieval miniature",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -128,7 +128,7 @@
   "st-2027-01_storia_mondo": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i04.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i04.jpg",
       "caption": "The Founding of Australia, Algernon Talmage",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -158,7 +158,7 @@
   "st-2027-01_storia_italia": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i05.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i05.jpg",
       "caption": "The Sala del Tricolore in Reggio Emilia",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -176,7 +176,7 @@
   "st-2027-02_storia_europa": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i06.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i06.jpg",
       "caption": "Lamartine before the Hôtel de Ville, Félix Philippoteaux",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -194,7 +194,7 @@
   "st-2027-02_storia_italia": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i07.webp",
+      "img": "../riferimenti/history_landing_v2/img/i07.webp",
       "caption": "The Fortress of Gaeta, nineteenth-century view",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -212,7 +212,7 @@
   "st-2027-03_storia_italia": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i08.webp",
+      "img": "../riferimenti/history_landing_v2/img/i08.webp",
       "caption": "Palazzo Carignano, Turin",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -230,7 +230,7 @@
   "st-2027-01_storia_europa": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i09.webp",
+      "img": "../riferimenti/history_landing_v2/img/i09.webp",
       "caption": "The Proclamation of the German Empire, Anton von Werner",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -248,7 +248,7 @@
   "st-rivista_p04_storia_mondo": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i10.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i10.jpg",
       "caption": "First flight of the Wright Flyer at Kitty Hawk, 17 December 1903",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -266,7 +266,7 @@
   "st-2027-04_storia_europa": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i12.webp",
+      "img": "../riferimenti/history_landing_v2/img/i12.webp",
       "caption": "Ruins of Guernica after the bombing of 1937",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -284,7 +284,7 @@
   "st-2027-04_storia_italia": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i13.webp",
+      "img": "../riferimenti/history_landing_v2/img/i13.webp",
       "caption": "General election in Italy, 18 April 1948",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -302,7 +302,7 @@
   "st-2027-03_storia_europa": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i14.webp",
+      "img": "../riferimenti/history_landing_v2/img/i14.webp",
       "caption": "Signing of the Treaties of Rome, Palazzo dei Conservatori",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -320,7 +320,7 @@
   "st-2027-04_storia_mondo": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i15.webp",
+      "img": "../riferimenti/history_landing_v2/img/i15.webp",
       "caption": "Yuri Gagarin before the Vostok 1 flight, 1961",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -338,7 +338,7 @@
   "st-2027-02_storia_mondo": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i16.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i16.jpg",
       "caption": "Nelson Mandela in 1990",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -356,7 +356,7 @@
   "st-citta_genova": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i18.webp",
+      "img": "../riferimenti/history_landing_v2/img/i18.webp",
       "caption": "Historical view of Genoa and its harbour",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -374,7 +374,7 @@
   "st-citta_palermo": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i19.webp",
+      "img": "../riferimenti/history_landing_v2/img/i19.webp",
       "caption": "Palermo, Cappella Palatina and Norman heritage",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -392,7 +392,7 @@
   "st-citta_napoli": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i20.webp",
+      "img": "../riferimenti/history_landing_v2/img/i20.webp",
       "caption": "View of Naples from the bay",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -410,7 +410,7 @@
   "st-citta_amsterdam": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i21.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i21.jpg",
       "caption": "Plan of Amsterdam’s canal ring, seventeenth century",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
@@ -428,7 +428,7 @@
   "st-citta_vienna": [
     {
       "type": "image",
-      "img": "../../riferimenti/history_landing_v2/img/i22.jpg",
+      "img": "../riferimenti/history_landing_v2/img/i22.jpg",
       "caption": "View of Vienna and the Ringstrasse",
       "credit": "MinervaLab Art archive · Public domain / CC"
     },
