@@ -1,0 +1,64 @@
+{
+  "museums-and-heritage-overview": [
+    {
+      "type": "quote",
+      "text": "Cultural heritage is what a community recognises as its own patrimony: palaces, frescoes, museum collections, archaeological sites, and also the verses and music that have come down to us.",
+      "author": "From this article"
+    },
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i29.webp",
+      "caption": "Palazzo Schifanoia, Ferrara",
+      "credit": "Public domain · MinervaLab Art archive"
+    },
+    {
+      "type": "quote",
+      "text": "Knowing these works and places is the first step toward protecting them.",
+      "author": "From this article"
+    }
+  ],
+  "where-to-see-este-ferrara": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i28.webp",
+      "caption": "Historical plan of Ferrara, c. 1600",
+      "credit": "Public domain · MinervaLab Art archive"
+    },
+    {
+      "type": "quote",
+      "text": "The Cathedral Museum preserves the monumental organ shutters painted by Cosmè Tura in 1469.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Opening days, hours and admission terms change over time: always check the official websites of the individual museums.",
+      "author": "From this article"
+    }
+  ],
+  "palazzo-schifanoia-ferrara": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i33.webp",
+      "caption": "Castello Estense, Ferrara",
+      "credit": "Public domain · MinervaLab Art archive"
+    },
+    {
+      "type": "quote",
+      "text": "Built as a civic delizia for court leisure and representation, the palace became one of the defining monuments of fifteenth-century Italian painting.",
+      "author": "From this article"
+    }
+  ],
+  "heritage-of-words-and-sound": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i37.webp",
+      "caption": "Medal of Leonello d’Este by Pisanello (1444)",
+      "credit": "Pisanello · Public domain"
+    },
+    {
+      "type": "quote",
+      "text": "Verses and musical notes were transmitted through manuscripts, printed editions and performances: they too are a heritage to know and preserve.",
+      "author": "From this article"
+    }
+  ]
+}

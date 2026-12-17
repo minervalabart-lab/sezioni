@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Antiquity to the Middle Ages — History · MinervaLab Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sec:#8A3A1E; --paper:#F7F2E8; --ink:#1E1A17; --navy:#171d2b;
+  --hair:rgba(30,26,23,.18); --soft:rgba(30,26,23,.72);
+  --m:clamp(24px,4vw,64px); --railw:clamp(280px,19vw,360px); --rm:clamp(20px,2.2vw,40px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Cabin",system-ui,sans-serif;font-size:18px;font-weight:400;line-height:1.6;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* Header */
+.site-h{background:var(--navy);color:#f3efe6;position:relative;z-index:20}
+.site-h .in{padding:0 var(--m);height:64px;display:flex;align-items:center;gap:24px}
+.site-h .logo{height:38px;width:auto;flex:none}
+.site-h nav{display:flex;gap:20px;font-size:15px;font-weight:400;letter-spacing:.02em;white-space:nowrap;overflow:hidden;flex:1;min-width:0}
+.site-h nav a{padding:6px 0;border-bottom:1px solid transparent;opacity:.84;transition:opacity .2s,border-color .2s}
+.site-h nav a:hover{opacity:1;border-color:rgba(243,239,230,.5)}
+.site-h nav a.on{opacity:1;color:#E8B07A;border-color:#E8B07A}
+.lang-sw{display:inline-flex;align-items:center;border:1px solid rgba(243,239,230,.32);border-radius:999px;overflow:hidden;flex:none}
+.lang-sw button{background:none;border:0;color:#f3efe6;font-family:inherit;font-size:13px;font-weight:600;letter-spacing:.06em;padding:5px 10px;cursor:pointer;opacity:.72}
+.lang-sw button.on{background:rgba(243,239,230,.18);opacity:1}
+.signin{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:7px;font-family:"Cabin",system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:.03em;color:#f3efe6;padding:7px 14px 6px;border:1px solid rgba(243,239,230,.42);border-radius:999px;cursor:default;white-space:nowrap;position:relative;z-index:30}
+.signin svg{width:15px;height:15px;flex:none}
+
+/* Layout v2 asymmetric with left rail (stretch so sticky Clio stays visible while scrolling) */
+.page{position:relative;overflow-x:clip}
+.shell{display:grid;grid-template-columns:var(--railw) minmax(0,1fr);column-gap:clamp(28px,3vw,52px);padding-left:clamp(40px,3.6vw,68px);padding-right:var(--rm);align-items:stretch}
+.rail{padding:28px 0 48px;position:relative;display:flex;flex-direction:column}
+.rail:after{content:"";position:absolute;right:calc(-0.5 * clamp(28px,3vw,52px));top:0;bottom:0;width:2px;background:var(--sec);opacity:.9}
+.rail .vname{writing-mode:vertical-rl;transform:rotate(180deg);position:absolute;left:calc(-1 * clamp(40px,3.6vw,68px) + 12px);top:30px;font-weight:600;font-size:15px;letter-spacing:.46em;color:var(--sec);opacity:.85}
+.rail-extras{position:sticky;top:24px;margin-top:34px;display:flex;flex-direction:column;gap:38px;align-items:center}
+.rail-clio{width:100%;text-align:center;pointer-events:none}
+.rail-clio img{width:100%;max-width:230px;height:auto;object-fit:contain;margin:0 auto}
+.rail-marg{width:100%;max-width:220px;margin:0 auto}
+.rail-marg img{width:100%;height:auto;max-height:220px;object-fit:contain;object-position:left center;mix-blend-mode:multiply;filter:saturate(.92)}
+.rail-marg figcaption{margin-top:8px;font-size:13.5px;line-height:1.4;color:var(--ink)}
+.rail-marg figcaption b{display:block;font-weight:600;font-size:14px}
+.rail-marg figcaption span{font-style:italic;opacity:.85}
+.content{min-width:0;padding-bottom:64px}
+
+/* Mini-summary */
+.mini{background:rgba(255,255,255,.46);border:1px solid var(--hair);border-top:3px solid var(--sec);padding:20px 22px 18px}
+.mini .mk{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--sec);margin-bottom:10px}
+.mini .ms{font-size:16px;line-height:1.5;color:var(--ink);margin-bottom:14px}
+.mini details{border-top:1px solid var(--hair)}
+.mini summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0 4px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+.mini summary::-webkit-details-marker{display:none}
+.mini summary i{width:8px;height:8px;border-right:1.5px solid var(--sec);border-bottom:1.5px solid var(--sec);transform:rotate(45deg);transition:transform .2s;margin-top:-3px}
+.mini details[open] summary i{transform:rotate(-135deg);margin-top:4px}
+.mini ul{list-style:none;margin-top:6px}
+.mini li a{display:block;padding:6px 0;border-bottom:1px dotted var(--hair);font-size:15px;line-height:1.35;transition:color .2s}
+.mini li:last-child a{border-bottom:0}
+.mini li a:hover{color:var(--sec)}
+.mini .all-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sec)}
+.mini .all-link:hover{text-decoration:underline}
+
+/* Compact chapter header so articles start right at the top */
+.ch-hero{position:relative;padding:28px 0 22px;border-bottom:1px solid var(--hair)}
+.ch-hero .inner{max-width:780px}
+.crumbs{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sec);margin-bottom:10px;flex-wrap:wrap}
+.crumbs a:hover{text-decoration:underline}
+.crumbs .sep{opacity:.55}
+.ch-hero h1{font-size:clamp(30px,3.2vw,42px);font-weight:600;line-height:1.14;letter-spacing:-.01em;margin-bottom:8px;color:var(--ink)}
+.ch-hero .span{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sec);margin-bottom:6px}
+.ch-hero .lead{font-size:18px;line-height:1.55;color:var(--ink);max-width:64ch}
+
+/* Articles grid + no-image rows */
+.sec-body{padding-top:34px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--sec);margin-bottom:24px;display:flex;align-items:center;gap:14px}
+.eyebrow:after{content:"";flex:1;height:1px;background:var(--hair)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:40px 30px}
+.card a{display:flex;flex-direction:column;height:100%}
+.card figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e4dccb}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;filter:saturate(.95)}
+.card a:hover figure img{transform:scale(1.03)}
+.card .minilogo{position:absolute;right:10px;bottom:10px;background:rgba(23,29,43,.78);color:#F7F2E8;font-size:13px;font-weight:600;letter-spacing:.14em;padding:3px 8px;border-radius:3px;line-height:1.2}
+.card-b{padding-top:16px;display:flex;flex-direction:column;flex:1}
+.kick{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--sec);margin-bottom:8px}
+.card h2{font-size:22px;font-weight:600;line-height:1.22;margin-bottom:8px;transition:color .2s}
+.card a:hover h2{color:var(--sec)}
+.teaser{font-size:17px;line-height:1.55;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.more{display:inline-flex;align-items:center;gap:10px;margin-top:auto;padding-top:14px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+.more i{width:24px;height:1px;background:currentColor;position:relative;transition:width .25s}
+.more i:after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.card a:hover .more{color:var(--sec)}
+.card a:hover .more i{width:38px}
+
+/* Clean rows for articles without image */
+.noimg-wrap{margin-top:36px}
+.noimg-list{list-style:none;border-top:1px solid var(--hair)}
+.noimg-list li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center;padding:22px 0;border-bottom:1px solid var(--hair);transition:background .2s}
+.noimg-list li a:hover h2{color:var(--sec)}
+.noimg-list h2{font-size:22px;font-weight:600;line-height:1.22;margin:4px 0 6px}
+
+/* Chapter footer navigation */
+.ch-nav{margin-top:56px;padding-top:28px;border-top:2px solid var(--sec);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.ch-nav a{display:flex;flex-direction:column;justify-content:center;padding:18px 20px;border:1px solid var(--hair);background:rgba(255,255,255,.36);transition:border-color .2s,background .2s}
+.ch-nav a:hover{border-color:var(--sec);background:rgba(138,58,30,.06)}
+.ch-nav .lbl{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--sec);margin-bottom:4px}
+.ch-nav .val{font-size:18px;font-weight:600;line-height:1.25}
+.ch-nav .center{text-align:center}
+.ch-nav .right{text-align:right}
+
+/* Closing */
+.close{margin-top:64px;padding:48px 0 32px;text-align:center;border-top:1px solid var(--hair)}
+.seal{display:inline-flex;align-items:center;gap:22px}
+.seal img{width:84px;height:84px;object-fit:contain}
+.seal .rule{width:2px;height:84px;background:var(--sec)}
+.seal .v{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:600;font-size:24px;letter-spacing:.3em;color:var(--sec);line-height:1}
+.fine{margin-top:24px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+
+@media (max-width:1100px){
+  .site-h nav a:nth-child(n+7){display:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .shell{display:block;padding:0}
+  .rail{padding:16px 20px 8px 20px;display:block}
+  .rail:after,.rail .vname,.rail-extras{display:none}
+  .content{padding:0 20px 48px 20px}
+  .ch-hero{padding:18px 0 18px}
+  .ch-nav{grid-template-columns:1fr}
+  .ch-nav .center,.ch-nav .right{text-align:left}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .site-h .in{height:58px;padding:0 14px;gap:10px}
+  .site-h .logo{height:32px}
+  .site-h nav{display:none}
+  .signin{font-size:13px;padding:6px 10px 5px;gap:5px}
+  .grid{grid-template-columns:1fr;gap:32px}
+  .noimg-list li a{grid-template-columns:1fr}
+}
+</style>
+<link rel="stylesheet" href="../../../reader/reader.css">
+</head>
+<body>
+<header class="site-h">
+  <div class="in">
+    <a href="../../index.html" aria-label="MinervaLab Art">
+      <img class="logo" src="../../../../riferimenti/history_landing_v2/img/testa-minerva-solo-bianca.svg" alt="MinervaLab Art">
+    </a>
+    <nav aria-label="Sections">
+      <a href="https://minervalabart.com/">Home</a>
+      <a href="https://minervalabart.com/minerva">Minerva Magazine</a>
+      <a href="https://minervalabart.com/archeologia">Archaeology</a>
+      <a href="https://minervalabart.com/arte">Art</a>
+      <a href="https://minervalabart.com/architettura">Architecture</a>
+      <a href="https://minervalabart.com/fotografia">Photography</a>
+      <a class="on" href="../../index.html">History</a>
+      <a href="https://minervalabart.com/documentari">Documentaries</a>
+      <a href="https://minervalabart.com/news">News</a>
+      <a href="https://minervalabart.com/geografia">Geography</a>
+    </nav>
+    <div class="lang-sw" role="group" aria-label="Language">
+      <button type="button" class="on" data-set-lang="en">ENG</button>
+      <button type="button" data-set-lang="it">ITA</button>
+    </div>
+    </div>
+</header>
+
+<main class="page">
+  <div class="shell">
+    <div class="rail">
+      <span class="vname" aria-hidden="true">HISTORY</span>
+      <aside class="mini" aria-label="In this chapter">
+        <p class="mk" data-en="In this chapter" data-it="In questo capitolo">In this chapter</p>
+        <p class="ms" data-en="From the legendary founding of Rome and the murder of Caesar to the crown placed on Charlemagne’s head on Christmas Day 800." data-it="Dalla fondazione leggendaria di Roma e dall’uccisione di Cesare fino alla corona posata sul capo di Carlo Magno nella notte di Natale dell’800.">From the legendary founding of Rome and the murder of Caesar to the crown placed on Charlemagne’s head on Christmas Day 800.</p>
+        <details open>
+          <summary><span data-en="Articles" data-it="Articoli">Articles</span><i aria-hidden="true"></i></summary>
+          <ul>
+            <li><a href="../../../viewer/index.html#/history/st-2027-03_roma" data-en="The Ides of March" data-it="Le Idi di Marzo">The Ides of March</a></li><li><a href="../../../viewer/index.html#/history/st-2027-04_roma" data-en="The Birthday of Rome: the Palatine and the Founding" data-it="Il Natale di Roma: il Palatino e la fondazione">The Birthday of Rome: the Palatine and the Founding</a></li><li><a href="../../../viewer/index.html#/history/st-rivista_p02_storia_italia" data-en="A Crown on Christmas Day, Rome 800" data-it="Una corona il giorno di Natale, Roma 800">A Crown on Christmas Day, Rome 800</a></li>
+          </ul>
+        </details>
+        <a class="all-link" href="../../../viewer/index.html" data-en="Open full index →" data-it="Apri indice completo →">Open full index →</a>
+      </aside>
+      <div class="rail-extras">
+        <div class="rail-clio" aria-hidden="true">
+          <img src="../../../img/clio_sfumata.png" alt="" loading="lazy">
+        </div>
+        <figure class="rail-marg"><img src="../../../../riferimenti/history_landing_v2/img/i36.jpg" alt="Temple of Neptune, Paestum" loading="lazy"><figcaption><b>Temple of Neptune, Paestum</b><span>Giovanni Battista Piranesi, 18th century</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="content">
+      <header class="ch-hero">
+        <div class="inner">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="../../index.html" data-en="History" data-it="Storia">History</a>
+            <span class="sep" aria-hidden="true">›</span>
+            <span data-en="From Antiquity to the Middle Ages" data-it="Dall’Antichità al Medioevo">From Antiquity to the Middle Ages</span>
+          </nav>
+          <span class="span">I · To 1492</span>
+          <h1 data-en="From Antiquity to the Middle Ages" data-it="Dall’Antichità al Medioevo">From Antiquity to the Middle Ages</h1>
+          <p class="lead" data-en="From the legendary founding of Rome and the murder of Caesar to the crown placed on Charlemagne’s head on Christmas Day 800." data-it="Dalla fondazione leggendaria di Roma e dall’uccisione di Cesare fino alla corona posata sul capo di Carlo Magno nella notte di Natale dell’800.">From the legendary founding of Rome and the murder of Caesar to the crown placed on Charlemagne’s head on Christmas Day 800.</p>
+        </div>
+      </header>
+
+      <section class="sec-body">
+        <p class="eyebrow" data-en="Articles in this chapter" data-it="Articoli del capitolo">Articles in this chapter</p>
+        <div class="grid">
+          
+        <article class="card">
+          <a href="../../../viewer/index.html#/history/st-2027-03_roma">
+            <figure>
+              <img src="../../../../riferimenti/history_landing_v2/img/i00.jpg" alt="The Ides of March" loading="lazy">
+              <span class="minilogo" aria-hidden="true">HISTORY</span>
+            </figure>
+            <div class="card-b">
+              <p class="kick">Ancient History · 44 BC</p>
+              <h2 data-en="The Ides of March" data-it="Le Idi di Marzo">The Ides of March</h2>
+              <p class="teaser" data-en="Rome, 15 March 44 BC. Caesar fell not in the Senate House of the Forum but in the curia annexed to the Theatre of Pompey, beside what is now Largo di Torre Argentina." data-it="Roma, 15 marzo 44 a.C. Cesare cadde non nella Curia del Foro, ma nella curia annessa al Teatro di Pompeo, accanto all&#x27;attuale Largo di Torre Argentina.">Rome, 15 March 44 BC. Caesar fell not in the Senate House of the Forum but in the curia annexed to the Theatre of Pompey, beside what is now Largo di Torre Argentina.</p>
+              <span class="more"><span data-en="Read article" data-it="Leggi articolo">Read article</span><i aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="../../../viewer/index.html#/history/st-2027-04_roma">
+            <figure>
+              <img src="../../../../riferimenti/history_landing_v2/img/i01.webp" alt="The Birthday of Rome: the Palatine and the Founding" loading="lazy">
+              <span class="minilogo" aria-hidden="true">HISTORY</span>
+            </figure>
+            <div class="card-b">
+              <p class="kick">Ancient History · 21 April</p>
+              <h2 data-en="The Birthday of Rome: the Palatine and the Founding" data-it="Il Natale di Roma: il Palatino e la fondazione">The Birthday of Rome: the Palatine and the Founding</h2>
+              <p class="teaser" data-en="Rome · On 21 April the city keeps its birthday. The Palatine holds the legend of Romulus and the traces of Iron Age huts: two stories, one hill." data-it="Roma · Il 21 aprile la città celebra il proprio compleanno. Il Palatino custodisce la leggenda di Romolo e le tracce di capanne dell&#x27;età del ferro: due storie, un colle.">Rome · On 21 April the city keeps its birthday. The Palatine holds the legend of Romulus and the traces of Iron Age huts: two stories, one hill.</p>
+              <span class="more"><span data-en="Read article" data-it="Leggi articolo">Read article</span><i aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="../../../viewer/index.html#/history/st-rivista_p02_storia_italia">
+            <figure>
+              <img src="../../../../riferimenti/history_landing_v2/img/i02.jpg" alt="A Crown on Christmas Day, Rome 800" loading="lazy">
+              <span class="minilogo" aria-hidden="true">HISTORY</span>
+            </figure>
+            <div class="card-b">
+              <p class="kick">The Middle Ages · 800</p>
+              <h2 data-en="A Crown on Christmas Day, Rome 800" data-it="Una corona il giorno di Natale, Roma 800">A Crown on Christmas Day, Rome 800</h2>
+              <p class="teaser" data-en="Rome, Christmas Day 800: a crown placed during Mass, and an empire reborn in the West." data-it="Roma, Natale dell&#x27;800: una corona imposta durante la messa e un impero che rinasce in Occidente.">Rome, Christmas Day 800: a crown placed during Mass, and an empire reborn in the West.</p>
+              <span class="more"><span data-en="Read article" data-it="Leggi articolo">Read article</span><i aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </article>
+        </div>
+        
+      </section>
+
+      <nav class="ch-nav" aria-label="Chapter navigation">
+        <a href="../../../viewer/index.html"><span class="lbl" data-en="Section index" data-it="Indice sezione">Section index</span><span class="val" data-en="Open the Article Viewer" data-it="Apri il Visualizzatore Articoli">Open the Article Viewer</span></a>
+        <a class="center" href="../../index.html"><span class="lbl" data-en="Section" data-it="Sezione">Section</span><span class="val" data-en="Back to History" data-it="Torna a Storia">Back to History</span></a>
+        <a class="right" href="../modern-age/index.html"><span class="lbl" data-en="Next chapter" data-it="Capitolo successivo">Next chapter</span><span class="val" data-en="The Modern Age" data-it="L’Età Moderna">The Modern Age</span></a>
+      </nav>
+
+      <footer class="close">
+        <div class="seal">
+          <img src="../../../../riferimenti/history_landing_v2/img/minerva-head.png" alt="MinervaLab Art">
+          <span class="rule"></span>
+          <span class="v" aria-label="History">HISTORY</span>
+        </div>
+        <p class="fine">MinervaLab Art · Romagna · 2026</p>
+      </footer>
+    </div>
+  </div>
+</main>
+
+<script>
+(function(){
+  var m = document.querySelector('.mini details');
+  if (m) {
+    var mq = window.matchMedia('(max-width:900px)');
+    function syncDetails(){ if (mq.matches) m.removeAttribute('open'); else m.setAttribute('open', ''); }
+    syncDetails();
+    mq.addEventListener('change', syncDetails);
+  }
+  var btns = document.querySelectorAll('[data-set-lang]');
+  function setLang(lg){
+    document.documentElement.lang = lg;
+    btns.forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-set-lang') === lg); });
+    document.querySelectorAll('[data-en][data-it]').forEach(function(el){
+      el.textContent = el.getAttribute(lg === 'it' ? 'data-it' : 'data-en');
+    });
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-set-lang')); }); });
+})();
+</script>
+<script src="../../../reader/reader.js"></script>
+</body>
+</html>

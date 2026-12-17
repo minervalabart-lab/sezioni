@@ -1,0 +1,32 @@
+{
+  "the-key-painted-rooms": [
+    {
+      "type": "image",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Soffitto_della_Sala_di_Amore_e_Psiche%2C_Palazzo_Te%2C_Mantova.jpg",
+      "caption": "The Key Painted Rooms",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "• Sala dei Venti & Sala delle Aquile: Astrological horoscopes, Ptolemaic winds, and Gonzaga imperial eagles celebrating Federico’s 1530 ducal investiture by Charles V.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "• Sala dei Giganti (1532–1534): A cornerless, 360-degree acoustic echo-chamber where collapsing marble temples crush the rebellious Giants—political theatre staged directly for Emperor Charles V’s visits.",
+      "author": "From this article"
+    }
+  ],
+  "le-sale-principali": [
+    {
+      "type": "quote",
+      "text": "• Sala di Amore e Psiche (1526–1528): Sontuosa volta apuleiana e ovidiana sul matrimonio olimpico di Psiche, manifesto dell’ascesa ducale di Federico II sotto il motto «Quod huic deest me torquet» .",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "• Sala dei Venti e Sala delle Aquile: Oroscopi tolemaici, allegorie astrali e aquile imperiali a celebrazione dell’investitura ducale del 1530.",
+      "author": "From this article"
+    }
+  ]
+}

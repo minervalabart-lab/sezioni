@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photography — Article Index · MinervaLab Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="viewer.css">
+<link rel="stylesheet" href="../reader/reader.css">
+</head>
+<body>
+<header class="site-h">
+  <div class="in">
+    <a href="../viewer/index.html" aria-label="MinervaLab Art">
+      <img class="logo" src="../../riferimenti/history_landing_v2/img/testa-minerva-solo-bianca.svg" alt="MinervaLab Art">
+    </a>
+    <nav aria-label="Sections">
+      <a href="../home_carosello_preview/index.html">Home</a>
+      <a href="../viewer/index.html">History</a>
+      <a href="../art/index.html">Art</a>
+      <a href="../archaeology/index.html">Archaeology</a>
+      <a href="../architecture/index.html">Architecture</a>
+      <a href="../geography/index.html">Geography</a>
+      <a href="../literature/index.html">Literature</a>
+      <a href="../poetry/index.html">Poetry</a>
+      <a href="../books/index.html">Books</a>
+      <a href="../cinema/index.html">Cinema</a>
+      <a href="../theatre/index.html">Theatre</a>
+      <a href="../music/index.html">Music</a>
+      <a href="../philosophy/index.html">Philosophy</a>
+      <a href="../mythology/index.html">Mythology</a>
+      <a href="../documentaries/index.html">Documentaries</a>
+      <a href="../comics/index.html">Comics</a>
+      <a href="../numismatics/index.html">Numismatics</a>
+      <a href="../travel/index.html">Travel</a>
+      <a href="../gallery/index.html">Gallery</a>
+      <a href="../news/index.html">News</a>
+      <a href="../gonzaga/index.html">Gonzaga Dossier</a>
+      <a href="../ravenna/index.html">Ravenna</a>
+      <a href="https://minervalabart.com/fotografia">Photography</a>
+    </nav>
+    <div class="lang-sw" role="group" aria-label="Language">
+      <button type="button" class="on" data-set-lang="en">ENG</button>
+      <button type="button" data-set-lang="it">ITA</button>
+    </div>
+    </div>
+</header>
+
+<section class="showcase-bar" id="showcaseBar" aria-label="MinervaLab Art Showcase">
+  <div class="showcase-in">
+    <div class="showcase-meta">
+      <span class="showcase-k" id="showcaseLabel">From MinervaLab Art</span>
+    </div>
+    <a class="showcase-card" id="showcaseCard" href="#/history/st-citta_venezia">
+      <img id="showcaseImg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lewis_Hine%2C_Fisher_boys_playing_truant%2C_Boston%2C_1909.jpg/960px-Lewis_Hine%2C_Fisher_boys_playing_truant%2C_Boston%2C_1909.jpg" alt="">
+      <div>
+        <div class="st" id="showcaseTitle"></div>
+        <div class="sx" id="showcaseText"></div>
+      </div>
+    </a>
+    <div class="showcase-ctrl">
+      <div class="sc-dots" id="showcaseDots"></div>
+      <button type="button" class="btn-ghost" id="showcaseToggle">Hide</button>
+    </div>
+  </div>
+</section>
+
+<main class="shell">
+  <aside class="rail" id="rail" aria-label="Article index and filters">
+    <span class="vname" aria-hidden="true">PHOTOGRAPHY</span>
+    <div class="tree-box">
+      <p class="tree-k" id="treeHeading">Archive Tree</p>
+      <div class="flt-group">
+        <input class="flt-input" id="fSearch" type="search" placeholder="Search title or abstract…">
+        <select class="flt-select" id="fSection" aria-label="Filter by section"></select>
+        <select class="flt-select" id="fChapter" aria-label="Filter by chapter"></select>
+        <select class="flt-select" id="fSort" aria-label="Sort by date"></select>
+      </div>
+      <nav class="tree-root" id="treeRoot" aria-label="Sections and chapters"></nav>
+    </div>
+    <div class="rail-extras">
+      <div class="rail-clio" aria-hidden="true">
+        <img src="../img/photography_sfumata.png" alt="" loading="lazy">
+      </div>
+      
+      <div class="rail-margs" id="railMargs"></div>
+    </div>
+  </aside>
+
+  <section class="content">
+    <div class="mob-bar">
+      <button type="button" class="btn-ghost" id="mobTreeBtn">Index &amp; filters</button>
+    </div>
+    <div class="view-toolbar">
+      <nav class="crumbs" id="viewCrumbs" aria-label="Breadcrumb"></nav>
+      <div class="tools-r" id="viewTools"></div>
+    </div>
+    <div id="viewMain"></div>
+  </section>
+</main>
+
+<script src="viewer.js"></script>
+<script src="../reader/reader.js"></script>
+<script src="photo_zoom.js"></script>
+</body>
+</html>

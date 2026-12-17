@@ -1,0 +1,14 @@
+/* lente comune (17/12/2026) */
+.phlb{position:fixed;inset:0;z-index:2147483000;background:#0d0b0a;color:#eee;display:flex;flex-direction:column;font-family:Cabin,system-ui,sans-serif}
+.phlb[hidden]{display:none}
+html.phlb-on,html.phlb-on body{overflow:hidden}
+.phst{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;cursor:zoom-in}
+.phlb.zoomed .phst{cursor:grab}.phst.drag{cursor:grabbing}
+.phst img{max-width:96vw;max-height:calc(100vh - 140px);transform-origin:center;will-change:transform;user-select:none;-webkit-user-drag:none}
+.phtop{position:absolute;top:0;left:0;right:0;display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:12px 16px;background:linear-gradient(rgba(0,0,0,.65),transparent)}
+.phcap{font-size:14px;line-height:1.4;max-width:900px}.phcap b{font-weight:600}.phcap span{display:block;font-size:12px;opacity:.7}.phcap a{color:#f3c98b}
+.phlb button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;min-width:44px;height:44px;font-size:20px;cursor:pointer}
+.phlb button:hover{background:rgba(255,255,255,.2)}.phlb button:focus-visible{outline:2px solid #f3c98b}
+.phbar{display:flex;gap:10px;align-items:center;justify-content:center;padding:10px 12px 16px;flex-wrap:wrap}
+.phbar input{width:min(340px,50vw);accent-color:#f3c98b}.phbar output{min-width:52px;font-size:14px;opacity:.85}.phbar .ph1{font-size:14px;padding:0 12px}
+#viewMain .art-fig img,#viewMain .side-box img,#viewMain figure.in-testo img{cursor:zoom-in}

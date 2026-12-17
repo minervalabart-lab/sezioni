@@ -1,0 +1,51 @@
+{
+  "janus-pannonius-the-student-from-the-north": [
+    {
+      "type": "bio",
+      "name": "Janus Pannonius",
+      "dates": "1434–1472",
+      "text": "Hungarian humanist and Latin poet trained in Ferrara at the school of Guarino Veronese, later Bishop of Pécs."
+    },
+    {
+      "type": "quote",
+      "text": "Janus Pannonius (Ianus Pannonius) was born on 29 August 1434.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Two of his epigrams, Ad Leonellum and Laus Guarini , are in the Poetry section, with the Latin text and a translation.",
+      "author": "From this article"
+    }
+  ],
+  "basinio-da-parma-from-mythological-epic-to-the-cou": [
+    {
+      "type": "bio",
+      "name": "Basinio da Parma",
+      "dates": "1425–1457",
+      "text": "Italian Renaissance Latin poet educated in Ferrara under Guarino Veronese and active at the Malatesta court of Rimini."
+    },
+    {
+      "type": "quote",
+      "text": "A pupil in Mantua of Vittorino da Feltre and Theodore Gaza, on Vittorino's death (2 February 1446) he followed Gaza to Ferrara, where he also heard Guarino and stayed almost four years.",
+      "author": "From this article"
+    }
+  ],
+  "tito-vespasiano-strozzi-the-love-poet-and-the-magi": [
+    {
+      "type": "bio",
+      "name": "Tito Vespasiano Strozzi",
+      "dates": "1424–1505",
+      "text": "Ferrarese humanist, Latin elegiac poet of the Eroticon and senior magistrate under Borso and Ercole I d’Este."
+    },
+    {
+      "type": "quote",
+      "text": "Tito Vespasiano Strozzi was born in Ferrara between 1423 and 1425 and was a pupil of Guarino.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Strozzi was the maternal uncle of Matteo Maria Boiardo, son of his sister Lucia.",
+      "author": "From this article"
+    }
+  ]
+}

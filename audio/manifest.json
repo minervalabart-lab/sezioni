@@ -1,0 +1,105 @@
+{
+  "generated": "2026-12-16T21:09:35+0100",
+  "items": {
+    "history/st-rivista_p02_storia_italia": {
+      "en": "audio/st-rivista_p02_storia_italia.en.mp3",
+      "it": "audio/st-rivista_p02_storia_italia.it.mp3"
+    },
+    "history/st-rivista_p03_storia_europa": {
+      "en": "audio/st-rivista_p03_storia_europa.en.mp3",
+      "it": "audio/st-rivista_p03_storia_europa.it.mp3"
+    },
+    "history/napoleone-forli-medaglia": {
+      "en": "audio/napoleone-forli-medaglia.en.mp3",
+      "it": "audio/napoleone-forli-medaglia.it.mp3"
+    },
+    "history/st-rivista_p04_storia_mondo": {
+      "en": "audio/st-rivista_p04_storia_mondo.en.mp3",
+      "it": "audio/st-rivista_p04_storia_mondo.it.mp3"
+    },
+    "history/st-citta_venezia": {
+      "en": "audio/st-citta_venezia.en.mp3",
+      "it": "audio/st-citta_venezia.it.mp3"
+    },
+    "history/st-2027-03_roma": {
+      "en": "audio/st-2027-03_roma.en.mp3",
+      "it": "audio/st-2027-03_roma.it.mp3"
+    },
+    "history/st-2027-04_roma": {
+      "en": "audio/st-2027-04_roma.en.mp3",
+      "it": "audio/st-2027-04_roma.it.mp3"
+    },
+    "history/santa-tecla-sanremo": {
+      "en": "audio/santa-tecla-sanremo.en.mp3",
+      "it": "audio/santa-tecla-sanremo.it.mp3"
+    },
+    "history/st-2027-01_storia_mondo": {
+      "en": "audio/st-2027-01_storia_mondo.en.mp3",
+      "it": "audio/st-2027-01_storia_mondo.it.mp3"
+    },
+    "history/st-2027-01_storia_italia": {
+      "en": "audio/st-2027-01_storia_italia.en.mp3",
+      "it": "audio/st-2027-01_storia_italia.it.mp3"
+    },
+    "history/st-2027-02_storia_europa": {
+      "en": "audio/st-2027-02_storia_europa.en.mp3",
+      "it": "audio/st-2027-02_storia_europa.it.mp3"
+    },
+    "history/st-2027-02_storia_italia": {
+      "en": "audio/st-2027-02_storia_italia.en.mp3",
+      "it": "audio/st-2027-02_storia_italia.it.mp3"
+    },
+    "history/st-2027-03_storia_italia": {
+      "en": "audio/st-2027-03_storia_italia.en.mp3",
+      "it": "audio/st-2027-03_storia_italia.it.mp3"
+    },
+    "history/st-2027-01_storia_europa": {
+      "en": "audio/st-2027-01_storia_europa.en.mp3",
+      "it": "audio/st-2027-01_storia_europa.it.mp3"
+    },
+    "history/st-2027-03_storia_mondo": {
+      "en": "audio/st-2027-03_storia_mondo.en.mp3",
+      "it": "audio/st-2027-03_storia_mondo.it.mp3"
+    },
+    "history/st-2027-04_storia_europa": {
+      "en": "audio/st-2027-04_storia_europa.en.mp3",
+      "it": "audio/st-2027-04_storia_europa.it.mp3"
+    },
+    "history/st-2027-04_storia_italia": {
+      "en": "audio/st-2027-04_storia_italia.en.mp3",
+      "it": "audio/st-2027-04_storia_italia.it.mp3"
+    },
+    "history/st-2027-03_storia_europa": {
+      "en": "audio/st-2027-03_storia_europa.en.mp3",
+      "it": "audio/st-2027-03_storia_europa.it.mp3"
+    },
+    "history/st-2027-04_storia_mondo": {
+      "en": "audio/st-2027-04_storia_mondo.en.mp3",
+      "it": "audio/st-2027-04_storia_mondo.it.mp3"
+    },
+    "history/st-2027-02_storia_mondo": {
+      "en": "audio/st-2027-02_storia_mondo.en.mp3",
+      "it": "audio/st-2027-02_storia_mondo.it.mp3"
+    },
+    "history/st-citta_genova": {
+      "en": "audio/st-citta_genova.en.mp3",
+      "it": "audio/st-citta_genova.it.mp3"
+    },
+    "history/st-citta_palermo": {
+      "en": "audio/st-citta_palermo.en.mp3",
+      "it": "audio/st-citta_palermo.it.mp3"
+    },
+    "history/st-citta_napoli": {
+      "en": "audio/st-citta_napoli.en.mp3",
+      "it": "audio/st-citta_napoli.it.mp3"
+    },
+    "history/st-citta_amsterdam": {
+      "en": "audio/st-citta_amsterdam.en.mp3",
+      "it": "audio/st-citta_amsterdam.it.mp3"
+    },
+    "history/st-citta_vienna": {
+      "en": "audio/st-citta_vienna.en.mp3",
+      "it": "audio/st-citta_vienna.it.mp3"
+    }
+  }
+}

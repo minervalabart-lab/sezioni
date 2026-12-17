@@ -1,0 +1,158 @@
+{
+  "museums-and-heritage-overview": {
+    "id": "museums-and-heritage-overview",
+    "title_en": "Cultural Heritage: Museums and Patrimony",
+    "title_it": "Beni culturali: musei e patrimonio",
+    "abstract_en": "Palaces, frescoes, collections, archaeological sites, and the verses and music handed down to us: knowing heritage is the first step to protecting it.",
+    "abstract_it": "Palazzi, affreschi, collezioni, siti archeologici, ma anche versi e musica: conoscerli è il primo passo per tutelarli.",
+    "blocks_en": [
+      {
+        "type": "p",
+        "text": "Cultural heritage is what a community recognises as its own patrimony: palaces, frescoes, museum collections, archaeological sites, and also the verses and music that have come down to us."
+      },
+      {
+        "type": "p",
+        "text": "Knowing these works and places is the first step toward protecting them. This section gathers the living sites of Este Ferrara that visitors can experience in person, verified news from museums and excavations, and two connected subsections dedicated to the heritage of words and sound: Poetry and Music."
+      }
+    ],
+    "blocks_it": [
+      {
+        "type": "p",
+        "text": "I beni culturali sono ciò che una comunità riconosce come proprio patrimonio: palazzi, affreschi, collezioni, siti archeologici, e anche i versi e la musica che ci sono arrivati."
+      },
+      {
+        "type": "p",
+        "text": "Conoscerli è il primo passo per tutelarli. In questa sezione si raccolgono i luoghi della Ferrara estense che si possono visitare, le notizie verificate dal mondo dei musei e degli scavi e due sottosezioni dedicate al patrimonio di parole e di suoni: Poesia e Musica."
+      }
+    ],
+    "sources_en": [
+      "MinervaLab Art — Cultural Heritage section (beni-culturali)"
+    ],
+    "sources_it": [
+      "MinervaLab Art — Sezione Beni culturali (beni-culturali)"
+    ]
+  },
+  "where-to-see-este-ferrara": {
+    "id": "where-to-see-este-ferrara",
+    "title_en": "Where to See Este Ferrara",
+    "title_it": "Dove vedere la Ferrara estense",
+    "abstract_en": "From the National Archaeological Museum of Spina to the Cathedral Museum with Cosmè Tura’s organ shutters (1469) and Palazzo Schifanoia.",
+    "abstract_it": "Dal Museo Archeologico Nazionale di Spina al Museo della Cattedrale con le ante d'organo di Cosmè Tura (1469) e Palazzo Schifanoia.",
+    "blocks_en": [
+      {
+        "type": "p",
+        "text": "To see the Ferrara of Leonello d’Este and his successors in person, three institutions form an essential itinerary across the city."
+      },
+      {
+        "type": "p",
+        "text": "The National Archaeological Museum of Ferrara houses the permanent collection of the ancient Etruscan port of Spina. The Cathedral Museum preserves the monumental organ shutters painted by Cosmè Tura in 1469. Palazzo Schifanoia completes the route with the Renaissance court’s painted cycle."
+      },
+      {
+        "type": "p",
+        "text": "Opening days, hours and admission terms change over time: always check the official websites of the individual museums before visiting."
+      }
+    ],
+    "blocks_it": [
+      {
+        "type": "p",
+        "text": "Per vedere dal vivo la Ferrara di Leonello d'Este e dei suoi successori, tre istituzioni formano un itinerario essenziale in città."
+      },
+      {
+        "type": "p",
+        "text": "Il Museo Archeologico Nazionale ospita la collezione permanente di Spina; il Museo della Cattedrale conserva le ante d'organo dipinte da Cosmè Tura nel 1469; Palazzo Schifanoia completa il percorso con il ciclo pittorico della corte estense."
+      },
+      {
+        "type": "p",
+        "text": "Giorni, orari e tariffe cambiano nel tempo: vanno sempre controllati sui siti ufficiali dei singoli musei."
+      }
+    ],
+    "sources_en": [
+      "Museo Archeologico Nazionale di Ferrara (Direzione regionale Musei Emilia-Romagna)",
+      "Museo della Cattedrale di Ferrara",
+      "Musei di Arte Antica — Comune di Ferrara (Palazzo Schifanoia)"
+    ],
+    "sources_it": [
+      "Museo Archeologico Nazionale di Ferrara (Direzione regionale Musei Emilia-Romagna)",
+      "Museo della Cattedrale di Ferrara",
+      "Musei di Arte Antica — Comune di Ferrara (Palazzo Schifanoia)"
+    ]
+  },
+  "palazzo-schifanoia-ferrara": {
+    "id": "palazzo-schifanoia-ferrara",
+    "title_en": "Palazzo Schifanoia and the Hall of the Months",
+    "title_it": "Palazzo Schifanoia e il Salone dei Mesi",
+    "abstract_en": "Commissioned by Borso d’Este, successor to Leonello, Palazzo Schifanoia houses the celebrated Salone dei Mesi.",
+    "abstract_it": "Voluto da Borso d'Este, successore di Leonello, Palazzo Schifanoia custodisce il celebre Salone dei Mesi.",
+    "blocks_en": [
+      {
+        "type": "p",
+        "text": "Palazzo Schifanoia in Ferrara houses the Salone dei Mesi (Hall of the Months), commissioned by Borso d’Este, successor to Leonello."
+      },
+      {
+        "type": "p",
+        "text": "Built as a civic delizia for court leisure and representation, the palace became one of the defining monuments of fifteenth-century Italian painting. Its history and transformations are documented by the Municipality of Ferrara in the official documentary «Palazzo Schifanoia. Metamorfosi di una delizia degli Estensi»."
+      }
+    ],
+    "blocks_it": [
+      {
+        "type": "p",
+        "text": "Palazzo Schifanoia, a Ferrara, custodisce il Salone dei Mesi, voluto da Borso d'Este, successore di Leonello."
+      },
+      {
+        "type": "p",
+        "text": "Nato come delizia cittadina per l'ozio e la rappresentanza di corte, il palazzo è uno dei monumenti cardine della pittura italiana del Quattrocento. Il Comune di Ferrara ne racconta la storia nel video ufficiale «Palazzo Schifanoia. Metamorfosi di una delizia degli Estensi»."
+      }
+    ],
+    "sources_en": [
+      "Comune di Ferrara — Musei di Arte Antica, Palazzo Schifanoia",
+      "Official video: «Palazzo Schifanoia. Metamorfosi di una delizia degli Estensi» (Comune di Ferrara)"
+    ],
+    "sources_it": [
+      "Comune di Ferrara — Musei di Arte Antica, Palazzo Schifanoia",
+      "Video ufficiale: «Palazzo Schifanoia. Metamorfosi di una delizia degli Estensi» (Comune di Ferrara)"
+    ]
+  },
+  "heritage-of-words-and-sound": {
+    "id": "heritage-of-words-and-sound",
+    "title_en": "Museum News, Poetry and Music as Living Heritage",
+    "title_it": "Notizie dai musei, Poesia e Musica come patrimonio",
+    "abstract_en": "Exhibitions and excavations documented from official sources, alongside fifteenth-century poetry and the polyphony of the court of Ferrara.",
+    "abstract_it": "Mostre e scavi raccontati con fonte ufficiale, insieme alla poesia del Quattrocento e alla polifonia della corte di Ferrara.",
+    "blocks_en": [
+      {
+        "type": "p",
+        "text": "In the News section, MinervaLab Art documents what happens in museums and excavations directly from official institutional sources — such as the exhibition «Magnifico 1492» at Palazzo Pitti in Florence (3 December 2026 – 1 March 2027), dedicated to the collection of Lorenzo the Magnificent with over one hundred works."
+      },
+      {
+        "type": "p",
+        "text": "Poetry and Music are sister subsections of Cultural Heritage. Poetry presents six fifteenth-century texts with Italian and English translations. Music gathers listening guides from the court of Ferrara and European polyphony."
+      },
+      {
+        "type": "p",
+        "text": "Verses and musical notes were transmitted through manuscripts, printed editions and performances: they too are a heritage to know and preserve."
+      }
+    ],
+    "blocks_it": [
+      {
+        "type": "p",
+        "text": "Nella sezione News raccontiamo, con la fonte ufficiale, ciò che accade nei musei e negli scavi: ad esempio la mostra «Magnifico 1492» a Palazzo Pitti dal 3 dicembre 2026 al 1° marzo 2027, dedicata alla collezione di Lorenzo il Magnifico con più di cento opere."
+      },
+      {
+        "type": "p",
+        "text": "Poesia e Musica sono sottosezioni di Beni culturali. Poesia presenta sei testi del Quattrocento con traduzione italiana e inglese; Musica raccoglie ascolti dalla corte di Ferrara e dalla polifonia europea."
+      },
+      {
+        "type": "p",
+        "text": "Versi e note si sono trasmessi attraverso manoscritti, stampe ed esecuzioni: anche questo è patrimonio da conoscere e da custodire."
+      }
+    ],
+    "sources_en": [
+      "Gallerie degli Uffizi / Palazzo Pitti — Exhibition «Magnifico 1492» (official notice)",
+      "MinervaLab Art — Poetry & Music subsections"
+    ],
+    "sources_it": [
+      "Gallerie degli Uffizi / Palazzo Pitti — Mostra «Magnifico 1492» (comunicato ufficiale)",
+      "MinervaLab Art — Sottosezioni Poesia e Musica"
+    ]
+  }
+}

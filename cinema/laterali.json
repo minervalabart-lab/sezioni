@@ -1,0 +1,21 @@
+{
+  "andrei-rubl-v": [
+    {
+      "type": "image",
+      "img": "laterali_img_tematici/rublev_trinity.jpg",
+      "caption": "Andrei Rublëv, Trinity icon (c. 1411, State Tretyakov Gallery)",
+      "credit": "Andrei Rublev · 1412 · Wikimedia Commons · Public domain"
+    },
+    {
+      "type": "bio",
+      "name": "Andrei Rublëv",
+      "dates": "c. 1360–1430",
+      "text": "Russian medieval icon painter active in Moscow and Vladimir, author of the Trinity icon and subject of Andrei Tarkovsky’s 1966 film."
+    },
+    {
+      "type": "quote",
+      "text": "Dates checked on 3 December 2026 on the venues’ official pages.",
+      "author": "From this article"
+    }
+  ]
+}

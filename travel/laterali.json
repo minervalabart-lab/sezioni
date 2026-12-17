@@ -1,0 +1,74 @@
+{
+  "museo-picasso-and-the-casa-natal": [
+    {
+      "type": "image",
+      "img": "laterali_img_tematici/travel_malaga_alcazaba.jpg",
+      "caption": "Alcazaba of Málaga, historic citadel",
+      "credit": "Maksym Abramov · 2011-09-28 21:08:52 · Wikimedia Commons · CC BY-SA 2.0"
+    },
+    {
+      "type": "quote",
+      "text": "Il Museo Picasso Málaga occupa il Palacio de Buenavista, un palazzo andaluso del XVI secolo, tra Rinascimento e mudéjar.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The Museo Picasso Málaga occupies the Palacio de Buenavista, a sixteenth-century Andalusian palace, Renaissance and Mudéjar.",
+      "author": "From this article"
+    }
+  ],
+  "centre-pompidou-m-laga": [
+    {
+      "type": "image",
+      "img": "laterali_img_tematici/travel_malaga_alcazaba.jpg",
+      "caption": "Alcazaba of Málaga, historic citadel",
+      "credit": "Maksym Abramov · 2011-09-28 21:08:52 · Wikimedia Commons · CC BY-SA 2.0"
+    },
+    {
+      "type": "quote",
+      "text": "Sul porto, all’angolo dei muelles 1 e 2, il Cubo di vetro colorato ospita il Centre Pompidou Málaga , aperto il 28 marzo 2015.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "On the harbour, at the corner of quays 1 and 2, the coloured-glass Cube houses the Centre Pompidou Málaga , which opened on 28 March 2015.",
+      "author": "From this article"
+    }
+  ],
+  "museo-carmen-thyssen": [
+    {
+      "type": "quote",
+      "text": "Nel cuore del centro, in calle Compañía, il Museo Carmen Thyssen Málaga ha sede nel Palacio de Villalón, residenza nobiliare dei primi del Cinquecento, riformata e ampliata nel Settecento.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Through a loan of the Colección Carmen Thyssen, the rooms hold almost two hundred works of Spanish painting from the nineteenth and twentieth centuries, with a space also for the «Old Masters».",
+      "author": "From this article"
+    }
+  ],
+  "museo-de-m-laga": [
+    {
+      "type": "quote",
+      "text": "Il Museo de Málaga è nel Palacio de la Aduana, l’antica dogana sul porto.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The Museo de Málaga is in the Palacio de la Aduana, the old customs house on the harbour.",
+      "author": "From this article"
+    }
+  ],
+  "mucac": [
+    {
+      "type": "quote",
+      "text": "Quella de La Coracha, in Paseo de Reding 1, ha riaperto il 25 aprile 2025, con una prima presentazione delle collezioni («Ayer.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "La Coracha, at Paseo de Reding 1, reopened on 25 April 2025, with a first display of the collections («Ayer.",
+      "author": "From this article"
+    }
+  ]
+}

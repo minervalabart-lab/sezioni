@@ -1,0 +1,397 @@
+{
+  "generated": "v6",
+  "sections": [
+    {
+      "id": "poetry",
+      "title_en": "Poetry",
+      "title_it": "Poesia",
+      "url": "https://minervalabart.com/poesia",
+      "chapters": [
+        {
+          "id": "per-cominciare",
+          "title_en": "Start here",
+          "title_it": "Per cominciare",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "angelo-poliziano",
+          "title_en": "Angelo Poliziano",
+          "title_it": "Angelo Poliziano",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "lorenzo-de-medici",
+          "title_en": "Lorenzo de' Medici",
+          "title_it": "Lorenzo de' Medici",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "janus-pannonius",
+          "title_en": "Janus Pannonius",
+          "title_it": "Janus Pannonius",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "matteo-maria-boiardo",
+          "title_en": "Matteo Maria Boiardo",
+          "title_it": "Matteo Maria Boiardo",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "giovanni-pontano",
+          "title_en": "Giovanni Pontano",
+          "title_it": "Giovanni Pontano",
+          "visible": true,
+          "tipo": "articles"
+        },
+        {
+          "id": "serafino-aquilano",
+          "title_en": "Serafino Aquilano",
+          "title_it": "Serafino Aquilano",
+          "visible": true,
+          "tipo": "articles"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "breve-storia-della-poesia-italiana",
+      "title": "A Short History of Italian Poetry, from Sicily to the Renaissance Courts",
+      "title_it": "Breve storia della poesia italiana, dalla Sicilia alle corti del Rinascimento",
+      "section": "poetry",
+      "chapter": "per-cominciare",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Start here",
+      "abstract": "Where the poems in this section come from: three centuries of verse, from the court of Frederick II to the Florence of Lorenzo and the Ferrara of the Este.",
+      "abstract_it": "Da dove vengono le poesie di questa sezione: tre secoli di versi, dalla corte di Federico II alla Firenze di Lorenzo e alla Ferrara degli Este.",
+      "image": "img_sezioni/poetry/tavola_storia_poesia.jpg",
+      "image_caption": "The six poems of this section in their original MinervaLab Art sketches, created with AI",
+      "image_caption_it": "Le sei poesie della sezione nei loro schizzi originali MinervaLab Art, realizzati con IA",
+      "url": "https://minervalabart.com/poesia",
+      "viewer_url": "#/poetry/breve-storia-della-poesia-italiana",
+      "language": "en",
+      "has_it": true,
+      "links": [
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ]
+    },
+    {
+      "id": "i-mi-trovai-fanciulle-one-fair-morning",
+      "title": "I' mi trovai, fanciulle one fair morning",
+      "title_it": "I' mi trovai, fanciulle one fair morning",
+      "section": "poetry",
+      "chapter": "angelo-poliziano",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Angelo Poliziano",
+      "abstract": "Angelo Poliziano (1454-1494), ballata. The DBI places the ballate and rispetti after 1480: the Ippolita Leoncina celebrated in them was not born before 1464-65.",
+      "abstract_it": "Angelo Poliziano (1454-1494), ballata. The DBI places the ballate and rispetti after 1480: the Ippolita Leoncina celebrated in them was not born before 1464-65.",
+      "image": "img_sezioni/poetry/disegno_poliziano.jpg",
+      "image_caption": "Original drawing (red chalk) for MinervaLab Art, made with AI assistance, December 2026",
+      "url": "https://minervalabart.com/poesia#poesia-v3-poliziano",
+      "viewer_url": "#/poetry/i-mi-trovai-fanciulle-one-fair-morning",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "I. Two Place-Names",
+          "target": "../archaeology/index.html#/archaeology/i-two-place-names"
+        },
+        {
+          "text": "1. The historical and political setting: succession, legitimation, patronage",
+          "target": "../art/index.html#/art/1-the-historical-and-political-setting-succession-"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Disegno originale (sanguigna) per MinervaLab Art, realizzato con l’aiuto dell’IA, dicembre 2026"
+    },
+    {
+      "id": "canzona-di-bacco-quant-bella-giovinezza",
+      "title": "Canzona di Bacco Quant'è bella giovinezza",
+      "title_it": "Canzona di Bacco Quant'è bella giovinezza",
+      "section": "poetry",
+      "chapter": "lorenzo-de-medici",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Lorenzo de' Medici",
+      "abstract": "Lorenzo de' Medici , known as the Magnificent (1449-1492). According to the DBI it was written for the carnival of 1490 and is Lorenzo's «best-known and most moving…",
+      "abstract_it": "Lorenzo de' Medici , known as the Magnificent (1449-1492). According to the DBI it was written for the carnival of 1490 and is Lorenzo's «best-known and most moving…",
+      "image": "img_sezioni/poetry/_proposte_dot/poesia_bacco_dot_1200x1440.jpg",
+      "image_caption": "Original MinervaLab Art sketch created with AI for this poem",
+      "url": "https://minervalabart.com/poesia#poesia-v3-lorenzo",
+      "viewer_url": "#/poetry/canzona-di-bacco-quant-bella-giovinezza",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "III. Measuring Time",
+          "target": "../archaeology/index.html#/archaeology/iii-measuring-time"
+        },
+        {
+          "text": "5. Palazzo dei Diamanti",
+          "target": "../geography/index.html#/geography/5-palazzo-dei-diamanti"
+        },
+        {
+          "text": "“Magnifico 1492” is open at Palazzo Pitti: Lorenzo’s house, room by room",
+          "target": "../news/index.html#/news/magnifico-1492-is-open-at-palazzo-pitti-lorenzo-s-"
+        },
+        {
+          "text": "December dossier: Lorenzo the Magnificent, poet and patron or man of power?",
+          "target": "../news/index.html#/news/december-dossier-lorenzo-the-magnificent-poet-and-"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Schizzo originale di MinervaLab Art, realizzato con IA per questa poesia"
+    },
+    {
+      "id": "ad-leonellum-ferrariae-principem",
+      "title": "Ad Leonellum Ferrariae principem",
+      "title_it": "Ad Leonellum Ferrariae principem",
+      "section": "poetry",
+      "chapter": "janus-pannonius",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Janus Pannonius",
+      "abstract": "Janus Pannonius (1434-1472), Epigrammata , no. 6. Addressed to Leonello, lord of Ferrara until 1450: it therefore belongs to the poet's first years in Ferrara.",
+      "abstract_it": "Janus Pannonius (1434-1472), Epigrammata , no. 6. Addressed to Leonello, lord of Ferrara until 1450: it therefore belongs to the poet's first years in Ferrara.",
+      "image": "img_sezioni/poetry/disegno_leonello.jpg",
+      "image_caption": "Original drawing (charcoal on blue paper) for MinervaLab Art, made with AI assistance, December 2026",
+      "url": "https://minervalabart.com/poesia#poesia-v3-pannonio-leonellum",
+      "viewer_url": "#/poetry/ad-leonellum-ferrariae-principem",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "Laus Guarini in praise of the teacher",
+          "target": "#/poetry/laus-guarini-in-praise-of-the-teacher"
+        },
+        {
+          "text": "3. The hands: Crivelli, Russi and the supporting masters",
+          "target": "../art/index.html#/art/3-the-hands-crivelli-russi-and-the-supporting-mast"
+        },
+        {
+          "text": "6. From the ducal wardrobe to Habsburg exile",
+          "target": "../art/index.html#/art/6-from-the-ducal-wardrobe-to-habsburg-exile"
+        },
+        {
+          "text": "II. Turin, the First Museum of Egypt",
+          "target": "../archaeology/index.html#/archaeology/ii-turin-the-first-museum-of-egypt"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Disegno originale (carboncino su carta azzurra) per MinervaLab Art, realizzato con l’aiuto dell’IA, dicembre 2026"
+    },
+    {
+      "id": "laus-guarini-in-praise-of-the-teacher",
+      "title": "Laus Guarini in praise of the teacher",
+      "title_it": "Laus Guarini in praise of the teacher",
+      "section": "poetry",
+      "chapter": "janus-pannonius",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Janus Pannonius",
+      "abstract": "Janus Pannonius (1434-1472), Epigrammata , no. 7.",
+      "abstract_it": "Janus Pannonius (1434-1472), Epigrammata , no. 7.",
+      "image": "img_sezioni/poetry/disegno_guarino.jpg",
+      "image_caption": "Original drawing (bistre) for MinervaLab Art, made with AI assistance, December 2026",
+      "url": "https://minervalabart.com/poesia#poesia-v3-pannonio-guarini",
+      "viewer_url": "#/poetry/laus-guarini-in-praise-of-the-teacher",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "Ad Leonellum Ferrariae principem",
+          "target": "#/poetry/ad-leonellum-ferrariae-principem"
+        },
+        {
+          "text": "Janus Pannonius the student from the North",
+          "target": "../literature/index.html#/literature/janus-pannonius-the-student-from-the-north"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Disegno originale (bistro) per MinervaLab Art, realizzato con l’aiuto dell’IA, dicembre 2026"
+    },
+    {
+      "id": "il-canto-de-li-aug-i-di-frunda-in-frunda",
+      "title": "Il canto de li augéi di frunda in frunda",
+      "title_it": "Il canto de li augéi di frunda in frunda",
+      "section": "poetry",
+      "chapter": "matteo-maria-boiardo",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Matteo Maria Boiardo",
+      "abstract": "Matteo Maria Boiardo (1441-1494), Amorum libri , I, 6. The songbook was born of his love, from 1469, for Antonia Caprara; first printed at Reggio in 1499.",
+      "abstract_it": "Matteo Maria Boiardo (1441-1494), Amorum libri , I, 6. The songbook was born of his love, from 1469, for Antonia Caprara; first printed at Reggio in 1499.",
+      "image": "img_sezioni/poetry/disegno_boiardo.jpg",
+      "image_caption": "Original drawing (verdaccio) for MinervaLab Art, made with AI assistance, December 2026",
+      "url": "https://minervalabart.com/poesia#poesia-v3-boiardo",
+      "viewer_url": "#/poetry/il-canto-de-li-aug-i-di-frunda-in-frunda",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "Tito Vespasiano Strozzi the love poet and the magistrate",
+          "target": "../literature/index.html#/literature/tito-vespasiano-strozzi-the-love-poet-and-the-magi"
+        },
+        {
+          "text": "II. The Founders of the Discipline: Paolo Orsi and His Companions",
+          "target": "../archaeology/index.html#/archaeology/ii-the-founders-of-the-discipline-paolo-orsi-and-h"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Disegno originale (verdaccio) per MinervaLab Art, realizzato con l’aiuto dell’IA, dicembre 2026"
+    },
+    {
+      "id": "ad-batillam-laughter-and-tears",
+      "title": "Ad Batillam laughter and tears",
+      "title_it": "Ad Batillam laughter and tears",
+      "section": "poetry",
+      "chapter": "giovanni-pontano",
+      "date": "",
+      "sort_date": "",
+      "kicker": "Giovanni Pontano",
+      "abstract": "Giovanni Gioviano Pontano (1429-1503), Hendecasyllaborum seu Baiarum libri , I, 15: verses inspired by Catullus, composed mostly towards the end of the century,…",
+      "abstract_it": "Giovanni Gioviano Pontano (1429-1503), Hendecasyllaborum seu Baiarum libri , I, 15: verses inspired by Catullus, composed mostly towards the end of the century,…",
+      "image": "img_sezioni/poetry/_proposte_dot/poesia_batilla_pittore_dot_1200x1440.jpg",
+      "image_caption": "Original MinervaLab Art sketch created with AI for this poem",
+      "url": "https://minervalabart.com/poesia#poesia-v3-pontano",
+      "viewer_url": "#/poetry/ad-batillam-laughter-and-tears",
+      "language": "en",
+      "has_it": false,
+      "links": [
+        {
+          "text": "2. Massimo Pallottino and the birth of Etruscology",
+          "target": "../archaeology/index.html#/archaeology/2-massimo-pallottino-and-the-birth-of-etruscology"
+        },
+        {
+          "text": "De Sanctis · Storia della letteratura italiana: il libro intero",
+          "target": "https://it.wikisource.org/wiki/Storia_della_letteratura_italiana_(De_Sanctis_1890)"
+        }
+      ],
+      "related": [],
+      "audio": {},
+      "flags": {},
+      "visible": true,
+      "image_caption_it": "Schizzo originale di MinervaLab Art, realizzato con IA per questa poesia"
+    },
+    {
+      "id": "se-l-mio-cantar-qualche-dolceza-dona",
+      "title": "Se 'l mio cantar qualche dolceza dona (Strambotto 69)",
+      "title_it": "Se 'l mio cantar qualche dolceza dona (Strambotto 69)",
+      "section": "poetry",
+      "chapter": "serafino-aquilano",
+      "date": "",
+      "sort_date": "1500",
+      "kicker": "Serafino Aquilano",
+      "abstract": "Serafino Aquilano (1466–1500), strambotto from the Gonzaga court music circle of Isabella d'Este, transcribed directly from the 1516 Florence Giunta witness.",
+      "abstract_it": "Serafino Aquilano (1466–1500), strambotto legato alla musica di corte di Isabella d'Este a Mantova, trascritto direttamente dalla cinquecentina Giunta di Firenze (1516).",
+      "image": "img_sezioni/poetry/_proposte_dot/gonzaga_17dic/02_serafino_strambotto_schizzo.jpg",
+      "image_caption": "At a ruined window, a few strings seem to tremble by themselves. — Original MinervaLab Art sketch created with AI for this poem.",
+      "image_caption_it": "Nella finestra in rovina, poche corde sembrano vibrare da sole. — Schizzo originale di MinervaLab Art, realizzato con IA per questa poesia.",
+      "url": "https://minervalabart.com/poesia",
+      "viewer_url": "#/poetry/se-l-mio-cantar-qualche-dolceza-dona",
+      "language": "en",
+      "has_it": true,
+      "links": [
+        {
+          "text": "History → Gonzaga (Isabella d'Este & court culture)",
+          "target": "../gonzaga/index.html"
+        },
+        {
+          "text": "Music → 7. The court theatre and the music of the intermezzi",
+          "target": "../music/index.html#/music/7-the-court-theatre-and-the-music-of-the-intermezz"
+        }
+      ],
+      "related": []
+    }
+  ],
+  "showcase": [
+    {
+      "kind": "image",
+      "title": "I' mi trovai, fanciulle one fair morning",
+      "image": "img_sezioni/poetry/disegno_poliziano.jpg",
+      "text": "Angelo Poliziano (1454-1494), ballata. The DBI places the ballate and rispetti after 1480: the Ippolita Leoncina celebrated in them was not ",
+      "target": "#/poetry/i-mi-trovai-fanciulle-one-fair-morning"
+    },
+    {
+      "kind": "image",
+      "title": "Canzona di Bacco Quant'è bella giovinezza",
+      "image": "img_sezioni/poetry/_proposte_dot/poesia_bacco_dot_1200x1440.jpg",
+      "text": "Lorenzo de' Medici , known as the Magnificent (1449-1492). According to the DBI it was written for the carnival of 1490 and is Lorenzo's «be",
+      "target": "#/poetry/canzona-di-bacco-quant-bella-giovinezza"
+    },
+    {
+      "kind": "image",
+      "title": "Ad Leonellum Ferrariae principem",
+      "image": "img_sezioni/poetry/disegno_leonello.jpg",
+      "text": "Janus Pannonius (1434-1472), Epigrammata , no. 6. Addressed to Leonello, lord of Ferrara until 1450: it therefore belongs to the poet's firs",
+      "target": "#/poetry/ad-leonellum-ferrariae-principem"
+    },
+    {
+      "kind": "image",
+      "title": "Il canto de li augéi di frunda in frunda",
+      "image": "img_sezioni/poetry/disegno_boiardo.jpg",
+      "text": "Matteo Maria Boiardo (1441-1494), Amorum libri , I, 6. The songbook was born of his love, from 1469, for Antonia Caprara; first printed at R",
+      "target": "#/poetry/il-canto-de-li-aug-i-di-frunda-in-frunda"
+    },
+    {
+      "kind": "image",
+      "title": "Ad Batillam laughter and tears",
+      "image": "img_sezioni/poetry/_proposte_dot/poesia_batilla_pittore_dot_1200x1440.jpg",
+      "text": "Giovanni Gioviano Pontano (1429-1503), Hendecasyllaborum seu Baiarum libri , I, 15: verses inspired by Catullus, composed mostly towards the",
+      "target": "#/poetry/ad-batillam-laughter-and-tears"
+    },
+    {
+      "kind": "image",
+      "title": "Laus Guarini in praise of the teacher",
+      "image": "img_sezioni/poetry/disegno_guarino.jpg",
+      "text": "Janus Pannonius (1434-1472), Epigrammata , no. 7.",
+      "target": "#/poetry/laus-guarini-in-praise-of-the-teacher"
+    }
+  ]
+}

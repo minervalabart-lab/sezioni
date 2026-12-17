@@ -1,0 +1,3672 @@
+{
+  "sections": [
+    {
+      "id": "history",
+      "title": "History",
+      "title_it": "Storia",
+      "page": "../viewer/index.html",
+      "chapters": [
+        {
+          "id": "antiquity-middle-ages",
+          "title": "From Antiquity to the Middle Ages",
+          "title_it": "Dall’Antichità al Medioevo",
+          "tipo": "articles"
+        },
+        {
+          "id": "modern-age",
+          "title": "The Modern Age",
+          "title_it": "L’Età Moderna",
+          "tipo": "articles"
+        },
+        {
+          "id": "contemporary-age",
+          "title": "The Contemporary Age",
+          "title_it": "L’Età Contemporanea",
+          "tipo": "articles"
+        },
+        {
+          "id": "cities-of-history",
+          "title": "Cities of History",
+          "title_it": "Città della Storia",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "st-2027-03_roma",
+          "title": "The Ides of March",
+          "title_it": "Le Idi di Marzo",
+          "lang": "",
+          "chapter": "antiquity-middle-ages",
+          "image": "riferimenti/history_landing_v2/img/i00.jpg",
+          "href": "#/history/st-2027-03_roma"
+        },
+        {
+          "id": "st-2027-04_roma",
+          "title": "The Birthday of Rome: the Palatine and the Founding",
+          "title_it": "Il Natale di Roma: il Palatino e la fondazione",
+          "lang": "",
+          "chapter": "antiquity-middle-ages",
+          "image": "riferimenti/history_landing_v2/img/i01.webp",
+          "href": "#/history/st-2027-04_roma"
+        },
+        {
+          "id": "st-rivista_p02_storia_italia",
+          "title": "A Crown on Christmas Day, Rome 800",
+          "title_it": "Una corona il giorno di Natale, Roma 800",
+          "lang": "",
+          "chapter": "antiquity-middle-ages",
+          "image": "riferimenti/history_landing_v2/img/i02.jpg",
+          "href": "#/history/st-rivista_p02_storia_italia"
+        },
+        {
+          "id": "st-rivista_p03_storia_europa",
+          "title": "When Vesuvius Woke in December",
+          "title_it": "Quando il Vesuvio si svegliò a dicembre",
+          "lang": "",
+          "chapter": "modern-age",
+          "image": "riferimenti/history_landing_v2/img/i03.jpg",
+          "href": "#/history/st-rivista_p03_storia_europa"
+        },
+        {
+          "id": "santa-tecla-sanremo",
+          "title": "Santa Tecla, the Fort That Faced the Town",
+          "title_it": "Santa Tecla, il forte che guardava la città",
+          "lang": "",
+          "chapter": "modern-age",
+          "image": "riferimenti/history_landing_v2/img/i23_santa_tecla.jpg",
+          "href": "#/history/santa-tecla-sanremo"
+        },
+        {
+          "id": "st-2027-01_storia_mondo",
+          "title": "The First Fleet, 26 January 1788",
+          "title_it": "la First Fleet, 26 gennaio 1788",
+          "lang": "",
+          "chapter": "modern-age",
+          "image": "riferimenti/history_landing_v2/img/i04.jpg",
+          "href": "#/history/st-2027-01_storia_mondo"
+        },
+        {
+          "id": "napoleone-forli-medaglia",
+          "title": "Napoleon in Forlì: A City on Two Sides of a Medal",
+          "title_it": "Napoleone a Forlì, una città in due facce",
+          "lang": "",
+          "chapter": "modern-age",
+          "image": "",
+          "href": "#/history/napoleone-forli-medaglia"
+        },
+        {
+          "id": "st-2027-01_storia_italia",
+          "title": "The Birth of the Tricolore",
+          "title_it": "la nascita del Tricolore",
+          "lang": "",
+          "chapter": "modern-age",
+          "image": "riferimenti/history_landing_v2/img/i05.jpg",
+          "href": "#/history/st-2027-01_storia_italia"
+        },
+        {
+          "id": "st-2027-02_storia_europa",
+          "title": "The February Revolution, Paris 1848",
+          "title_it": "la rivoluzione di febbraio, Parigi 1848",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i06.jpg",
+          "href": "#/history/st-2027-02_storia_europa"
+        },
+        {
+          "id": "st-2027-02_storia_italia",
+          "title": "The Fall of Gaeta, 13 February 1861",
+          "title_it": "la resa di Gaeta, 13 febbraio 1861",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i07.webp",
+          "href": "#/history/st-2027-02_storia_italia"
+        },
+        {
+          "id": "st-2027-03_storia_italia",
+          "title": "17 March 1861: The Kingdom of Italy Is Proclaimed",
+          "title_it": "17 marzo 1861: nasce il Regno d'Italia",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i08.webp",
+          "href": "#/history/st-2027-03_storia_italia"
+        },
+        {
+          "id": "st-2027-01_storia_europa",
+          "title": "The Proclamation of the German Empire",
+          "title_it": "la proclamazione dell'Impero tedesco",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i09.webp",
+          "href": "#/history/st-2027-01_storia_europa"
+        },
+        {
+          "id": "st-rivista_p04_storia_mondo",
+          "title": "Twelve Seconds in December",
+          "title_it": "Dodici secondi di dicembre",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i10.jpg",
+          "href": "#/history/st-rivista_p04_storia_mondo"
+        },
+        {
+          "id": "st-2027-03_storia_mondo",
+          "title": "12 March 1930: Gandhi's Salt March",
+          "title_it": "12 marzo 1930: la Marcia del sale di Gandhi",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i11.webp",
+          "href": "#/history/st-2027-03_storia_mondo"
+        },
+        {
+          "id": "st-2027-04_storia_europa",
+          "title": "Guernica, 26 April 1937: a Market Day Under the Bombs",
+          "title_it": "Guernica, 26 aprile 1937: un giorno di mercato sotto le bombe",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i12.webp",
+          "href": "#/history/st-2027-04_storia_europa"
+        },
+        {
+          "id": "st-2027-04_storia_italia",
+          "title": "18 April 1948: the Republic's First Parliament",
+          "title_it": "18 aprile 1948: il primo parlamento della Repubblica",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i13.webp",
+          "href": "#/history/st-2027-04_storia_italia"
+        },
+        {
+          "id": "st-2027-03_storia_europa",
+          "title": "25 March 1957: The Treaties of Rome",
+          "title_it": "25 marzo 1957: i Trattati di Roma",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i14.webp",
+          "href": "#/history/st-2027-03_storia_europa"
+        },
+        {
+          "id": "st-2027-04_storia_mondo",
+          "title": "Gagarin, 12 April 1961: One Orbit, a New Age",
+          "title_it": "Gagarin, 12 aprile 1961: un'orbita, una nuova era",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i15.webp",
+          "href": "#/history/st-2027-04_storia_mondo"
+        },
+        {
+          "id": "st-2027-02_storia_mondo",
+          "title": "Mandela's Release, 11 February 1990",
+          "title_it": "la liberazione di Mandela, 11 febbraio 1990",
+          "lang": "",
+          "chapter": "contemporary-age",
+          "image": "riferimenti/history_landing_v2/img/i16.jpg",
+          "href": "#/history/st-2027-02_storia_mondo"
+        },
+        {
+          "id": "st-citta_venezia",
+          "title": "Venice: A Republic on the Water",
+          "title_it": "Venezia: una repubblica sull'acqua",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i17.jpg",
+          "href": "#/history/st-citta_venezia"
+        },
+        {
+          "id": "st-citta_genova",
+          "title": "Genoa: The Vertical Republic",
+          "title_it": "Genova: la repubblica verticale",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i18.webp",
+          "href": "#/history/st-citta_genova"
+        },
+        {
+          "id": "st-citta_palermo",
+          "title": "Palermo: A Mediterranean Palimpsest",
+          "title_it": "Palermo: un palinsesto mediterraneo",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i19.webp",
+          "href": "#/history/st-citta_palermo"
+        },
+        {
+          "id": "st-citta_napoli",
+          "title": "Naples: The Layered City",
+          "title_it": "Napoli: la città stratificata",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i20.webp",
+          "href": "#/history/st-citta_napoli"
+        },
+        {
+          "id": "st-citta_amsterdam",
+          "title": "Amsterdam: The Planned City",
+          "title_it": "Amsterdam: la città pianificata",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i21.jpg",
+          "href": "#/history/st-citta_amsterdam"
+        },
+        {
+          "id": "st-citta_vienna",
+          "title": "Vienna: From Fortress to Ringstrasse",
+          "title_it": "Vienna: da fortezza alla Ringstrasse",
+          "lang": "",
+          "chapter": "cities-of-history",
+          "image": "riferimenti/history_landing_v2/img/i22.jpg",
+          "href": "#/history/st-citta_vienna"
+        }
+      ]
+    },
+    {
+      "id": "archaeology",
+      "title": "Archaeology",
+      "title_it": "Archeologia",
+      "page": "../archaeology/index.html",
+      "chapters": [
+        {
+          "id": "how-we-know-what-we-know",
+          "title": "How we know what we know",
+          "title_it": "How we know what we know",
+          "tipo": "course"
+        },
+        {
+          "id": "the-premises-the-bronze-age-mediterranean",
+          "title": "The premises: the Bronze Age Mediterranean",
+          "title_it": "The premises: the Bronze Age Mediterranean",
+          "tipo": "course"
+        },
+        {
+          "id": "the-graeco-roman-world",
+          "title": "The Graeco-Roman world",
+          "title_it": "The Graeco-Roman world",
+          "tipo": "course"
+        },
+        {
+          "id": "the-other-peoples-of-ancient-italy-and-europe",
+          "title": "The other peoples of ancient Italy and Europe",
+          "title_it": "The other peoples of ancient Italy and Europe",
+          "tipo": "course"
+        },
+        {
+          "id": "from-late-antiquity-to-1453",
+          "title": "From late antiquity to 1453",
+          "title_it": "From late antiquity to 1453",
+          "tipo": "course"
+        },
+        {
+          "id": "archives-databases-institutes",
+          "title": "Archives, databases, institutes",
+          "title_it": "Archives, databases, institutes",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "how-the-earth-is-questioned",
+          "title": "How the Earth Is Questioned",
+          "title_it": "How the Earth Is Questioned",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "img_sezioni/ext_acbf0402fc07.jpg",
+          "href": "#/archaeology/how-the-earth-is-questioned"
+        },
+        {
+          "id": "i-leggere-gli-strati",
+          "title": "I. Leggere gli strati",
+          "title_it": "I. Leggere gli strati",
+          "lang": "it",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/i-leggere-gli-strati"
+        },
+        {
+          "id": "ii-vedere-senza-scavare",
+          "title": "II. Vedere senza scavare",
+          "title_it": "II. Vedere senza scavare",
+          "lang": "it",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/ii-vedere-senza-scavare"
+        },
+        {
+          "id": "iii-misurare-il-tempo",
+          "title": "III. Misurare il tempo",
+          "title_it": "III. Misurare il tempo",
+          "lang": "it",
+          "chapter": "how-we-know-what-we-know",
+          "image": "img_sezioni/ext_5086032dde73.jpg",
+          "href": "#/archaeology/iii-misurare-il-tempo"
+        },
+        {
+          "id": "iv-interrogare-i-corpi",
+          "title": "IV. Interrogare i corpi",
+          "title_it": "IV. Interrogare i corpi",
+          "lang": "it",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/iv-interrogare-i-corpi"
+        },
+        {
+          "id": "congedo",
+          "title": "Congedo",
+          "title_it": "Congedo",
+          "lang": "it",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/congedo"
+        },
+        {
+          "id": "proem",
+          "title": "Proem",
+          "title_it": "Proem",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/proem"
+        },
+        {
+          "id": "i-reading-the-layers",
+          "title": "I. Reading the Layers",
+          "title_it": "I. Reading the Layers",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/i-reading-the-layers"
+        },
+        {
+          "id": "ii-seeing-without-digging",
+          "title": "II. Seeing Without Digging",
+          "title_it": "II. Seeing Without Digging",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/ii-seeing-without-digging"
+        },
+        {
+          "id": "iii-measuring-time",
+          "title": "III. Measuring Time",
+          "title_it": "III. Measuring Time",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/iii-measuring-time"
+        },
+        {
+          "id": "iv-questioning-the-dead",
+          "title": "IV. Questioning the Dead",
+          "title_it": "IV. Questioning the Dead",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "",
+          "href": "#/archaeology/iv-questioning-the-dead"
+        },
+        {
+          "id": "envoi",
+          "title": "Envoi",
+          "title_it": "Envoi",
+          "lang": "en",
+          "chapter": "how-we-know-what-we-know",
+          "image": "img_sezioni/ext_3e656ba07d12.jpg",
+          "href": "#/archaeology/envoi"
+        },
+        {
+          "id": "crete-and-mycenae-the-aegean-in-the-bronze-age",
+          "title": "Crete and Mycenae: The Aegean in the Bronze Age",
+          "title_it": "Crete and Mycenae: The Aegean in the Bronze Age",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_9f4275cda045.jpg",
+          "href": "#/archaeology/crete-and-mycenae-the-aegean-in-the-bronze-age"
+        },
+        {
+          "id": "1-lo-stato-della-ricerca",
+          "title": "1. Lo stato della ricerca",
+          "title_it": "1. Lo stato della ricerca",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_341852d037f3.jpg",
+          "href": "#/archaeology/1-lo-stato-della-ricerca"
+        },
+        {
+          "id": "2-i-fondatori-della-disciplina",
+          "title": "2. I fondatori della disciplina",
+          "title_it": "2. I fondatori della disciplina",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_1c970722f455.jpg",
+          "href": "#/archaeology/2-i-fondatori-della-disciplina"
+        },
+        {
+          "id": "3-i-luoghi",
+          "title": "3. I luoghi",
+          "title_it": "3. I luoghi",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_08dba95b84d9.jpg",
+          "href": "#/archaeology/3-i-luoghi"
+        },
+        {
+          "id": "1-the-state-of-research",
+          "title": "1. The state of research",
+          "title_it": "1. The state of research",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/1-the-state-of-research"
+        },
+        {
+          "id": "2-the-founders-of-the-discipline",
+          "title": "2. The founders of the discipline",
+          "title_it": "2. The founders of the discipline",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/2-the-founders-of-the-discipline"
+        },
+        {
+          "id": "3-the-places",
+          "title": "3. The places",
+          "title_it": "3. The places",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_c9f8583d9d8b.jpg",
+          "href": "#/archaeology/3-the-places"
+        },
+        {
+          "id": "the-island-of-towers",
+          "title": "The Island of Towers",
+          "title_it": "The Island of Towers",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_40138ac9fbbb.jpg",
+          "href": "#/archaeology/the-island-of-towers"
+        },
+        {
+          "id": "i-giovanni-lilliu-e-la-collina-di-barumini",
+          "title": "I. Giovanni Lilliu e la collina di Barumini",
+          "title_it": "I. Giovanni Lilliu e la collina di Barumini",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/i-giovanni-lilliu-e-la-collina-di-barumini"
+        },
+        {
+          "id": "ii-un-isola-nel-mare-di-tutti",
+          "title": "II. Un'isola nel mare di tutti",
+          "title_it": "II. Un'isola nel mare di tutti",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/ii-un-isola-nel-mare-di-tutti"
+        },
+        {
+          "id": "iii-i-giganti-di-mont-e-prama",
+          "title": "III. I Giganti di Mont'e Prama",
+          "title_it": "III. I Giganti di Mont'e Prama",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iii-i-giganti-di-mont-e-prama"
+        },
+        {
+          "id": "iv-seimila-anni-nel-dna",
+          "title": "IV. Seimila anni nel DNA",
+          "title_it": "IV. Seimila anni nel DNA",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iv-seimila-anni-nel-dna"
+        },
+        {
+          "id": "i-giovanni-lilliu-and-the-hill-of-barumini",
+          "title": "I. Giovanni Lilliu and the Hill of Barumini",
+          "title_it": "I. Giovanni Lilliu and the Hill of Barumini",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/i-giovanni-lilliu-and-the-hill-of-barumini"
+        },
+        {
+          "id": "ii-an-island-in-everyone-s-sea",
+          "title": "II. An Island in Everyone's Sea",
+          "title_it": "II. An Island in Everyone's Sea",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/ii-an-island-in-everyone-s-sea"
+        },
+        {
+          "id": "iii-the-giants-of-mont-e-prama",
+          "title": "III. The Giants of Mont'e Prama",
+          "title_it": "III. The Giants of Mont'e Prama",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iii-the-giants-of-mont-e-prama"
+        },
+        {
+          "id": "iv-six-thousand-years-in-dna",
+          "title": "IV. Six Thousand Years in DNA",
+          "title_it": "IV. Six Thousand Years in DNA",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iv-six-thousand-years-in-dna"
+        },
+        {
+          "id": "towards-the-east",
+          "title": "Towards the East",
+          "title_it": "Towards the East",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_542f409b9c7f.jpg",
+          "href": "#/archaeology/towards-the-east"
+        },
+        {
+          "id": "i-pisa-e-parigi-sul-nilo",
+          "title": "I. Pisa e Parigi sul Nilo",
+          "title_it": "I. Pisa e Parigi sul Nilo",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/i-pisa-e-parigi-sul-nilo"
+        },
+        {
+          "id": "ii-torino-il-primo-museo-dell-egitto",
+          "title": "II. Torino, il primo museo dell'Egitto",
+          "title_it": "II. Torino, il primo museo dell'Egitto",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "img_sezioni/ext_82c153048cd9.jpg",
+          "href": "#/archaeology/ii-torino-il-primo-museo-dell-egitto"
+        },
+        {
+          "id": "iii-ebla-la-citt-che-parlava-una-lingua-sconosciut",
+          "title": "III. Ebla, la città che parlava una lingua sconosciuta",
+          "title_it": "III. Ebla, la città che parlava una lingua sconosciuta",
+          "lang": "it",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iii-ebla-la-citt-che-parlava-una-lingua-sconosciut"
+        },
+        {
+          "id": "i-pisa-and-paris-on-the-nile",
+          "title": "I. Pisa and Paris on the Nile",
+          "title_it": "I. Pisa and Paris on the Nile",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/i-pisa-and-paris-on-the-nile"
+        },
+        {
+          "id": "ii-turin-the-first-museum-of-egypt",
+          "title": "II. Turin, the First Museum of Egypt",
+          "title_it": "II. Turin, the First Museum of Egypt",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/ii-turin-the-first-museum-of-egypt"
+        },
+        {
+          "id": "iii-ebla-the-city-that-spoke-an-unknown-tongue",
+          "title": "III. Ebla, the City That Spoke an Unknown Tongue",
+          "title_it": "III. Ebla, the City That Spoke an Unknown Tongue",
+          "lang": "en",
+          "chapter": "the-premises-the-bronze-age-mediterranean",
+          "image": "",
+          "href": "#/archaeology/iii-ebla-the-city-that-spoke-an-unknown-tongue"
+        },
+        {
+          "id": "where-the-west-learnt-to-write",
+          "title": "Where the West Learnt to Write",
+          "title_it": "Where the West Learnt to Write",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_296a32e0a4a5.jpg",
+          "href": "#/archaeology/where-the-west-learnt-to-write"
+        },
+        {
+          "id": "i-un-isola-all-imbocco-del-golfo-pithekoussai",
+          "title": "I. Un'isola all'imbocco del golfo: Pithekoussai",
+          "title_it": "I. Un'isola all'imbocco del golfo: Pithekoussai",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_9229ae2026f2.jpg",
+          "href": "#/archaeology/i-un-isola-all-imbocco-del-golfo-pithekoussai"
+        },
+        {
+          "id": "ii-i-padri-della-ricerca-paolo-orsi-e-i-suoi-compa",
+          "title": "II. I padri della ricerca: Paolo Orsi e i suoi compagni di strada",
+          "title_it": "II. I padri della ricerca: Paolo Orsi e i suoi compagni di strada",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/ii-i-padri-della-ricerca-paolo-orsi-e-i-suoi-compa"
+        },
+        {
+          "id": "iii-atene-la-piazza-e-il-metodo",
+          "title": "III. Atene: la piazza e il metodo",
+          "title_it": "III. Atene: la piazza e il metodo",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/iii-atene-la-piazza-e-il-metodo"
+        },
+        {
+          "id": "iv-l-occidente-greco-nell-ultimo-lustro",
+          "title": "IV. L'Occidente greco nell'ultimo lustro",
+          "title_it": "IV. L'Occidente greco nell'ultimo lustro",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/iv-l-occidente-greco-nell-ultimo-lustro"
+        },
+        {
+          "id": "i-an-island-at-the-mouth-of-the-gulf-pithekoussai",
+          "title": "I. An Island at the Mouth of the Gulf: Pithekoussai",
+          "title_it": "I. An Island at the Mouth of the Gulf: Pithekoussai",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/i-an-island-at-the-mouth-of-the-gulf-pithekoussai"
+        },
+        {
+          "id": "ii-the-founders-of-the-discipline-paolo-orsi-and-h",
+          "title": "II. The Founders of the Discipline: Paolo Orsi and His Companions",
+          "title_it": "II. The Founders of the Discipline: Paolo Orsi and His Companions",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/ii-the-founders-of-the-discipline-paolo-orsi-and-h"
+        },
+        {
+          "id": "iii-athens-the-square-and-the-method",
+          "title": "III. Athens: the Square and the Method",
+          "title_it": "III. Athens: the Square and the Method",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/iii-athens-the-square-and-the-method"
+        },
+        {
+          "id": "iv-the-greek-west-in-the-last-five-years",
+          "title": "IV. The Greek West in the Last Five Years",
+          "title_it": "IV. The Greek West in the Last Five Years",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/iv-the-greek-west-in-the-last-five-years"
+        },
+        {
+          "id": "the-etruscans-the-state-of-knowledge-and-the-histo",
+          "title": "The Etruscans: The State of Knowledge and the History of a Discipline",
+          "title_it": "The Etruscans: The State of Knowledge and the History of a Discipline",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_bcfb443bdc67.jpg",
+          "href": "#/archaeology/the-etruscans-the-state-of-knowledge-and-the-histo"
+        },
+        {
+          "id": "2-massimo-pallottino-e-la-nascita-dell-etruscologi",
+          "title": "2. Massimo Pallottino e la nascita dell'etruscologia",
+          "title_it": "2. Massimo Pallottino e la nascita dell'etruscologia",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/2-massimo-pallottino-e-la-nascita-dell-etruscologi"
+        },
+        {
+          "id": "3-la-geografia-delle-citt",
+          "title": "3. La geografia delle città",
+          "title_it": "3. La geografia delle città",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_db7343cf6e5b.jpg",
+          "href": "#/archaeology/3-la-geografia-delle-citt"
+        },
+        {
+          "id": "4-spina-un-emporio-fra-due-mondi",
+          "title": "4. Spina, un emporio fra due mondi",
+          "title_it": "4. Spina, un emporio fra due mondi",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_9859fcc9c633.jpg",
+          "href": "#/archaeology/4-spina-un-emporio-fra-due-mondi"
+        },
+        {
+          "id": "2-massimo-pallottino-and-the-birth-of-etruscology",
+          "title": "2. Massimo Pallottino and the birth of Etruscology",
+          "title_it": "2. Massimo Pallottino and the birth of Etruscology",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/2-massimo-pallottino-and-the-birth-of-etruscology"
+        },
+        {
+          "id": "3-the-geography-of-the-cities",
+          "title": "3. The geography of the cities",
+          "title_it": "3. The geography of the cities",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/3-the-geography-of-the-cities"
+        },
+        {
+          "id": "4-spina-an-emporium-between-two-worlds",
+          "title": "4. Spina, an emporium between two worlds",
+          "title_it": "4. Spina, an emporium between two worlds",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_2d60019b4a3e.jpg",
+          "href": "#/archaeology/4-spina-an-emporium-between-two-worlds"
+        },
+        {
+          "id": "rome-through-her-cities-the-forum-pompeii-ostia-aq",
+          "title": "Rome Through Her Cities: the Forum, Pompeii, Ostia, Aquileia",
+          "title_it": "Rome Through Her Cities: the Forum, Pompeii, Ostia, Aquileia",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_233976ac05f4.jpg",
+          "href": "#/archaeology/rome-through-her-cities-the-forum-pompeii-ostia-aq"
+        },
+        {
+          "id": "1-una-scelta-di-metodo",
+          "title": "1. Una scelta di metodo",
+          "title_it": "1. Una scelta di metodo",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/1-una-scelta-di-metodo"
+        },
+        {
+          "id": "2-il-foro-e-la-lezione-di-giacomo-boni",
+          "title": "2. Il Foro, e la lezione di Giacomo Boni",
+          "title_it": "2. Il Foro, e la lezione di Giacomo Boni",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/2-il-foro-e-la-lezione-di-giacomo-boni"
+        },
+        {
+          "id": "3-pompei-da-fiorelli-alla-regio-ix",
+          "title": "3. Pompei: da Fiorelli alla Regio IX",
+          "title_it": "3. Pompei: da Fiorelli alla Regio IX",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_03bf5c7f23b4.jpg",
+          "href": "#/archaeology/3-pompei-da-fiorelli-alla-regio-ix"
+        },
+        {
+          "id": "4-ostia-e-porto-vedere-senza-scavare",
+          "title": "4. Ostia e Porto: vedere senza scavare",
+          "title_it": "4. Ostia e Porto: vedere senza scavare",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_75cc73202b48.jpg",
+          "href": "#/archaeology/4-ostia-e-porto-vedere-senza-scavare"
+        },
+        {
+          "id": "5-aquileia-citt-di-frontiera",
+          "title": "5. Aquileia, città di frontiera",
+          "title_it": "5. Aquileia, città di frontiera",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_14b568936aff.jpg",
+          "href": "#/archaeology/5-aquileia-citt-di-frontiera"
+        },
+        {
+          "id": "6-che-cosa-si-cerca-oggi",
+          "title": "6. Che cosa si cerca oggi",
+          "title_it": "6. Che cosa si cerca oggi",
+          "lang": "it",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/6-che-cosa-si-cerca-oggi"
+        },
+        {
+          "id": "1-a-choice-of-method",
+          "title": "1. A choice of method",
+          "title_it": "1. A choice of method",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/1-a-choice-of-method"
+        },
+        {
+          "id": "2-the-forum-and-the-lesson-of-giacomo-boni",
+          "title": "2. The Forum, and the lesson of Giacomo Boni",
+          "title_it": "2. The Forum, and the lesson of Giacomo Boni",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/2-the-forum-and-the-lesson-of-giacomo-boni"
+        },
+        {
+          "id": "3-pompeii-from-fiorelli-to-regio-ix",
+          "title": "3. Pompeii: from Fiorelli to Regio IX",
+          "title_it": "3. Pompeii: from Fiorelli to Regio IX",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/3-pompeii-from-fiorelli-to-regio-ix"
+        },
+        {
+          "id": "4-ostia-and-portus-seeing-without-digging",
+          "title": "4. Ostia and Portus: seeing without digging",
+          "title_it": "4. Ostia and Portus: seeing without digging",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/4-ostia-and-portus-seeing-without-digging"
+        },
+        {
+          "id": "5-aquileia-a-frontier-city",
+          "title": "5. Aquileia, a frontier city",
+          "title_it": "5. Aquileia, a frontier city",
+          "lang": "",
+          "chapter": "the-graeco-roman-world",
+          "image": "",
+          "href": "#/archaeology/5-aquileia-a-frontier-city"
+        },
+        {
+          "id": "6-what-is-sought-today",
+          "title": "6. What is sought today",
+          "title_it": "6. What is sought today",
+          "lang": "en",
+          "chapter": "the-graeco-roman-world",
+          "image": "img_sezioni/ext_8ce0865a1df8.jpg",
+          "href": "#/archaeology/6-what-is-sought-today"
+        },
+        {
+          "id": "the-western-phoenicians",
+          "title": "The Western Phoenicians",
+          "title_it": "The Western Phoenicians",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "img_sezioni/ext_b7226c05fd32.jpg",
+          "href": "#/archaeology/the-western-phoenicians"
+        },
+        {
+          "id": "i-mozia-l-isola-di-un-mercante-inglese",
+          "title": "I. Mozia, l'isola di un mercante inglese",
+          "title_it": "I. Mozia, l'isola di un mercante inglese",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "img_sezioni/ext_f6284986c7ac.jpg",
+          "href": "#/archaeology/i-mozia-l-isola-di-un-mercante-inglese"
+        },
+        {
+          "id": "ii-nora-e-la-pietra-che-nomina-la-sardegna",
+          "title": "II. Nora e la pietra che nomina la Sardegna",
+          "title_it": "II. Nora e la pietra che nomina la Sardegna",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/ii-nora-e-la-pietra-che-nomina-la-sardegna"
+        },
+        {
+          "id": "iii-che-cosa-vuol-dire-fenicio",
+          "title": "III. Che cosa vuol dire «fenicio»",
+          "title_it": "III. Che cosa vuol dire «fenicio»",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/iii-che-cosa-vuol-dire-fenicio"
+        },
+        {
+          "id": "i-motya-an-english-merchant-s-island",
+          "title": "I. Motya, an English Merchant's Island",
+          "title_it": "I. Motya, an English Merchant's Island",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/i-motya-an-english-merchant-s-island"
+        },
+        {
+          "id": "ii-nora-and-the-stone-that-names-sardinia",
+          "title": "II. Nora and the Stone That Names Sardinia",
+          "title_it": "II. Nora and the Stone That Names Sardinia",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/ii-nora-and-the-stone-that-names-sardinia"
+        },
+        {
+          "id": "iii-what-phoenician-means",
+          "title": "III. What \"Phoenician\" Means",
+          "title_it": "III. What \"Phoenician\" Means",
+          "lang": "",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/iii-what-phoenician-means"
+        },
+        {
+          "id": "the-celts-south-of-the-alps",
+          "title": "The Celts South of the Alps",
+          "title_it": "The Celts South of the Alps",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "img_sezioni/ext_70eeb7316450.jpg",
+          "href": "#/archaeology/the-celts-south-of-the-alps"
+        },
+        {
+          "id": "i-due-nomi-di-luogo",
+          "title": "I. Due nomi di luogo",
+          "title_it": "I. Due nomi di luogo",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/i-due-nomi-di-luogo"
+        },
+        {
+          "id": "ii-prima-dei-galli-la-cultura-di-golasecca",
+          "title": "II. Prima dei Galli: la cultura di Golasecca",
+          "title_it": "II. Prima dei Galli: la cultura di Golasecca",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "img_sezioni/ext_2961f3ffc4de.jpg",
+          "href": "#/archaeology/ii-prima-dei-galli-la-cultura-di-golasecca"
+        },
+        {
+          "id": "iii-la-discesa-del-iv-secolo",
+          "title": "III. La discesa del IV secolo",
+          "title_it": "III. La discesa del IV secolo",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/iii-la-discesa-del-iv-secolo"
+        },
+        {
+          "id": "iv-monte-bibele-una-convivenza-documentata",
+          "title": "IV. Monte Bibele: una convivenza documentata",
+          "title_it": "IV. Monte Bibele: una convivenza documentata",
+          "lang": "",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "img_sezioni/ext_804412efee04.jpg",
+          "href": "#/archaeology/iv-monte-bibele-una-convivenza-documentata"
+        },
+        {
+          "id": "v-e-spina",
+          "title": "V. E Spina?",
+          "title_it": "V. E Spina?",
+          "lang": "",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/v-e-spina"
+        },
+        {
+          "id": "i-two-place-names",
+          "title": "I. Two Place-Names",
+          "title_it": "I. Two Place-Names",
+          "lang": "it",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/i-two-place-names"
+        },
+        {
+          "id": "ii-before-the-gauls-the-golasecca-culture",
+          "title": "II. Before the Gauls: the Golasecca Culture",
+          "title_it": "II. Before the Gauls: the Golasecca Culture",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/ii-before-the-gauls-the-golasecca-culture"
+        },
+        {
+          "id": "iii-the-descent-of-the-fourth-century",
+          "title": "III. The Descent of the Fourth Century",
+          "title_it": "III. The Descent of the Fourth Century",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/iii-the-descent-of-the-fourth-century"
+        },
+        {
+          "id": "iv-monte-bibele-a-documented-coexistence",
+          "title": "IV. Monte Bibele: a Documented Coexistence",
+          "title_it": "IV. Monte Bibele: a Documented Coexistence",
+          "lang": "",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/iv-monte-bibele-a-documented-coexistence"
+        },
+        {
+          "id": "v-and-spina",
+          "title": "V. And Spina?",
+          "title_it": "V. And Spina?",
+          "lang": "en",
+          "chapter": "the-other-peoples-of-ancient-italy-and-europe",
+          "image": "",
+          "href": "#/archaeology/v-and-spina"
+        },
+        {
+          "id": "ravenna-thrice-a-capital-from-the-western-empire-t",
+          "title": "Ravenna, Thrice a Capital: From the Western Empire to the Patrimony of St Peter",
+          "title_it": "Ravenna, Thrice a Capital: From the Western Empire to the Patrimony of St Peter",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "img_sezioni/ext_c51bb9d71550.jpg",
+          "href": "#/archaeology/ravenna-thrice-a-capital-from-the-western-empire-t"
+        },
+        {
+          "id": "1-perch-ravenna",
+          "title": "1. Perché Ravenna",
+          "title_it": "1. Perché Ravenna",
+          "lang": "",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/1-perch-ravenna"
+        },
+        {
+          "id": "2-una-citt-di-acque-e-la-sua-continuit-adriatica",
+          "title": "2. Una città di acque, e la sua continuità adriatica",
+          "title_it": "2. Una città di acque, e la sua continuità adriatica",
+          "lang": "it",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/2-una-citt-di-acque-e-la-sua-continuit-adriatica"
+        },
+        {
+          "id": "3-classe-il-porto-la-citt-lo-scavo",
+          "title": "3. Classe: il porto, la città, lo scavo",
+          "title_it": "3. Classe: il porto, la città, lo scavo",
+          "lang": "it",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "img_sezioni/ext_e0dff09d69ac.jpg",
+          "href": "#/archaeology/3-classe-il-porto-la-citt-lo-scavo"
+        },
+        {
+          "id": "4-i-mosaici-e-chi-li-ha-salvati",
+          "title": "4. I mosaici, e chi li ha salvati",
+          "title_it": "4. I mosaici, e chi li ha salvati",
+          "lang": "it",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/4-i-mosaici-e-chi-li-ha-salvati"
+        },
+        {
+          "id": "5-dall-esarca-al-papa",
+          "title": "5. Dall'esarca al papa",
+          "title_it": "5. Dall'esarca al papa",
+          "lang": "it",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/5-dall-esarca-al-papa"
+        },
+        {
+          "id": "6-ci-che-resta-aperto",
+          "title": "6. Ciò che resta aperto",
+          "title_it": "6. Ciò che resta aperto",
+          "lang": "it",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/6-ci-che-resta-aperto"
+        },
+        {
+          "id": "1-why-ravenna",
+          "title": "1. Why Ravenna",
+          "title_it": "1. Why Ravenna",
+          "lang": "",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/1-why-ravenna"
+        },
+        {
+          "id": "2-a-city-of-waters-and-its-adriatic-continuity",
+          "title": "2. A city of waters, and its Adriatic continuity",
+          "title_it": "2. A city of waters, and its Adriatic continuity",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/2-a-city-of-waters-and-its-adriatic-continuity"
+        },
+        {
+          "id": "3-classe-the-harbour-the-town-the-excavation",
+          "title": "3. Classe: the harbour, the town, the excavation",
+          "title_it": "3. Classe: the harbour, the town, the excavation",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/3-classe-the-harbour-the-town-the-excavation"
+        },
+        {
+          "id": "4-the-mosaics-and-those-who-saved-them",
+          "title": "4. The mosaics, and those who saved them",
+          "title_it": "4. The mosaics, and those who saved them",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/4-the-mosaics-and-those-who-saved-them"
+        },
+        {
+          "id": "5-from-the-exarch-to-the-pope",
+          "title": "5. From the exarch to the pope",
+          "title_it": "5. From the exarch to the pope",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "",
+          "href": "#/archaeology/5-from-the-exarch-to-the-pope"
+        },
+        {
+          "id": "6-what-remains-open",
+          "title": "6. What remains open",
+          "title_it": "6. What remains open",
+          "lang": "en",
+          "chapter": "from-late-antiquity-to-1453",
+          "image": "img_sezioni/ext_9e979578db0d.jpg",
+          "href": "#/archaeology/6-what-remains-open"
+        },
+        {
+          "id": "il-guerriero-di-jalisco-letto-dalla-posa",
+          "title": "Il guerriero di Jalisco, letto dalla posa",
+          "title_it": "Il guerriero di Jalisco, letto dalla posa",
+          "lang": "it",
+          "chapter": "archives-databases-institutes",
+          "image": "",
+          "href": "#/archaeology/il-guerriero-di-jalisco-letto-dalla-posa"
+        },
+        {
+          "id": "quando-un-vaso-nasca-prende-volto",
+          "title": "Quando un vaso Nasca prende volto",
+          "title_it": "Quando un vaso Nasca prende volto",
+          "lang": "",
+          "chapter": "archives-databases-institutes",
+          "image": "",
+          "href": "#/archaeology/quando-un-vaso-nasca-prende-volto"
+        },
+        {
+          "id": "la-vernice-nera-di-alicante",
+          "title": "La vernice nera di Alicante",
+          "title_it": "La vernice nera di Alicante",
+          "lang": "it",
+          "chapter": "archives-databases-institutes",
+          "image": "",
+          "href": "#/archaeology/la-vernice-nera-di-alicante"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "title_it": "Architettura",
+      "page": "../architecture/index.html",
+      "chapters": [
+        {
+          "id": "un-aula-aperta-a-chi-voglia-sedersi",
+          "title": "An Open Classroom for Anyone Who Wishes to Sit Down",
+          "title_it": "Un’aula, aperta a chi voglia sedersi",
+          "tipo": "course"
+        },
+        {
+          "id": "lezione-1-anteprima",
+          "title": "Lesson 1 — Preview",
+          "title_it": "Lezione 1 — Anteprima",
+          "tipo": "course"
+        },
+        {
+          "id": "lezione-2-anteprima",
+          "title": "Lesson 2 — Preview",
+          "title_it": "Lezione 2 — Anteprima",
+          "tipo": "course"
+        }
+      ],
+      "articles": [
+        {
+          "id": "ideas-and-the-american-city-1840-1893-the-last-end",
+          "title": "Ideas and the American City, 1840–1893: the Last Ends of Architecture, Parks, Richardson, the Chicago Fire and the Chicago School",
+          "title_it": "Ideas and the American City, 1840–1893: the Last Ends of Architecture, Parks, Richardson, the Chicago Fire and the Chicago School",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/ideas-and-the-american-city-1840-1893-the-last-end"
+        },
+        {
+          "id": "le-idee-e-la-citt-americana-1840-1893-l-escatologi",
+          "title": "Le idee e la città americana, 1840–1893: l’escatologia dell’architettura, i parchi, Richardson, l’incendio di Chicago e la Scuola di Chicago",
+          "title_it": "Le idee e la città americana, 1840–1893: l’escatologia dell’architettura, i parchi, Richardson, l’incendio di Chicago e la Scuola di Chicago",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/le-idee-e-la-citt-americana-1840-1893-l-escatologi"
+        },
+        {
+          "id": "john-wellborn-root-and-louis-sullivan-the-tall-off",
+          "title": "John Wellborn Root and Louis Sullivan: The Tall Office Building and the Art of Ornament",
+          "title_it": "John Wellborn Root and Louis Sullivan: The Tall Office Building and the Art of Ornament",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/john-wellborn-root-and-louis-sullivan-the-tall-off"
+        },
+        {
+          "id": "john-wellborn-root-e-louis-sullivan-l-alto-palazzo",
+          "title": "John Wellborn Root e Louis Sullivan: l’alto palazzo per uffici e l’arte dell’ornamento",
+          "title_it": "John Wellborn Root e Louis Sullivan: l’alto palazzo per uffici e l’arte dell’ornamento",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/john-wellborn-root-e-louis-sullivan-l-alto-palazzo"
+        },
+        {
+          "id": "the-white-city-the-world-s-columbian-exposition-of",
+          "title": "The White City: the World’s Columbian Exposition of 1893 and the City Beautiful",
+          "title_it": "The White City: the World’s Columbian Exposition of 1893 and the City Beautiful",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/the-white-city-the-world-s-columbian-exposition-of"
+        },
+        {
+          "id": "la-white-city-l-esposizione-colombiana-del-1893-e-",
+          "title": "La White City: l’Esposizione colombiana del 1893 e la City Beautiful",
+          "title_it": "La White City: l’Esposizione colombiana del 1893 e la City Beautiful",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/la-white-city-l-esposizione-colombiana-del-1893-e-"
+        },
+        {
+          "id": "rome-drawn-nolli-1748-piranesi-vasi",
+          "title": "Rome drawn: Nolli (1748), Piranesi, Vasi",
+          "title_it": "Rome drawn: Nolli (1748), Piranesi, Vasi",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/rome-drawn-nolli-1748-piranesi-vasi"
+        },
+        {
+          "id": "roma-disegnata-nolli-1748-piranesi-vasi",
+          "title": "Roma disegnata: Nolli (1748), Piranesi, Vasi",
+          "title_it": "Roma disegnata: Nolli (1748), Piranesi, Vasi",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/roma-disegnata-nolli-1748-piranesi-vasi"
+        },
+        {
+          "id": "venice-jacopo-de-barbari-and-the-city-as-a-single-",
+          "title": "Venice: Jacopo de’ Barbari and the city as a single image, 1500",
+          "title_it": "Venice: Jacopo de’ Barbari and the city as a single image, 1500",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/venice-jacopo-de-barbari-and-the-city-as-a-single-"
+        },
+        {
+          "id": "venezia-jacopo-de-barbari-e-la-citt-come-una-sola-",
+          "title": "Venezia: Jacopo de’ Barbari e la città come una sola immagine, 1500",
+          "title_it": "Venezia: Jacopo de’ Barbari e la città come una sola immagine, 1500",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/venezia-jacopo-de-barbari-e-la-citt-come-una-sola-"
+        },
+        {
+          "id": "florence-the-capital-and-the-modern-plan",
+          "title": "Florence: the capital and the modern plan",
+          "title_it": "Florence: the capital and the modern plan",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/florence-the-capital-and-the-modern-plan"
+        },
+        {
+          "id": "firenze-la-capitale-e-il-piano-moderno",
+          "title": "Firenze: la capitale e il piano moderno",
+          "title_it": "Firenze: la capitale e il piano moderno",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/firenze-la-capitale-e-il-piano-moderno"
+        },
+        {
+          "id": "genoa-strada-nuova-and-the-palazzi-dei-rolli",
+          "title": "Genoa: Strada Nuova and the Palazzi dei Rolli",
+          "title_it": "Genoa: Strada Nuova and the Palazzi dei Rolli",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/genoa-strada-nuova-and-the-palazzi-dei-rolli"
+        },
+        {
+          "id": "genova-strada-nuova-e-i-palazzi-dei-rolli",
+          "title": "Genova: Strada Nuova e i Palazzi dei Rolli",
+          "title_it": "Genova: Strada Nuova e i Palazzi dei Rolli",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/genova-strada-nuova-e-i-palazzi-dei-rolli"
+        },
+        {
+          "id": "turin-the-baroque-capital-and-the-orthogonal-city",
+          "title": "Turin: the Baroque capital and the orthogonal city",
+          "title_it": "Turin: the Baroque capital and the orthogonal city",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/turin-the-baroque-capital-and-the-orthogonal-city"
+        },
+        {
+          "id": "torino-la-capitale-barocca-e-la-citt-ortogonale",
+          "title": "Torino: la capitale barocca e la città ortogonale",
+          "title_it": "Torino: la capitale barocca e la città ortogonale",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/torino-la-capitale-barocca-e-la-citt-ortogonale"
+        },
+        {
+          "id": "naples-and-the-risanamento",
+          "title": "Naples and the Risanamento",
+          "title_it": "Naples and the Risanamento",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/naples-and-the-risanamento"
+        },
+        {
+          "id": "napoli-e-il-risanamento",
+          "title": "Napoli e il Risanamento",
+          "title_it": "Napoli e il Risanamento",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/napoli-e-il-risanamento"
+        },
+        {
+          "id": "bologna-city-of-porticoes",
+          "title": "Bologna, city of porticoes",
+          "title_it": "Bologna, city of porticoes",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/bologna-city-of-porticoes"
+        },
+        {
+          "id": "bologna-citt-dei-portici",
+          "title": "Bologna, città dei portici",
+          "title_it": "Bologna, città dei portici",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/bologna-citt-dei-portici"
+        },
+        {
+          "id": "palermo-via-maqueda-and-the-quattro-canti",
+          "title": "Palermo: Via Maqueda and the Quattro Canti",
+          "title_it": "Palermo: Via Maqueda and the Quattro Canti",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/palermo-via-maqueda-and-the-quattro-canti"
+        },
+        {
+          "id": "palermo-via-maqueda-e-i-quattro-canti",
+          "title": "Palermo: Via Maqueda e i Quattro Canti",
+          "title_it": "Palermo: Via Maqueda e i Quattro Canti",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/palermo-via-maqueda-e-i-quattro-canti"
+        },
+        {
+          "id": "lecce-and-the-baroque-of-lecce-stone",
+          "title": "Lecce and the baroque of Lecce stone",
+          "title_it": "Lecce and the baroque of Lecce stone",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/lecce-and-the-baroque-of-lecce-stone"
+        },
+        {
+          "id": "lecce-e-il-barocco-di-pietra-leccese",
+          "title": "Lecce e il barocco di pietra leccese",
+          "title_it": "Lecce e il barocco di pietra leccese",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/lecce-e-il-barocco-di-pietra-leccese"
+        },
+        {
+          "id": "eur-and-the-palazzo-della-civilt-italiana-the-squa",
+          "title": "EUR and the Palazzo della Civiltà Italiana (the Square Colosseum), 1938–43",
+          "title_it": "EUR and the Palazzo della Civiltà Italiana (the Square Colosseum), 1938–43",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/eur-and-the-palazzo-della-civilt-italiana-the-squa"
+        },
+        {
+          "id": "l-eur-e-il-palazzo-della-civilt-italiana-il-coloss",
+          "title": "L’EUR e il Palazzo della Civiltà Italiana (il Colosseo Quadrato), 1938–43",
+          "title_it": "L’EUR e il Palazzo della Civiltà Italiana (il Colosseo Quadrato), 1938–43",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/l-eur-e-il-palazzo-della-civilt-italiana-il-coloss"
+        },
+        {
+          "id": "the-studio",
+          "title": "The Studio",
+          "title_it": "The Studio",
+          "lang": "en",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/the-studio"
+        },
+        {
+          "id": "il-laboratorio",
+          "title": "Il Laboratorio",
+          "title_it": "Il Laboratorio",
+          "lang": "it",
+          "chapter": "un-aula-aperta-a-chi-voglia-sedersi",
+          "image": "",
+          "href": "#/architecture/il-laboratorio"
+        },
+        {
+          "id": "ideas-and-the-american-city-1840-1893",
+          "title": "Ideas and the American City, 1840–1893",
+          "title_it": "Ideas and the American City, 1840–1893",
+          "lang": "en",
+          "chapter": "lezione-1-anteprima",
+          "image": "img_sezioni/ext_20f197c68531.jpg",
+          "href": "#/architecture/ideas-and-the-american-city-1840-1893"
+        },
+        {
+          "id": "le-idee-e-la-citt-americana-1840-1893",
+          "title": "Le idee e la città americana, 1840–1893",
+          "title_it": "Le idee e la città americana, 1840–1893",
+          "lang": "it",
+          "chapter": "lezione-1-anteprima",
+          "image": "img_sezioni/ext_b9349bf99c89.jpg",
+          "href": "#/architecture/le-idee-e-la-citt-americana-1840-1893"
+        },
+        {
+          "id": "john-wellborn-root-and-louis-sullivan",
+          "title": "John Wellborn Root and Louis Sullivan",
+          "title_it": "John Wellborn Root and Louis Sullivan",
+          "lang": "en",
+          "chapter": "lezione-2-anteprima",
+          "image": "img_sezioni/ext_a9b12c321fac.jpg",
+          "href": "#/architecture/john-wellborn-root-and-louis-sullivan"
+        },
+        {
+          "id": "john-wellborn-root-e-louis-sullivan",
+          "title": "John Wellborn Root e Louis Sullivan",
+          "title_it": "John Wellborn Root e Louis Sullivan",
+          "lang": "",
+          "chapter": "lezione-2-anteprima",
+          "image": "img_sezioni/ext_f4a4519c0ab4.jpg",
+          "href": "#/architecture/john-wellborn-root-e-louis-sullivan"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title": "Art",
+      "title_it": "Arte",
+      "page": "../art/index.html",
+      "chapters": [
+        {
+          "id": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "title": "The liturgy of sovereignty: the Bible of Borso d'Este between workshop contract, heraldic programme and strategies of legitimation",
+          "title_it": "The liturgy of sovereignty: the Bible of Borso d'Este between workshop contract, heraldic programme and strategies of legitimation",
+          "tipo": "articles"
+        },
+        {
+          "id": "ver-sacrum-from-the-italic-rite-to-the-vienna-sece",
+          "title": "Ver sacrum: from the Italic rite to the Vienna Secession",
+          "title_it": "Ver sacrum: from the Italic rite to the Vienna Secession",
+          "tipo": "articles"
+        },
+        {
+          "id": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "title": "Was Lorenzo the patron of all the Florence we admire, or only of part of it?",
+          "title_it": "Was Lorenzo the patron of all the Florence we admire, or only of part of it?",
+          "tipo": "articles"
+        },
+        {
+          "id": "the-este-court-in-the-15th-century",
+          "title": "The Este court in the 15th century",
+          "title_it": "The Este court in the 15th century",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "3-the-hands-crivelli-russi-and-the-supporting-mast",
+          "title": "3. The hands: Crivelli, Russi and the supporting masters",
+          "title_it": "3. The hands: Crivelli, Russi and the supporting masters",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/3-the-hands-crivelli-russi-and-the-supporting-mast"
+        },
+        {
+          "id": "4-material-structure-and-decorative-programme",
+          "title": "4. Material structure and decorative programme",
+          "title_it": "4. Material structure and decorative programme",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/4-material-structure-and-decorative-programme"
+        },
+        {
+          "id": "5-arms-and-devices-a-semantics-of-power",
+          "title": "5. Arms and devices: a semantics of power",
+          "title_it": "5. Arms and devices: a semantics of power",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "img_sezioni/ext_020c15c7b9fa.jpg",
+          "href": "#/art/5-arms-and-devices-a-semantics-of-power"
+        },
+        {
+          "id": "6-from-the-ducal-wardrobe-to-habsburg-exile",
+          "title": "6. From the ducal wardrobe to Habsburg exile",
+          "title_it": "6. From the ducal wardrobe to Habsburg exile",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/6-from-the-ducal-wardrobe-to-habsburg-exile"
+        },
+        {
+          "id": "7-giovanni-treccani-s-repurchase-1923",
+          "title": "7. Giovanni Treccani's repurchase (1923)",
+          "title_it": "7. Giovanni Treccani's repurchase (1923)",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/7-giovanni-treccani-s-repurchase-1923"
+        },
+        {
+          "id": "the-critical-debate",
+          "title": "The critical debate",
+          "title_it": "The critical debate",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/the-critical-debate"
+        },
+        {
+          "id": "dress-at-the-end-of-the-15th-century",
+          "title": "Dress at the end of the 15th century",
+          "title_it": "Dress at the end of the 15th century",
+          "lang": "",
+          "chapter": "the-liturgy-of-sovereignty-the-bible-of-borso-d-es",
+          "image": "",
+          "href": "#/art/dress-at-the-end-of-the-15th-century"
+        },
+        {
+          "id": "1-the-historical-and-political-setting-succession-",
+          "title": "1. The historical and political setting: succession, legitimation, patronage",
+          "title_it": "1. The historical and political setting: succession, legitimation, patronage",
+          "lang": "",
+          "chapter": "ver-sacrum-from-the-italic-rite-to-the-vienna-sece",
+          "image": "",
+          "href": "#/art/1-the-historical-and-political-setting-succession-"
+        },
+        {
+          "id": "2-the-workshop-the-contract-of-11-july-1455",
+          "title": "2. The workshop: the contract of 11 July 1455",
+          "title_it": "2. The workshop: the contract of 11 July 1455",
+          "lang": "",
+          "chapter": "ver-sacrum-from-the-italic-rite-to-the-vienna-sece",
+          "image": "",
+          "href": "#/art/2-the-workshop-the-contract-of-11-july-1455"
+        },
+        {
+          "id": "the-battle-of-san-romano",
+          "title": "The Battle of San Romano",
+          "title_it": "The Battle of San Romano",
+          "lang": "",
+          "chapter": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "image": "img_sezioni/ext_d760ce5d6622.jpg",
+          "href": "#/art/the-battle-of-san-romano"
+        },
+        {
+          "id": "the-medici-spiritello",
+          "title": "The Medici Spiritello",
+          "title_it": "The Medici Spiritello",
+          "lang": "",
+          "chapter": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "image": "img_sezioni/ext_9513728fb235.jpg",
+          "href": "#/art/the-medici-spiritello"
+        },
+        {
+          "id": "two-unfinished-works",
+          "title": "Two unfinished works",
+          "title_it": "Two unfinished works",
+          "lang": "",
+          "chapter": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "image": "img_sezioni/ext_0927975eb48a.jpg",
+          "href": "#/art/two-unfinished-works"
+        },
+        {
+          "id": "lav-r-med-lorenzo-s-precious-stones",
+          "title": "LAV·R·MED. Lorenzo's precious stones",
+          "title_it": "LAV·R·MED. Lorenzo's precious stones",
+          "lang": "",
+          "chapter": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "image": "img_sezioni/ext_ea2fd5a559f6.jpg",
+          "href": "#/art/lav-r-med-lorenzo-s-precious-stones"
+        },
+        {
+          "id": "verrocchio-s-workshop",
+          "title": "Verrocchio's workshop",
+          "title_it": "Verrocchio's workshop",
+          "lang": "",
+          "chapter": "was-lorenzo-the-patron-of-all-the-florence-we-admi",
+          "image": "img_sezioni/ext_d9511cfb5709.jpg",
+          "href": "#/art/verrocchio-s-workshop"
+        },
+        {
+          "id": "quello-che-beatrice-vede-a-occhi-chiusi",
+          "title": "Quello che Beatrice vede a occhi chiusi",
+          "title_it": "Quello che Beatrice vede a occhi chiusi",
+          "lang": "",
+          "chapter": "the-este-court-in-the-15th-century",
+          "image": "",
+          "href": "#/art/quello-che-beatrice-vede-a-occhi-chiusi"
+        },
+        {
+          "id": "courbet-a-chillon-un-castello-che-appartiene-al-la",
+          "title": "Courbet a Chillon: un castello che appartiene al lago",
+          "title_it": "Courbet a Chillon: un castello che appartiene al lago",
+          "lang": "",
+          "chapter": "the-este-court-in-the-15th-century",
+          "image": "",
+          "href": "#/art/courbet-a-chillon-un-castello-che-appartiene-al-la"
+        },
+        {
+          "id": "fauno-e-capra-una-scena-costruita-attorno-al-vuoto",
+          "title": "Fauno e capra: una scena costruita attorno al vuoto",
+          "title_it": "Fauno e capra: una scena costruita attorno al vuoto",
+          "lang": "",
+          "chapter": "the-este-court-in-the-15th-century",
+          "image": "",
+          "href": "#/art/fauno-e-capra-una-scena-costruita-attorno-al-vuoto"
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "title": "Books",
+      "title_it": "Libri",
+      "page": "../books/index.html",
+      "chapters": [
+        {
+          "id": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "title": "November: Leonello d'Este and the Belfiore studiolo",
+          "title_it": "November: Leonello d'Este and the Belfiore studiolo",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "from-the-archive-two-open-access-books",
+          "title": "From the archive: two open-access books",
+          "title_it": "From the archive: two open-access books",
+          "lang": "",
+          "chapter": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "image": "",
+          "href": "#/books/from-the-archive-two-open-access-books"
+        },
+        {
+          "id": "demetrio-s-three-books",
+          "title": "Demetrio's three books",
+          "title_it": "Demetrio's three books",
+          "lang": "",
+          "chapter": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "image": "",
+          "href": "#/books/demetrio-s-three-books"
+        },
+        {
+          "id": "new-in-2026",
+          "title": "New in 2026",
+          "title_it": "New in 2026",
+          "lang": "",
+          "chapter": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "image": "",
+          "href": "#/books/new-in-2026"
+        },
+        {
+          "id": "where-to-find-them",
+          "title": "Where to find them",
+          "title_it": "Where to find them",
+          "lang": "",
+          "chapter": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "image": "",
+          "href": "#/books/where-to-find-them"
+        },
+        {
+          "id": "want-to-know-who-we-are",
+          "title": "Want to know who we are?",
+          "title_it": "Want to know who we are?",
+          "lang": "",
+          "chapter": "november-leonello-d-este-and-the-belfiore-studiolo",
+          "image": "",
+          "href": "#/books/want-to-know-who-we-are"
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "title": "Cinema",
+      "title_it": "Cinema",
+      "page": "../cinema/index.html",
+      "chapters": [
+        {
+          "id": "cinema",
+          "title": "Cinema",
+          "title_it": "Cinema",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "bellissima",
+          "title": "Bellissima",
+          "title_it": "Bellissima",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_4e4c0322d295.jpg",
+          "href": "#/cinema/bellissima"
+        },
+        {
+          "id": "storie-parallele",
+          "title": "Storie parallele",
+          "title_it": "Storie parallele",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_1eb03b8a7bfe.jpg",
+          "href": "#/cinema/storie-parallele"
+        },
+        {
+          "id": "fjord",
+          "title": "Fjord",
+          "title_it": "Fjord",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_25890672e79a.jpg",
+          "href": "#/cinema/fjord"
+        },
+        {
+          "id": "succeder-questa-notte",
+          "title": "Succederà questa notte",
+          "title_it": "Succederà questa notte",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_f8d3601ce6d0.jpg",
+          "href": "#/cinema/succeder-questa-notte"
+        },
+        {
+          "id": "kiki-s-delivery-service",
+          "title": "Kiki’s Delivery Service",
+          "title_it": "Kiki’s Delivery Service",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_9eb0162928da.jpg",
+          "href": "#/cinema/kiki-s-delivery-service"
+        },
+        {
+          "id": "l-innocente",
+          "title": "L’innocente",
+          "title_it": "L’innocente",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_efe6fa41f184.jpg",
+          "href": "#/cinema/l-innocente"
+        },
+        {
+          "id": "an-angel-at-my-table",
+          "title": "An Angel at My Table",
+          "title_it": "An Angel at My Table",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_87197089ebaa.jpg",
+          "href": "#/cinema/an-angel-at-my-table"
+        },
+        {
+          "id": "north-by-northwest",
+          "title": "North by Northwest",
+          "title_it": "North by Northwest",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_c3cae0e62865.jpg",
+          "href": "#/cinema/north-by-northwest"
+        },
+        {
+          "id": "la-hora-de-los-valientes",
+          "title": "La hora de los valientes",
+          "title_it": "La hora de los valientes",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_75578898601e.jpg",
+          "href": "#/cinema/la-hora-de-los-valientes"
+        },
+        {
+          "id": "the-cabinet-of-dr-caligari",
+          "title": "The Cabinet of Dr. Caligari",
+          "title_it": "The Cabinet of Dr. Caligari",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_33b51a75ea8d.jpg",
+          "href": "#/cinema/the-cabinet-of-dr-caligari"
+        },
+        {
+          "id": "bright-star",
+          "title": "Bright Star",
+          "title_it": "Bright Star",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_db1b7fa10fdf.jpg",
+          "href": "#/cinema/bright-star"
+        },
+        {
+          "id": "amarcord",
+          "title": "Amarcord",
+          "title_it": "Amarcord",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_f3972a6bc123.jpg",
+          "href": "#/cinema/amarcord"
+        },
+        {
+          "id": "memoria",
+          "title": "Memoria",
+          "title_it": "Memoria",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_4aedb10f7679.jpg",
+          "href": "#/cinema/memoria"
+        },
+        {
+          "id": "butterfly-jam",
+          "title": "Butterfly Jam",
+          "title_it": "Butterfly Jam",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_02a93394c695.jpg",
+          "href": "#/cinema/butterfly-jam"
+        },
+        {
+          "id": "sabrina",
+          "title": "Sabrina",
+          "title_it": "Sabrina",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_41eda1fef7b7.jpg",
+          "href": "#/cinema/sabrina"
+        },
+        {
+          "id": "last-year-at-marienbad",
+          "title": "Last Year at Marienbad",
+          "title_it": "Last Year at Marienbad",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_901e12c80ab7.jpg",
+          "href": "#/cinema/last-year-at-marienbad"
+        },
+        {
+          "id": "persona",
+          "title": "Persona",
+          "title_it": "Persona",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_91233fdfcb4f.jpg",
+          "href": "#/cinema/persona"
+        },
+        {
+          "id": "metropolis",
+          "title": "Metropolis",
+          "title_it": "Metropolis",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_55712274a9e9.jpg",
+          "href": "#/cinema/metropolis"
+        },
+        {
+          "id": "palavra-e-utopia",
+          "title": "Palavra e Utopia",
+          "title_it": "Palavra e Utopia",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_21431fdb0dc0.jpg",
+          "href": "#/cinema/palavra-e-utopia"
+        },
+        {
+          "id": "stalker",
+          "title": "Stalker",
+          "title_it": "Stalker",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_720c93f46420.jpg",
+          "href": "#/cinema/stalker"
+        },
+        {
+          "id": "elevator-to-the-gallows",
+          "title": "Elevator to the Gallows",
+          "title_it": "Elevator to the Gallows",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_6ef00eff5588.jpg",
+          "href": "#/cinema/elevator-to-the-gallows"
+        },
+        {
+          "id": "nostalghia",
+          "title": "Nostalghia",
+          "title_it": "Nostalghia",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_b3ceea34e198.jpg",
+          "href": "#/cinema/nostalghia"
+        },
+        {
+          "id": "the-mirror",
+          "title": "The Mirror",
+          "title_it": "The Mirror",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_16146784d177.jpg",
+          "href": "#/cinema/the-mirror"
+        },
+        {
+          "id": "andrei-rubl-v",
+          "title": "Andrei Rublëv",
+          "title_it": "Andrei Rublëv",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "",
+          "href": "#/cinema/andrei-rubl-v"
+        }
+      ]
+    },
+    {
+      "id": "comics",
+      "title": "Comics",
+      "title_it": "Fumetti",
+      "page": "../comics/index.html",
+      "chapters": [
+        {
+          "id": "comics",
+          "title": "Comics",
+          "title_it": "Fumetti",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "histoire-de-m-jabot",
+          "title": "Histoire de M. Jabot",
+          "title_it": "Histoire de M. Jabot",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/histoire-de-m-jabot"
+        },
+        {
+          "id": "histoire-de-la-sainte-russie",
+          "title": "Histoire de la Sainte Russie",
+          "title_it": "Histoire de la Sainte Russie",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/histoire-de-la-sainte-russie"
+        },
+        {
+          "id": "max-und-moritz",
+          "title": "Max und Moritz",
+          "title_it": "Max und Moritz",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/max-und-moritz"
+        },
+        {
+          "id": "ally-sloper",
+          "title": "Ally Sloper",
+          "title_it": "Ally Sloper",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/ally-sloper"
+        },
+        {
+          "id": "la-famille-fenouillard",
+          "title": "La Famille Fenouillard",
+          "title_it": "La Famille Fenouillard",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/la-famille-fenouillard"
+        },
+        {
+          "id": "the-yellow-kid",
+          "title": "The Yellow Kid",
+          "title_it": "The Yellow Kid",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/the-yellow-kid"
+        },
+        {
+          "id": "weary-willie-e-tired-tim",
+          "title": "Weary Willie e Tired Tim",
+          "title_it": "Weary Willie e Tired Tim",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/weary-willie-e-tired-tim"
+        },
+        {
+          "id": "l-inconnue-du-bal-de-l-op-ra",
+          "title": "L’inconnue du bal de l’Opéra",
+          "title_it": "L’inconnue du bal de l’Opéra",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/l-inconnue-du-bal-de-l-op-ra"
+        },
+        {
+          "id": "the-upside-downs",
+          "title": "The Upside Downs",
+          "title_it": "The Upside Downs",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/the-upside-downs"
+        },
+        {
+          "id": "happy-hooligan",
+          "title": "Happy Hooligan",
+          "title_it": "Happy Hooligan",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/happy-hooligan"
+        },
+        {
+          "id": "little-nemo-in-slumberland",
+          "title": "Little Nemo in Slumberland",
+          "title_it": "Little Nemo in Slumberland",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/little-nemo-in-slumberland"
+        },
+        {
+          "id": "the-brownies",
+          "title": "The Brownies",
+          "title_it": "The Brownies",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/the-brownies"
+        },
+        {
+          "id": "ciuffettino",
+          "title": "Ciuffettino",
+          "title_it": "Ciuffettino",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/ciuffettino"
+        },
+        {
+          "id": "buster-brown",
+          "title": "Buster Brown",
+          "title_it": "Buster Brown",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/buster-brown"
+        },
+        {
+          "id": "les-pieds-nickel-s",
+          "title": "Les Pieds Nickelés",
+          "title_it": "Les Pieds Nickelés",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/les-pieds-nickel-s"
+        },
+        {
+          "id": "schizzo",
+          "title": "Schizzo",
+          "title_it": "Schizzo",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/schizzo"
+        },
+        {
+          "id": "bringing-up-father",
+          "title": "Bringing Up Father",
+          "title_it": "Bringing Up Father",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/bringing-up-father"
+        },
+        {
+          "id": "b-cassine-pendant-la-guerre",
+          "title": "Bécassine pendant la Guerre",
+          "title_it": "Bécassine pendant la Guerre",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/b-cassine-pendant-la-guerre"
+        },
+        {
+          "id": "mutt-and-jeff",
+          "title": "Mutt and Jeff",
+          "title_it": "Mutt and Jeff",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/mutt-and-jeff"
+        },
+        {
+          "id": "krazy-kat",
+          "title": "Krazy Kat",
+          "title_it": "Krazy Kat",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/krazy-kat"
+        },
+        {
+          "id": "g-d-on-traverse-l-atlantique",
+          "title": "Gédéon traverse l’Atlantique",
+          "title_it": "Gédéon traverse l’Atlantique",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/g-d-on-traverse-l-atlantique"
+        },
+        {
+          "id": "vater-und-sohn",
+          "title": "Vater und Sohn",
+          "title_it": "Vater und Sohn",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/vater-und-sohn"
+        },
+        {
+          "id": "alongside-in-the-arts",
+          "title": "Alongside, in The Arts",
+          "title_it": "Alongside, in The Arts",
+          "lang": "",
+          "chapter": "comics",
+          "image": "",
+          "href": "#/comics/alongside-in-the-arts"
+        }
+      ]
+    },
+    {
+      "id": "cultural-heritage",
+      "title": "Cultural Heritage",
+      "title_it": "Beni culturali",
+      "page": "../cultural-heritage/index.html",
+      "chapters": [
+        {
+          "id": "museums-and-patrimony",
+          "title": "Museums, Palaces and Living Heritage",
+          "title_it": "Musei, palazzi e patrimonio vivo",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "museums-and-heritage-overview",
+          "title": "Cultural Heritage: Museums and Patrimony",
+          "title_it": "Beni culturali: musei e patrimonio",
+          "lang": "",
+          "chapter": "museums-and-patrimony",
+          "image": "riferimenti/history_landing_v2/img/i28.webp",
+          "href": "#/cultural-heritage/museums-and-heritage-overview"
+        },
+        {
+          "id": "where-to-see-este-ferrara",
+          "title": "Where to See Este Ferrara",
+          "title_it": "Dove vedere la Ferrara estense",
+          "lang": "",
+          "chapter": "museums-and-patrimony",
+          "image": "riferimenti/history_landing_v2/img/i33.webp",
+          "href": "#/cultural-heritage/where-to-see-este-ferrara"
+        },
+        {
+          "id": "palazzo-schifanoia-ferrara",
+          "title": "Palazzo Schifanoia and the Hall of the Months",
+          "title_it": "Palazzo Schifanoia e il Salone dei Mesi",
+          "lang": "",
+          "chapter": "museums-and-patrimony",
+          "image": "riferimenti/history_landing_v2/img/i29.webp",
+          "href": "#/cultural-heritage/palazzo-schifanoia-ferrara"
+        },
+        {
+          "id": "heritage-of-words-and-sound",
+          "title": "Museum News, Poetry and Music as Living Heritage",
+          "title_it": "Notizie dai musei, Poesia e Musica come patrimonio",
+          "lang": "",
+          "chapter": "museums-and-patrimony",
+          "image": "riferimenti/history_landing_v2/img/i37.webp",
+          "href": "#/cultural-heritage/heritage-of-words-and-sound"
+        }
+      ]
+    },
+    {
+      "id": "documentaries",
+      "title": "Documentaries",
+      "title_it": "Documentari",
+      "page": "../documentaries/index.html",
+      "chapters": [
+        {
+          "id": "gli-este",
+          "title": "Gli Este",
+          "title_it": "Gli Este",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "fortified-villages-of-the-garfagnana",
+          "title": "Fortified villages of the Garfagnana",
+          "title_it": "Fortified villages of the Garfagnana",
+          "lang": "",
+          "chapter": "gli-este",
+          "image": "",
+          "href": "#/documentaries/fortified-villages-of-the-garfagnana"
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Gallery",
+      "title_it": "Galleria",
+      "page": "../gallery/index.html",
+      "chapters": [
+        {
+          "id": "gallery",
+          "title": "Gallery",
+          "title_it": "Gallery",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "florence-the-house-of-lorenzo",
+          "title": "Florence, the house of Lorenzo",
+          "title_it": "Florence, the house of Lorenzo",
+          "lang": "",
+          "chapter": "gallery",
+          "image": "img_sezioni/ext_68de90ff4a5b.jpg",
+          "href": "#/gallery/florence-the-house-of-lorenzo"
+        },
+        {
+          "id": "leonello-d-este",
+          "title": "Leonello d'Este",
+          "title_it": "Leonello d'Este",
+          "lang": "",
+          "chapter": "gallery",
+          "image": "img_sezioni/ext_d760ce5d6622.jpg",
+          "href": "#/gallery/leonello-d-este"
+        },
+        {
+          "id": "spina-etruscan-city-of-the-delta",
+          "title": "Spina, Etruscan city of the Delta",
+          "title_it": "Spina, Etruscan city of the Delta",
+          "lang": "",
+          "chapter": "gallery",
+          "image": "",
+          "href": "#/gallery/spina-etruscan-city-of-the-delta"
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "title_it": "Geografia",
+      "page": "../geography/index.html",
+      "chapters": [
+        {
+          "id": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "title": "A city designed by the prince: Ercole I d'Este, Biagio Rossetti and the Addizione Erculea (1492-1510)",
+          "title_it": "A city designed by the prince: Ercole I d'Este, Biagio Rossetti and the Addizione Erculea (1492-1510)",
+          "tipo": "articles"
+        },
+        {
+          "id": "interactive-map-ferrara-in-1656",
+          "title": "Interactive map: Ferrara in 1656",
+          "title_it": "Interactive map: Ferrara in 1656",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "3-the-division-into-plots-the-duke-the-engineer-th",
+          "title": "3. The division into plots: the duke, the engineer, the patrons",
+          "title_it": "3. The division into plots: the duke, the engineer, the patrons",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/3-the-division-into-plots-the-duke-the-engineer-th"
+        },
+        {
+          "id": "4-the-axes-and-the-quadrivio-degli-angeli",
+          "title": "4. The axes and the Quadrivio degli Angeli",
+          "title_it": "4. The axes and the Quadrivio degli Angeli",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/4-the-axes-and-the-quadrivio-degli-angeli"
+        },
+        {
+          "id": "5-palazzo-dei-diamanti",
+          "title": "5. Palazzo dei Diamanti",
+          "title_it": "5. Palazzo dei Diamanti",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/5-palazzo-dei-diamanti"
+        },
+        {
+          "id": "6-piazza-nuova-the-gardens-and-the-void",
+          "title": "6. Piazza Nuova, the gardens and the void",
+          "title_it": "6. Piazza Nuova, the gardens and the void",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/6-piazza-nuova-the-gardens-and-the-void"
+        },
+        {
+          "id": "7-the-walls-of-the-addizione",
+          "title": "7. The walls of the Addizione",
+          "title_it": "7. The walls of the Addizione",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/7-the-walls-of-the-addizione"
+        },
+        {
+          "id": "8-from-the-city-to-the-territory-unesco-recognitio",
+          "title": "8. From the city to the territory: UNESCO recognition",
+          "title_it": "8. From the city to the territory: UNESCO recognition",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/8-from-the-city-to-the-territory-unesco-recognitio"
+        },
+        {
+          "id": "the-critical-debate",
+          "title": "The critical debate",
+          "title_it": "The critical debate",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/the-critical-debate"
+        },
+        {
+          "id": "1-from-the-salt-war-to-the-first-land-purchases-14",
+          "title": "1. From the Salt War to the first land purchases (1482-1490)",
+          "title_it": "1. From the Salt War to the first land purchases (1482-1490)",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/1-from-the-salt-war-to-the-first-land-purchases-14"
+        },
+        {
+          "id": "2-the-moat-of-1492-and-the-timing-of-the-works",
+          "title": "2. The moat of 1492 and the timing of the works",
+          "title_it": "2. The moat of 1492 and the timing of the works",
+          "lang": "",
+          "chapter": "a-city-designed-by-the-prince-ercole-i-d-este-biag",
+          "image": "",
+          "href": "#/geography/2-the-moat-of-1492-and-the-timing-of-the-works"
+        },
+        {
+          "id": "castello-estense",
+          "title": "Castello Estense",
+          "title_it": "Castello Estense",
+          "lang": "",
+          "chapter": "interactive-map-ferrara-in-1656",
+          "image": "",
+          "href": "#/geography/castello-estense"
+        },
+        {
+          "id": "cathedral-of-san-giorgio",
+          "title": "Cathedral of San Giorgio",
+          "title_it": "Cathedral of San Giorgio",
+          "lang": "",
+          "chapter": "interactive-map-ferrara-in-1656",
+          "image": "",
+          "href": "#/geography/cathedral-of-san-giorgio"
+        },
+        {
+          "id": "palazzo-schifanoia",
+          "title": "Palazzo Schifanoia",
+          "title_it": "Palazzo Schifanoia",
+          "lang": "",
+          "chapter": "interactive-map-ferrara-in-1656",
+          "image": "",
+          "href": "#/geography/palazzo-schifanoia"
+        },
+        {
+          "id": "delizia-di-belfiore",
+          "title": "Delizia di Belfiore",
+          "title_it": "Delizia di Belfiore",
+          "lang": "",
+          "chapter": "interactive-map-ferrara-in-1656",
+          "image": "",
+          "href": "#/geography/delizia-di-belfiore"
+        },
+        {
+          "id": "palazzo-dei-diamanti",
+          "title": "Palazzo dei Diamanti",
+          "title_it": "Palazzo dei Diamanti",
+          "lang": "",
+          "chapter": "interactive-map-ferrara-in-1656",
+          "image": "",
+          "href": "#/geography/palazzo-dei-diamanti"
+        }
+      ]
+    },
+    {
+      "id": "gonzaga",
+      "title": "Gonzaga Dossier",
+      "title_it": "Dossier Gonzaga",
+      "page": "../gonzaga/index.html",
+      "chapters": [
+        {
+          "id": "v-palazzo-te-architectural-wit-painted-rooms-and-t",
+          "title": "V. Palazzo Te: Architectural Wit, Painted Rooms, and the Hydraulic Park (1525–1535)",
+          "title_it": "V. Palazzo Te: Architectural Wit, Painted Rooms, and the Hydraulic Park (1525–1535)",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "the-key-painted-rooms",
+          "title": "The Key Painted Rooms",
+          "title_it": "The Key Painted Rooms",
+          "lang": "",
+          "chapter": "v-palazzo-te-architectural-wit-painted-rooms-and-t",
+          "image": "img_sezioni/ext_25bee56ad311.jpg",
+          "href": "#/gonzaga/the-key-painted-rooms"
+        },
+        {
+          "id": "the-park-fishponds-peschiere-secret-garden",
+          "title": "The Park, Fishponds ( Peschiere ) & Secret Garden",
+          "title_it": "The Park, Fishponds ( Peschiere ) & Secret Garden",
+          "lang": "",
+          "chapter": "v-palazzo-te-architectural-wit-painted-rooms-and-t",
+          "image": "",
+          "href": "#/gonzaga/the-park-fishponds-peschiere-secret-garden"
+        },
+        {
+          "id": "le-sale-principali",
+          "title": "Le Sale Principali",
+          "title_it": "Le Sale Principali",
+          "lang": "",
+          "chapter": "v-palazzo-te-architectural-wit-painted-rooms-and-t",
+          "image": "",
+          "href": "#/gonzaga/le-sale-principali"
+        },
+        {
+          "id": "il-parco-le-peschiere-e-il-giardino-segreto",
+          "title": "Il Parco, le Peschiere e il Giardino Segreto",
+          "title_it": "Il Parco, le Peschiere e il Giardino Segreto",
+          "lang": "",
+          "chapter": "v-palazzo-te-architectural-wit-painted-rooms-and-t",
+          "image": "",
+          "href": "#/gonzaga/il-parco-le-peschiere-e-il-giardino-segreto"
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "Literature",
+      "title_it": "Letteratura",
+      "page": "../literature/index.html",
+      "chapters": [
+        {
+          "id": "latin-poets-at-the-este-court",
+          "title": "Latin poets at the Este court",
+          "title_it": "Latin poets at the Este court",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "janus-pannonius-the-student-from-the-north",
+          "title": "Janus Pannonius the student from the North",
+          "title_it": "Janus Pannonius the student from the North",
+          "lang": "",
+          "chapter": "latin-poets-at-the-este-court",
+          "image": "",
+          "href": "#/literature/janus-pannonius-the-student-from-the-north"
+        },
+        {
+          "id": "basinio-da-parma-from-mythological-epic-to-the-cou",
+          "title": "Basinio da Parma from mythological epic to the court of Rimini",
+          "title_it": "Basinio da Parma from mythological epic to the court of Rimini",
+          "lang": "",
+          "chapter": "latin-poets-at-the-este-court",
+          "image": "",
+          "href": "#/literature/basinio-da-parma-from-mythological-epic-to-the-cou"
+        },
+        {
+          "id": "tito-vespasiano-strozzi-the-love-poet-and-the-magi",
+          "title": "Tito Vespasiano Strozzi the love poet and the magistrate",
+          "title_it": "Tito Vespasiano Strozzi the love poet and the magistrate",
+          "lang": "",
+          "chapter": "latin-poets-at-the-este-court",
+          "image": "",
+          "href": "#/literature/tito-vespasiano-strozzi-the-love-poet-and-the-magi"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "title_it": "Musica",
+      "page": "../music/index.html",
+      "chapters": [
+        {
+          "id": "the-chapel-as-a-court-institution-recruitment-fran",
+          "title": "The chapel as a court institution: recruitment, Franco-Flemish polyphony and spectacle in the Ferrara of Ercole I d'Este (1471-1505)",
+          "title_it": "The chapel as a court institution: recruitment, Franco-Flemish polyphony and spectacle in the Ferrara of Ercole I d'Este (1471-1505)",
+          "tipo": "course"
+        }
+      ],
+      "articles": [
+        {
+          "id": "3-1502-isaac-or-josquin",
+          "title": "3. 1502: Isaac or Josquin",
+          "title_it": "3. 1502: Isaac or Josquin",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/3-1502-isaac-or-josquin"
+        },
+        {
+          "id": "4-josquin-in-ferrara-1503-1504",
+          "title": "4. Josquin in Ferrara (1503-1504)",
+          "title_it": "4. Josquin in Ferrara (1503-1504)",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/4-josquin-in-ferrara-1503-1504"
+        },
+        {
+          "id": "5-the-missa-hercules-dux-ferrariae",
+          "title": "5. The Missa Hercules dux Ferrariae",
+          "title_it": "5. The Missa Hercules dux Ferrariae",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/5-the-missa-hercules-dux-ferrariae"
+        },
+        {
+          "id": "josquin-ave-maria-virgo-serena",
+          "title": "Josquin, «Ave Maria… Virgo serena»",
+          "title_it": "Josquin, «Ave Maria… Virgo serena»",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/josquin-ave-maria-virgo-serena"
+        },
+        {
+          "id": "odhecaton-in-ferrara-a-complete-concert",
+          "title": "Odhecaton in Ferrara: a complete concert",
+          "title_it": "Odhecaton in Ferrara: a complete concert",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/odhecaton-in-ferrara-a-complete-concert"
+        },
+        {
+          "id": "ockeghem-missa-fors-seullement-credo",
+          "title": "Ockeghem, Missa «Fors seullement»: Credo",
+          "title_it": "Ockeghem, Missa «Fors seullement»: Credo",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/ockeghem-missa-fors-seullement-credo"
+        },
+        {
+          "id": "johannes-martini-fortuna-d-un-gran-tempo",
+          "title": "Johannes Martini, «Fortuna d'un gran tempo»",
+          "title_it": "Johannes Martini, «Fortuna d'un gran tempo»",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/johannes-martini-fortuna-d-un-gran-tempo"
+        },
+        {
+          "id": "1-the-chapel-of-singers-in-the-1470s",
+          "title": "1. The chapel of singers in the 1470s",
+          "title_it": "1. The chapel of singers in the 1470s",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/1-the-chapel-of-singers-in-the-1470s"
+        },
+        {
+          "id": "2-recruiting-beyond-the-alps-agents-letters-benefi",
+          "title": "2. Recruiting beyond the Alps: agents, letters, benefices",
+          "title_it": "2. Recruiting beyond the Alps: agents, letters, benefices",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/2-recruiting-beyond-the-alps-agents-letters-benefi"
+        },
+        {
+          "id": "6-obrecht-and-the-end-of-the-ercole-era",
+          "title": "6. Obrecht and the end of the Ercole era",
+          "title_it": "6. Obrecht and the end of the Ercole era",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/6-obrecht-and-the-end-of-the-ercole-era"
+        },
+        {
+          "id": "7-the-court-theatre-and-the-music-of-the-intermezz",
+          "title": "7. The court theatre and the music of the intermezzi",
+          "title_it": "7. The court theatre and the music of the intermezzi",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/7-the-court-theatre-and-the-music-of-the-intermezz"
+        },
+        {
+          "id": "the-critical-debate",
+          "title": "The critical debate",
+          "title_it": "The critical debate",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/the-critical-debate"
+        },
+        {
+          "id": "guillaume-dufay-se-la-face-ay-pale",
+          "title": "Guillaume Dufay, «Se la face ay pale»",
+          "title_it": "Guillaume Dufay, «Se la face ay pale»",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/guillaume-dufay-se-la-face-ay-pale"
+        },
+        {
+          "id": "josquin-missa-hercules-dux-ferrariae-kyrie",
+          "title": "Josquin, Missa «Hercules Dux Ferrariae»: Kyrie",
+          "title_it": "Josquin, Missa «Hercules Dux Ferrariae»: Kyrie",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/josquin-missa-hercules-dux-ferrariae-kyrie"
+        },
+        {
+          "id": "fifteenth-century-polyphony",
+          "title": "Fifteenth-century polyphony",
+          "title_it": "Fifteenth-century polyphony",
+          "lang": "",
+          "chapter": "the-chapel-as-a-court-institution-recruitment-fran",
+          "image": "",
+          "href": "#/music/fifteenth-century-polyphony"
+        }
+      ]
+    },
+    {
+      "id": "mythology",
+      "title": "Mythology",
+      "title_it": "Mitologia",
+      "page": "../mythology/index.html",
+      "chapters": [
+        {
+          "id": "gods-heroes-and-rites",
+          "title": "Gods, heroes and rites",
+          "title_it": "Gods, heroes and rites",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "cosmogony",
+          "title": "Cosmogony",
+          "title_it": "Cosmogony",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/cosmogony"
+        },
+        {
+          "id": "prometheus-fire-and-techne",
+          "title": "Prometheus, Fire, and Techne",
+          "title_it": "Prometheus, Fire, and Techne",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/prometheus-fire-and-techne"
+        },
+        {
+          "id": "demeter-persephone-and-the-eleusinian-cycle",
+          "title": "Demeter, Persephone, and the Eleusinian Cycle",
+          "title_it": "Demeter, Persephone, and the Eleusinian Cycle",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/demeter-persephone-and-the-eleusinian-cycle"
+        },
+        {
+          "id": "apollo-at-delphi",
+          "title": "Apollo at Delphi",
+          "title_it": "Apollo at Delphi",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/apollo-at-delphi"
+        },
+        {
+          "id": "dionysus-and-the-mask",
+          "title": "Dionysus and the Mask",
+          "title_it": "Dionysus and the Mask",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/dionysus-and-the-mask"
+        },
+        {
+          "id": "orpheus-and-eurydice",
+          "title": "Orpheus and Eurydice",
+          "title_it": "Orpheus and Eurydice",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/orpheus-and-eurydice"
+        },
+        {
+          "id": "hermes-mercury",
+          "title": "Hermes / Mercury",
+          "title_it": "Hermes / Mercury",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/hermes-mercury"
+        },
+        {
+          "id": "hercules-hercle-in-the-etrusco-italic-world",
+          "title": "Hercules / Hercle in the Etrusco-Italic World",
+          "title_it": "Hercules / Hercle in the Etrusco-Italic World",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/hercules-hercle-in-the-etrusco-italic-world"
+        },
+        {
+          "id": "aeneas-penates-and-civic-foundation",
+          "title": "Aeneas, Penates, and Civic Foundation",
+          "title_it": "Aeneas, Penates, and Civic Foundation",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/aeneas-penates-and-civic-foundation"
+        },
+        {
+          "id": "janus-and-terminus",
+          "title": "Janus and Terminus",
+          "title_it": "Janus and Terminus",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/janus-and-terminus"
+        },
+        {
+          "id": "the-sibylline-oracles-and-cumae",
+          "title": "The Sibylline Oracles and Cumae",
+          "title_it": "The Sibylline Oracles and Cumae",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/the-sibylline-oracles-and-cumae"
+        },
+        {
+          "id": "athena-minerva",
+          "title": "Athena / Minerva",
+          "title_it": "Athena / Minerva",
+          "lang": "",
+          "chapter": "gods-heroes-and-rites",
+          "image": "",
+          "href": "#/mythology/athena-minerva"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "News",
+      "title_it": "News",
+      "page": "../news/index.html",
+      "chapters": [
+        {
+          "id": "news",
+          "title": "News",
+          "title_it": "News",
+          "tipo": "articles"
+        },
+        {
+          "id": "exhibitions",
+          "title": "Exhibitions",
+          "title_it": "Exhibitions",
+          "tipo": "articles"
+        },
+        {
+          "id": "archaeology",
+          "title": "Archaeology",
+          "title_it": "Archaeology",
+          "tipo": "articles"
+        },
+        {
+          "id": "museums",
+          "title": "Museums",
+          "title_it": "Museums",
+          "tipo": "articles"
+        },
+        {
+          "id": "photography",
+          "title": "Photography",
+          "title_it": "Photography",
+          "tipo": "articles"
+        },
+        {
+          "id": "cinema",
+          "title": "Cinema",
+          "title_it": "Cinema",
+          "tipo": "articles"
+        },
+        {
+          "id": "music",
+          "title": "Music",
+          "title_it": "Music",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "rome-villa-giulia-the-restored-sarcophagus-of-the-",
+          "title": "Rome, Villa Giulia: the restored Sarcophagus of the Spouses returns in new galleries",
+          "title_it": "Rome, Villa Giulia: the restored Sarcophagus of the Spouses returns in new galleries",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_573f82918ae3.jpg",
+          "href": "#/news/rome-villa-giulia-the-restored-sarcophagus-of-the-"
+        },
+        {
+          "id": "luxor-the-tomb-of-tetinefer-a-17th-dynasty-governo",
+          "title": "Luxor: the tomb of Tetinefer, a 17th-Dynasty governor, found intact after more than 3,500 years",
+          "title_it": "Luxor: the tomb of Tetinefer, a 17th-Dynasty governor, found intact after more than 3,500 years",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_d16a7f0f3e84.jpg",
+          "href": "#/news/luxor-the-tomb-of-tetinefer-a-17th-dynasty-governo"
+        },
+        {
+          "id": "madrid-prado-3d-tools-restore-the-faydherbe-ivory-",
+          "title": "Madrid, Prado: 3D tools restore the Faydherbe ivory that Rubens kept for himself",
+          "title_it": "Madrid, Prado: 3D tools restore the Faydherbe ivory that Rubens kept for himself",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_daed621f955b.jpg",
+          "href": "#/news/madrid-prado-3d-tools-restore-the-faydherbe-ivory-"
+        },
+        {
+          "id": "bergamo-acquires-the-autograph-libretto-of-l-elisi",
+          "title": "Bergamo acquires the autograph libretto of “L’elisir d’amore”, annotated by Donizetti",
+          "title_it": "Bergamo acquires the autograph libretto of “L’elisir d’amore”, annotated by Donizetti",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_45b48535331e.jpg",
+          "href": "#/news/bergamo-acquires-the-autograph-libretto-of-l-elisi"
+        },
+        {
+          "id": "magnifico-1492-is-open-at-palazzo-pitti-lorenzo-s-",
+          "title": "“Magnifico 1492” is open at Palazzo Pitti: Lorenzo’s house, room by room",
+          "title_it": "“Magnifico 1492” is open at Palazzo Pitti: Lorenzo’s house, room by room",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_945a15a06ed4.jpg",
+          "href": "#/news/magnifico-1492-is-open-at-palazzo-pitti-lorenzo-s-"
+        },
+        {
+          "id": "florence-accademia-l-anima-dei-marmi-michelangelo-",
+          "title": "Florence, Accademia: “L’anima dei marmi”, Michelangelo and Symbolism",
+          "title_it": "Florence, Accademia: “L’anima dei marmi”, Michelangelo and Symbolism",
+          "lang": "",
+          "chapter": "news",
+          "image": "img_sezioni/ext_abafcfb8467b.jpg",
+          "href": "#/news/florence-accademia-l-anima-dei-marmi-michelangelo-"
+        },
+        {
+          "id": "florence-villa-bardini-michael-yamashita-viaggio-i",
+          "title": "Florence, Villa Bardini: Michael Yamashita, “Viaggio in Oriente”",
+          "title_it": "Florence, Villa Bardini: Michael Yamashita, “Viaggio in Oriente”",
+          "lang": "",
+          "chapter": "news",
+          "image": "",
+          "href": "#/news/florence-villa-bardini-michael-yamashita-viaggio-i"
+        },
+        {
+          "id": "december-dossier-lorenzo-the-magnificent-poet-and-",
+          "title": "December dossier: Lorenzo the Magnificent, poet and patron or man of power?",
+          "title_it": "December dossier: Lorenzo the Magnificent, poet and patron or man of power?",
+          "lang": "",
+          "chapter": "news",
+          "image": "",
+          "href": "#/news/december-dossier-lorenzo-the-magnificent-poet-and-"
+        },
+        {
+          "id": "milan-brera-hayez-il-pittore-di-brera",
+          "title": "Milan, Brera: “Hayez. Il pittore di Brera”",
+          "title_it": "Milan, Brera: “Hayez. Il pittore di Brera”",
+          "lang": "",
+          "chapter": "exhibitions",
+          "image": "img_sezioni/ext_48448cb66936.jpg",
+          "href": "#/news/milan-brera-hayez-il-pittore-di-brera"
+        },
+        {
+          "id": "pisa-palazzo-blu-edward-hopper-new-york-and-beyond",
+          "title": "Pisa, Palazzo Blu: Edward Hopper, “New York and beyond”",
+          "title_it": "Pisa, Palazzo Blu: Edward Hopper, “New York and beyond”",
+          "lang": "",
+          "chapter": "exhibitions",
+          "image": "",
+          "href": "#/news/pisa-palazzo-blu-edward-hopper-new-york-and-beyond"
+        },
+        {
+          "id": "rome-the-ludus-magnus-the-gladiators-training-scho",
+          "title": "Rome: the Ludus Magnus, the gladiators’ training school next to the Colosseum, is open to visitors",
+          "title_it": "Rome: the Ludus Magnus, the gladiators’ training school next to the Colosseum, is open to visitors",
+          "lang": "",
+          "chapter": "archaeology",
+          "image": "img_sezioni/ext_301e6cb9ab52.jpg",
+          "href": "#/news/rome-the-ludus-magnus-the-gladiators-training-scho"
+        },
+        {
+          "id": "saudi-arabia-the-oldest-known-incense-was-burned-n",
+          "title": "Saudi Arabia: the oldest known incense was burned nearly 7,000 years ago",
+          "title_it": "Saudi Arabia: the oldest known incense was burned nearly 7,000 years ago",
+          "lang": "",
+          "chapter": "archaeology",
+          "image": "img_sezioni/ext_27b50a7daadc.jpg",
+          "href": "#/news/saudi-arabia-the-oldest-known-incense-was-burned-n"
+        },
+        {
+          "id": "guatemala-two-maya-royal-tombs-left-sealed-for-mor",
+          "title": "Guatemala: two Maya royal tombs left sealed for more than 1,500 years",
+          "title_it": "Guatemala: two Maya royal tombs left sealed for more than 1,500 years",
+          "lang": "",
+          "chapter": "archaeology",
+          "image": "img_sezioni/ext_6f129f79ac0d.jpg",
+          "href": "#/news/guatemala-two-maya-royal-tombs-left-sealed-for-mor"
+        },
+        {
+          "id": "cartagena-390-skulls-beneath-the-roman-amphitheatr",
+          "title": "Cartagena: 390 skulls beneath the Roman amphitheatre, perhaps a “buried army”",
+          "title_it": "Cartagena: 390 skulls beneath the Roman amphitheatre, perhaps a “buried army”",
+          "lang": "",
+          "chapter": "archaeology",
+          "image": "img_sezioni/ext_872ea33a0901.jpg",
+          "href": "#/news/cartagena-390-skulls-beneath-the-roman-amphitheatr"
+        },
+        {
+          "id": "xi-an-china-s-oldest-iron-scale-armour-comes-from-",
+          "title": "Xi'an: China's oldest iron scale armour comes from the First Emperor's mausoleum",
+          "title_it": "Xi'an: China's oldest iron scale armour comes from the First Emperor's mausoleum",
+          "lang": "",
+          "chapter": "archaeology",
+          "image": "",
+          "href": "#/news/xi-an-china-s-oldest-iron-scale-armour-comes-from-"
+        },
+        {
+          "id": "abu-dhabi-frank-gehry-s-guggenheim-has-opened-to-t",
+          "title": "Abu Dhabi: Frank Gehry’s Guggenheim has opened to the public",
+          "title_it": "Abu Dhabi: Frank Gehry’s Guggenheim has opened to the public",
+          "lang": "",
+          "chapter": "museums",
+          "image": "img_sezioni/ext_2788d6f4346e.jpg",
+          "href": "#/news/abu-dhabi-frank-gehry-s-guggenheim-has-opened-to-t"
+        },
+        {
+          "id": "bologna-the-museo-lercaro-has-reopened-with-a-new-",
+          "title": "Bologna: the Museo Lercaro has reopened with a new layout",
+          "title_it": "Bologna: the Museo Lercaro has reopened with a new layout",
+          "lang": "",
+          "chapter": "museums",
+          "image": "",
+          "href": "#/news/bologna-the-museo-lercaro-has-reopened-with-a-new-"
+        },
+        {
+          "id": "milan-fabbrica-del-vapore-inge-morath-lo-sguardo-l",
+          "title": "Milan, Fabbrica del Vapore: “Inge Morath. Lo sguardo laterale”",
+          "title_it": "Milan, Fabbrica del Vapore: “Inge Morath. Lo sguardo laterale”",
+          "lang": "",
+          "chapter": "photography",
+          "image": "img_sezioni/ext_a0c62a9407b0.jpg",
+          "href": "#/news/milan-fabbrica-del-vapore-inge-morath-lo-sguardo-l"
+        },
+        {
+          "id": "visconti-s-bellissima-is-back-in-italian-cinemas-i",
+          "title": "Visconti’s “Bellissima” is back in Italian cinemas, in a restored version",
+          "title_it": "Visconti’s “Bellissima” is back in Italian cinemas, in a restored version",
+          "lang": "",
+          "chapter": "cinema",
+          "image": "img_sezioni/ext_3a1102148bee.jpg",
+          "href": "#/news/visconti-s-bellissima-is-back-in-italian-cinemas-i"
+        },
+        {
+          "id": "la-scala-opened-its-season-on-7-december-with-verd",
+          "title": "La Scala opened its season on 7 December with Verdi’s “Otello”, Myung-Whun Chung’s first as music director",
+          "title_it": "La Scala opened its season on 7 December with Verdi’s “Otello”, Myung-Whun Chung’s first as music director",
+          "lang": "",
+          "chapter": "music",
+          "image": "img_sezioni/ext_e3e9abe0047a.jpg",
+          "href": "#/news/la-scala-opened-its-season-on-7-december-with-verd"
+        }
+      ]
+    },
+    {
+      "id": "numismatics",
+      "title": "Numismatics",
+      "title_it": "Numismatica",
+      "page": "../numismatics/index.html",
+      "chapters": [
+        {
+          "id": "an-introduction-to-the-science-of-greco-roman-numi",
+          "title": "An Introduction to the Science of Greco-Roman Numismatics",
+          "title_it": "An Introduction to the Science of Greco-Roman Numismatics",
+          "tipo": "articles"
+        },
+        {
+          "id": "three-essential-introductory-documentaries",
+          "title": "Three Essential Introductory Documentaries",
+          "title_it": "Three Essential Introductory Documentaries",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "1-what-defines-a-coin-from-bullion-and-hacksilber-",
+          "title": "1. What Defines a Coin? From Bullion and Hacksilber to Guaranteed Nomisma",
+          "title_it": "1. What Defines a Coin? From Bullion and Hacksilber to Guaranteed Nomisma",
+          "lang": "",
+          "chapter": "an-introduction-to-the-science-of-greco-roman-numi",
+          "image": "",
+          "href": "#/numismatics/1-what-defines-a-coin-from-bullion-and-hacksilber-"
+        },
+        {
+          "id": "2-the-invention-of-coinage-and-the-ephesian-artemi",
+          "title": "2. The Invention of Coinage and the Ephesian Artemision Revolution",
+          "title_it": "2. The Invention of Coinage and the Ephesian Artemision Revolution",
+          "lang": "",
+          "chapter": "an-introduction-to-the-science-of-greco-roman-numi",
+          "image": "",
+          "href": "#/numismatics/2-the-invention-of-coinage-and-the-ephesian-artemi"
+        },
+        {
+          "id": "3-field-archaeology-across-greece-magna-graecia-an",
+          "title": "3. Field Archaeology Across Greece, Magna Graecia, and the Mediterranean",
+          "title_it": "3. Field Archaeology Across Greece, Magna Graecia, and the Mediterranean",
+          "lang": "",
+          "chapter": "an-introduction-to-the-science-of-greco-roman-numi",
+          "image": "",
+          "href": "#/numismatics/3-field-archaeology-across-greece-magna-graecia-an"
+        },
+        {
+          "id": "4-from-the-classical-polis-to-the-roman-imperial-m",
+          "title": "4. From the Classical Polis to the Roman Imperial Media Machine",
+          "title_it": "4. From the Classical Polis to the Roman Imperial Media Machine",
+          "lang": "",
+          "chapter": "an-introduction-to-the-science-of-greco-roman-numi",
+          "image": "",
+          "href": "#/numismatics/4-from-the-classical-polis-to-the-roman-imperial-m"
+        },
+        {
+          "id": "5-hoards-context-and-ethical-provenance-in-the-dig",
+          "title": "5. Hoards, Context, and Ethical Provenance in the Digital Era",
+          "title_it": "5. Hoards, Context, and Ethical Provenance in the Digital Era",
+          "lang": "",
+          "chapter": "an-introduction-to-the-science-of-greco-roman-numi",
+          "image": "",
+          "href": "#/numismatics/5-hoards-context-and-ethical-provenance-in-the-dig"
+        },
+        {
+          "id": "3-the-art-of-money-curator-s-corner",
+          "title": "3. The Art of Money & Curator’s Corner",
+          "title_it": "3. The Art of Money & Curator’s Corner",
+          "lang": "",
+          "chapter": "three-essential-introductory-documentaries",
+          "image": "",
+          "href": "#/numismatics/3-the-art-of-money-curator-s-corner"
+        }
+      ]
+    },
+    {
+      "id": "philosophy",
+      "title": "Philosophy",
+      "title_it": "Filosofia",
+      "page": "../philosophy/index.html",
+      "chapters": [
+        {
+          "id": "italian-humanists",
+          "title": "Italian humanists",
+          "title_it": "Italian humanists",
+          "tipo": "articles"
+        },
+        {
+          "id": "erasmus-more-humanism-crosses-the-channel",
+          "title": "Erasmus & More: humanism crosses the Channel",
+          "title_it": "Erasmus & More: humanism crosses the Channel",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "marsilio-ficino",
+          "title": "Marsilio Ficino",
+          "title_it": "Marsilio Ficino",
+          "lang": "",
+          "chapter": "italian-humanists",
+          "image": "",
+          "href": "#/philosophy/marsilio-ficino"
+        },
+        {
+          "id": "giovanni-pico-della-mirandola",
+          "title": "Giovanni Pico della Mirandola",
+          "title_it": "Giovanni Pico della Mirandola",
+          "lang": "",
+          "chapter": "italian-humanists",
+          "image": "",
+          "href": "#/philosophy/giovanni-pico-della-mirandola"
+        },
+        {
+          "id": "giordano-bruno",
+          "title": "Giordano Bruno",
+          "title_it": "Giordano Bruno",
+          "lang": "",
+          "chapter": "italian-humanists",
+          "image": "",
+          "href": "#/philosophy/giordano-bruno"
+        },
+        {
+          "id": "ficino-and-the-philosophy-of-plato",
+          "title": "Ficino and the philosophy of Plato",
+          "title_it": "Ficino and the philosophy of Plato",
+          "lang": "",
+          "chapter": "erasmus-more-humanism-crosses-the-channel",
+          "image": "img_sezioni/ext_f71dd314e097.jpg",
+          "href": "#/philosophy/ficino-and-the-philosophy-of-plato"
+        },
+        {
+          "id": "erasmus-and-the-reader-s-eye",
+          "title": "Erasmus and the reader’s eye",
+          "title_it": "Erasmus and the reader’s eye",
+          "lang": "",
+          "chapter": "erasmus-more-humanism-crosses-the-channel",
+          "image": "img_sezioni/ext_72c6f2128e2d.jpg",
+          "href": "#/philosophy/erasmus-and-the-reader-s-eye"
+        }
+      ]
+    },
+    {
+      "id": "photography",
+      "title": "Photography",
+      "title_it": "Fotografia",
+      "page": "../photography/index.html",
+      "chapters": [
+        {
+          "id": "great-photographers",
+          "title": "Great Photographers",
+          "title_it": "Great Photographers",
+          "tipo": "articles"
+        },
+        {
+          "id": "out-in-the-open",
+          "title": "Out in the Open",
+          "title_it": "Out in the Open",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "alfred-stieglitz-1864-1946",
+          "title": "Alfred Stieglitz (1864–1946)",
+          "title_it": "Alfred Stieglitz (1864–1946)",
+          "lang": "",
+          "chapter": "great-photographers",
+          "image": "img_sezioni/ext_6c29d363966a.jpg",
+          "href": "#/photography/alfred-stieglitz-1864-1946"
+        },
+        {
+          "id": "lewis-hine-1874-1940",
+          "title": "Lewis Hine (1874–1940)",
+          "title_it": "Lewis Hine (1874–1940)",
+          "lang": "",
+          "chapter": "great-photographers",
+          "image": "img_sezioni/ext_a3c0bed91fab.jpg",
+          "href": "#/photography/lewis-hine-1874-1940"
+        },
+        {
+          "id": "ansel-adams-the-national-parks-1941-1942",
+          "title": "Ansel Adams · The National Parks, 1941–1942",
+          "title_it": "Ansel Adams · The National Parks, 1941–1942",
+          "lang": "",
+          "chapter": "great-photographers",
+          "image": "img_sezioni/ext_4092730ab2a3.jpg",
+          "href": "#/photography/ansel-adams-the-national-parks-1941-1942"
+        },
+        {
+          "id": "carleton-watkins-1829-1916",
+          "title": "Carleton Watkins (1829–1916)",
+          "title_it": "Carleton Watkins (1829–1916)",
+          "lang": "",
+          "chapter": "great-photographers",
+          "image": "",
+          "href": "#/photography/carleton-watkins-1829-1916"
+        },
+        {
+          "id": "the-sea-and-surfing",
+          "title": "The sea and surfing",
+          "title_it": "The sea and surfing",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/the-sea-and-surfing"
+        },
+        {
+          "id": "in-the-mountains",
+          "title": "In the mountains",
+          "title_it": "In the mountains",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/in-the-mountains"
+        },
+        {
+          "id": "on-the-road-among-people",
+          "title": "On the road, among people",
+          "title_it": "On the road, among people",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/on-the-road-among-people"
+        },
+        {
+          "id": "reading-list",
+          "title": "Reading list",
+          "title_it": "Reading list",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/reading-list"
+        },
+        {
+          "id": "photographers-archives",
+          "title": "Photographers’ archives",
+          "title_it": "Photographers’ archives",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/photographers-archives"
+        },
+        {
+          "id": "la-curva-del-bagnasciuga",
+          "title": "La curva del bagnasciuga",
+          "title_it": "La curva del bagnasciuga",
+          "lang": "",
+          "chapter": "out-in-the-open",
+          "image": "",
+          "href": "#/photography/la-curva-del-bagnasciuga"
+        }
+      ]
+    },
+    {
+      "id": "poetry",
+      "title": "Poetry",
+      "title_it": "Poesia",
+      "page": "../poetry/index.html",
+      "chapters": [
+        {
+          "id": "angelo-poliziano",
+          "title": "Angelo Poliziano",
+          "title_it": "Angelo Poliziano",
+          "tipo": "articles"
+        },
+        {
+          "id": "lorenzo-de-medici",
+          "title": "Lorenzo de' Medici",
+          "title_it": "Lorenzo de' Medici",
+          "tipo": "articles"
+        },
+        {
+          "id": "janus-pannonius",
+          "title": "Janus Pannonius",
+          "title_it": "Janus Pannonius",
+          "tipo": "articles"
+        },
+        {
+          "id": "matteo-maria-boiardo",
+          "title": "Matteo Maria Boiardo",
+          "title_it": "Matteo Maria Boiardo",
+          "tipo": "articles"
+        },
+        {
+          "id": "giovanni-pontano",
+          "title": "Giovanni Pontano",
+          "title_it": "Giovanni Pontano",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "i-mi-trovai-fanciulle-one-fair-morning",
+          "title": "I' mi trovai, fanciulle one fair morning",
+          "title_it": "I' mi trovai, fanciulle one fair morning",
+          "lang": "",
+          "chapter": "angelo-poliziano",
+          "image": "",
+          "href": "#/poetry/i-mi-trovai-fanciulle-one-fair-morning"
+        },
+        {
+          "id": "canzona-di-bacco-quant-bella-giovinezza",
+          "title": "Canzona di Bacco Quant'è bella giovinezza",
+          "title_it": "Canzona di Bacco Quant'è bella giovinezza",
+          "lang": "",
+          "chapter": "lorenzo-de-medici",
+          "image": "",
+          "href": "#/poetry/canzona-di-bacco-quant-bella-giovinezza"
+        },
+        {
+          "id": "ad-leonellum-ferrariae-principem",
+          "title": "Ad Leonellum Ferrariae principem",
+          "title_it": "Ad Leonellum Ferrariae principem",
+          "lang": "",
+          "chapter": "janus-pannonius",
+          "image": "",
+          "href": "#/poetry/ad-leonellum-ferrariae-principem"
+        },
+        {
+          "id": "laus-guarini-in-praise-of-the-teacher",
+          "title": "Laus Guarini in praise of the teacher",
+          "title_it": "Laus Guarini in praise of the teacher",
+          "lang": "",
+          "chapter": "janus-pannonius",
+          "image": "",
+          "href": "#/poetry/laus-guarini-in-praise-of-the-teacher"
+        },
+        {
+          "id": "il-canto-de-li-aug-i-di-frunda-in-frunda",
+          "title": "Il canto de li augéi di frunda in frunda",
+          "title_it": "Il canto de li augéi di frunda in frunda",
+          "lang": "",
+          "chapter": "matteo-maria-boiardo",
+          "image": "",
+          "href": "#/poetry/il-canto-de-li-aug-i-di-frunda-in-frunda"
+        },
+        {
+          "id": "ad-batillam-laughter-and-tears",
+          "title": "Ad Batillam laughter and tears",
+          "title_it": "Ad Batillam laughter and tears",
+          "lang": "",
+          "chapter": "giovanni-pontano",
+          "image": "",
+          "href": "#/poetry/ad-batillam-laughter-and-tears"
+        }
+      ]
+    },
+    {
+      "id": "ravenna",
+      "title": "Ravenna",
+      "title_it": "Ravenna",
+      "page": "../ravenna/index.html",
+      "chapters": [
+        {
+          "id": "i-mosaici-di-ravenna",
+          "title": "The Mosaics of Ravenna",
+          "title_it": "I mosaici di Ravenna",
+          "tipo": "articles"
+        },
+        {
+          "id": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "title": "Between Constantinople and Rome: Exarchal Ravenna (568–751)",
+          "title_it": "Tra Costantinopoli e Roma. Ravenna esarcale (568–751) e la memoria di Agnello",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "1-dalla-prefettura-all-esarcato",
+          "title": "1. From the Prefecture to the Exarchate",
+          "title_it": "1. Dalla prefettura all'esarcato",
+          "lang": "",
+          "chapter": "i-mosaici-di-ravenna",
+          "image": "",
+          "href": "#/ravenna/1-dalla-prefettura-all-esarcato"
+        },
+        {
+          "id": "2-l-esarca-l-imperatore-e-il-papa-nel-vii-secolo",
+          "title": "2. The Exarch, the Emperor and the Pope in the 7th Century",
+          "title_it": "2. L'esarca, l'imperatore e il papa nel VII secolo",
+          "lang": "",
+          "chapter": "i-mosaici-di-ravenna",
+          "image": "",
+          "href": "#/ravenna/2-l-esarca-l-imperatore-e-il-papa-nel-vii-secolo"
+        },
+        {
+          "id": "3-mauro-e-il-privilegio-di-costante-ii-666",
+          "title": "3. Maurus and the Privilege of Constans II (666)",
+          "title_it": "3. Mauro e il privilegio di Costante II (666)",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/3-mauro-e-il-privilegio-di-costante-ii-666"
+        },
+        {
+          "id": "4-reparato-teodoro-e-la-fine-dell-autocefalia",
+          "title": "4. Reparatus, Theodore and the End of Autocephaly",
+          "title_it": "4. Reparato, Teodoro e la fine dell'autocefalia",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/4-reparato-teodoro-e-la-fine-dell-autocefalia"
+        },
+        {
+          "id": "5-giustiniano-ii-felice-e-la-ferita-del-709",
+          "title": "5. Justinian II, Felix and the Wound of 709",
+          "title_it": "5. Giustiniano II, Felice e la ferita del 709",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/5-giustiniano-ii-felice-e-la-ferita-del-709"
+        },
+        {
+          "id": "6-la-societ-della-citt-esarcale",
+          "title": "6. The Society of the Exarchal City",
+          "title_it": "6. La società della città esarcale",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/6-la-societ-della-citt-esarcale"
+        },
+        {
+          "id": "7-iconoclastia-liutprando-e-la-fine-dell-esarcato",
+          "title": "7. Iconoclasm, Liutprand and the End of the Exarchate",
+          "title_it": "7. Iconoclastia, Liutprando e la fine dell'esarcato",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/7-iconoclastia-liutprando-e-la-fine-dell-esarcato"
+        },
+        {
+          "id": "il-dibattito-critico",
+          "title": "The Critical Debate",
+          "title_it": "Il dibattito critico",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/il-dibattito-critico"
+        },
+        {
+          "id": "in-breve",
+          "title": "In Brief",
+          "title_it": "In breve",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/in-breve"
+        },
+        {
+          "id": "bibliografia",
+          "title": "Bibliography",
+          "title_it": "Bibliografia",
+          "lang": "",
+          "chapter": "tra-costantinopoli-e-roma-ravenna-esarcale-568-751",
+          "image": "",
+          "href": "#/ravenna/bibliografia"
+        }
+      ]
+    },
+    {
+      "id": "theatre",
+      "title": "Theatre",
+      "title_it": "Teatro",
+      "page": "../theatre/index.html",
+      "chapters": [
+        {
+          "id": "in-december",
+          "title": "In December",
+          "title_it": "In December",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "italy",
+          "title": "Italy",
+          "title_it": "Italy",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/italy"
+        },
+        {
+          "id": "united-kingdom",
+          "title": "United Kingdom",
+          "title_it": "United Kingdom",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/united-kingdom"
+        },
+        {
+          "id": "france-com-die-fran-aise",
+          "title": "France · Comédie-Française",
+          "title_it": "France · Comédie-Française",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/france-com-die-fran-aise"
+        },
+        {
+          "id": "germany-and-austria",
+          "title": "Germany and Austria",
+          "title_it": "Germany and Austria",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/germany-and-austria"
+        },
+        {
+          "id": "spain",
+          "title": "Spain",
+          "title_it": "Spain",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/spain"
+        },
+        {
+          "id": "festivals-programmes-still-to-be-announced",
+          "title": "Festivals: programmes still to be announced",
+          "title_it": "Festivals: programmes still to be announced",
+          "lang": "",
+          "chapter": "in-december",
+          "image": "",
+          "href": "#/theatre/festivals-programmes-still-to-be-announced"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel",
+      "title_it": "Viaggi",
+      "page": "../travel/index.html",
+      "chapters": [
+        {
+          "id": "two-houses-for-picasso-and-a-city-of-museums",
+          "title": "Two houses for Picasso, and a city of museums",
+          "title_it": "Two houses for Picasso, and a city of museums",
+          "tipo": "articles"
+        }
+      ],
+      "articles": [
+        {
+          "id": "museo-picasso-and-the-casa-natal",
+          "title": "Museo Picasso and the Casa Natal",
+          "title_it": "Museo Picasso and the Casa Natal",
+          "lang": "",
+          "chapter": "two-houses-for-picasso-and-a-city-of-museums",
+          "image": "",
+          "href": "#/travel/museo-picasso-and-the-casa-natal"
+        },
+        {
+          "id": "centre-pompidou-m-laga",
+          "title": "Centre Pompidou Málaga",
+          "title_it": "Centre Pompidou Málaga",
+          "lang": "",
+          "chapter": "two-houses-for-picasso-and-a-city-of-museums",
+          "image": "",
+          "href": "#/travel/centre-pompidou-m-laga"
+        },
+        {
+          "id": "museo-carmen-thyssen",
+          "title": "Museo Carmen Thyssen",
+          "title_it": "Museo Carmen Thyssen",
+          "lang": "",
+          "chapter": "two-houses-for-picasso-and-a-city-of-museums",
+          "image": "",
+          "href": "#/travel/museo-carmen-thyssen"
+        },
+        {
+          "id": "museo-de-m-laga",
+          "title": "Museo de Málaga",
+          "title_it": "Museo de Málaga",
+          "lang": "",
+          "chapter": "two-houses-for-picasso-and-a-city-of-museums",
+          "image": "",
+          "href": "#/travel/museo-de-m-laga"
+        },
+        {
+          "id": "mucac",
+          "title": "MUCAC",
+          "title_it": "MUCAC",
+          "lang": "",
+          "chapter": "two-houses-for-picasso-and-a-city-of-museums",
+          "image": "",
+          "href": "#/travel/mucac"
+        }
+      ]
+    }
+  ]
+}

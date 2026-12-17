@@ -1,0 +1,446 @@
+{
+  "st-citta_venezia": [
+    {
+      "type": "image",
+      "img": "laterali_img/barbari_arsenale.jpg",
+      "caption": "The eastern edge of the city and the lagoon, detail of de’ Barbari’s view",
+      "credit": "Jacopo de’ Barbari, View of Venice, 1500 · Museo Correr · Public domain"
+    },
+    {
+      "type": "quote",
+      "text": "The lagoon gave Venice no farmland and no stone; it gave position.",
+      "author": "From this article · The maritime machine"
+    },
+    {
+      "type": "image",
+      "img": "laterali_img/barbari_sanmarco.jpg",
+      "caption": "Islands and ships in the lagoon, detail of de’ Barbari’s view",
+      "credit": "Jacopo de’ Barbari, View of Venice, 1500 · Museo Correr · Public domain"
+    },
+    {
+      "type": "quote",
+      "text": "Venice’s constitution was as artificial as its ground.",
+      "author": "From this article · Politics in stone"
+    }
+  ],
+  "st-2027-03_storia_mondo": [
+    {
+      "type": "quote",
+      "text": "A handful of salt against an empire’s monopoly.",
+      "author": "From this article"
+    },
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i11.webp",
+      "caption": "Gandhi leading the Salt March, March 1930",
+      "credit": "Unknown photographer · Wikimedia Commons · Public domain"
+    }
+  ],
+  "st-rivista_p03_storia_europa": [
+    {
+      "type": "quote",
+      "text": "No living person had seen the mountain erupt.",
+      "author": "From this article"
+    },
+    {
+      "type": "image",
+      "img": "laterali_img/volaire_vesuvius.jpg",
+      "caption": "Vesuvius erupting at night above the Bay of Naples",
+      "credit": "Pierre-Jacques Volaire (1729–1799) · Public domain"
+    },
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i03.jpg",
+      "caption": "The eruption of 1631 and the procession of San Gennaro",
+      "credit": "Domenico Gargiulo · Wikimedia Commons · Public domain"
+    },
+    {
+      "type": "quote",
+      "text": "Faith and observation kept company.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-03_roma": [
+    {
+      "type": "quote",
+      "text": "The conspirators called themselves liberators.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Caesar fell at the foot of the statue of Pompey, his defeated rival.",
+      "author": "From this article · after Plutarch"
+    },
+    {
+      "type": "quote",
+      "text": "The coin is the conspirators' own account of the deed.",
+      "author": "From this article · the EID MAR denarius"
+    }
+  ],
+  "st-2027-04_roma": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i01.webp",
+      "caption": "The Palatine Hill, Rome",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The Natale di Roma, once called Dies Romana, falls on 21 April.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The Palatine rises about fifty metres above sea level, between the Forum and the Circus Maximus.",
+      "author": "From this article"
+    }
+  ],
+  "st-rivista_p02_storia_italia": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i02.jpg",
+      "caption": "Coronation of Charlemagne, medieval miniature",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "On 25 December 800, in the Constantinian basilica of St Peter's, Pope Leo III placed a crown on the head of Charles, king of the Franks and Lombards, as he rose from prayer before the confessio of the apostle.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "On 25 April 799 Leo III had been attacked during a procession in Rome and had fled to Charles at Paderborn.",
+      "author": "From this article"
+    }
+  ],
+  "santa-tecla-sanremo": [
+    {
+      "type": "quote",
+      "text": "On Sanremo’s waterfront, Santa Tecla looks like a fort built to watch the sea.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The design incorporated the Marina Tower, built in 1563 as part of the coastal defences.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-01_storia_mondo": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i04.jpg",
+      "caption": "The Founding of Australia, Algernon Talmage",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Eleven ships left Portsmouth on 13 May 1787: the naval vessels Sirius and Supply, six convict transports and three storeships.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "After the American Revolution, Britain could no longer transport convicts to North America; Joseph Banks, who had sailed with Cook in 1770, urged Botany Bay.",
+      "author": "From this article"
+    }
+  ],
+  "napoleone-forli-medaglia": [
+    {
+      "type": "quote",
+      "text": "Two dates on the obverse, a gate on the reverse: a medal made in 1997 recalls Napoleon’s passage through Forlì.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The city’s chronology distinguishes two events: French troops reached Forlì in June 1796; Napoleon entered on 4 February 1797.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-01_storia_italia": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i05.jpg",
+      "caption": "The Sala del Tricolore in Reggio Emilia",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "After the French victory, the duchies of Modena and Reggio and the papal legations of Bologna and Ferrara formed the Cispadane Republic, born of a congress at Modena in October 1796.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The minutes of Session XIV, 7 January 1797, eleven in the morning, record about a hundred deputies.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-02_storia_europa": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i06.jpg",
+      "caption": "Lamartine before the Hôtel de Ville, Félix Philippoteaux",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "François Guizot's conservative government had refused electoral reform; the opposition answered with a campaign of fundraising banquets, skirting the law against political meetings.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "On 24 February Louis-Philippe abdicated in favour of his grandson, the Count of Paris, and fled to England.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-02_storia_italia": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i07.webp",
+      "caption": "The Fortress of Gaeta, nineteenth-century view",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "On 6 September 1860 Francis II left Naples by sea, reaching Gaeta the next morning with Queen Maria Sofia.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Typhus spread in the crowded town; food and forage ran short.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-03_storia_italia": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i08.webp",
+      "caption": "Palazzo Carignano, Turin",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The numbering was deliberate: Victor Emmanuel kept \"II\", the ordinal of the Savoy dynasty, rather than starting again as the first king of a new nation.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The setting was Turin, capital of the Kingdom of Sardinia and now of Italy.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-01_storia_europa": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i09.webp",
+      "caption": "The Proclamation of the German Empire, Anton von Werner",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The war had begun on 19 July 1870, when France declared war on Prussia.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The date was chosen with care: 18 January 1701 was the day the Elector Frederick III of Brandenburg had crowned himself Frederick I, King in Prussia, at Königsberg.",
+      "author": "From this article"
+    }
+  ],
+  "st-rivista_p04_storia_mondo": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i10.jpg",
+      "caption": "First flight of the Wright Flyer at Kitty Hawk, 17 December 1903",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "At Kill Devil Hills, near Kitty Hawk, Wilbur and Orville Wright laid their Flyer on a wooden rail and waited.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "At 10:35 Orville lay prone on the lower wing, his hips in the cradle that worked the wing-warping controls.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-04_storia_europa": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i12.webp",
+      "caption": "Ruins of Guernica after the bombing of 1937",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Guernica was a town of about seven thousand inhabitants, ten kilometres from the front line of the Spanish Civil War, already full of refugees.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The attackers claimed to have aimed at the Rentería bridge, a military target; the town centre was destroyed.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-04_storia_italia": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i13.webp",
+      "caption": "General election in Italy, 18 April 1948",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The Constitution had entered into force on 1 January 1948, after the referendum of 2 June 1946 abolished the monarchy and the Constituent Assembly drafted the charter.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The DC won 48.5 per cent of the vote for the Chamber and 305 seats out of 574: an absolute majority, with 131 seats in the Senate.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-03_storia_europa": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i14.webp",
+      "caption": "Signing of the Treaties of Rome, Palazzo dei Conservatori",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The six signatories were Belgium, France, the Federal Republic of Germany, Italy, Luxembourg and the Netherlands.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The customs union was to be built in stages, over a transitional period of twelve years.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-04_storia_mondo": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i15.webp",
+      "caption": "Yuri Gagarin before the Vostok 1 flight, 1961",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "At 09:07 Moscow time on 12 April 1961, Vostok 1 lifted off from the Baikonur Cosmodrome.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "The Soviet Union announced the flight while it was still in progress; the world learned that a human being had circled the Earth.",
+      "author": "From this article"
+    }
+  ],
+  "st-2027-02_storia_mondo": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i16.jpg",
+      "caption": "Nelson Mandela in 1990",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Born in Mvezo on 18 July 1918, Mandela became a lawyer and a leader of the African National Congress.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "de Klerk announced the unbanning of the ANC and Mandela's release.",
+      "author": "From this article"
+    }
+  ],
+  "st-citta_genova": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i18.webp",
+      "caption": "Historical view of Genoa and its harbour",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "The Ligurian Genuates developed a maritime emporium from the fifth century BC on the promontory of Sarzano, where the Apennines dip toward the sea and open easy passes to the Po plain.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "In 958 the marquises recognised the citizens' traditional customs and possessions; in 1056 an agreement between bishop and viscountal nobility gave the city self-government.",
+      "author": "From this article"
+    }
+  ],
+  "st-citta_palermo": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i19.webp",
+      "caption": "Palermo, Cappella Palatina and Norman heritage",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Palermo stands in the Conca d'Oro, the golden shell of a plain on Sicily's north-west coast, guarded by Monte Pellegrino.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Belisarius took Panormus for Byzantium in 535, and the Roman city fell into ruin.",
+      "author": "From this article"
+    }
+  ],
+  "st-citta_napoli": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i20.webp",
+      "caption": "View of Naples from the bay",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Tradition remembers a Rhodian settlement, Parthenope, on the islet of Megaride — today Castel dell'Ovo — and the shore before it.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "After the Gothic war, Naples remained Byzantine from 553, governed by a duke with military and civil power.",
+      "author": "From this article"
+    }
+  ],
+  "st-citta_amsterdam": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i21.jpg",
+      "caption": "Plan of Amsterdam’s canal ring, seventeenth century",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Amsterdam began as a dam in the river Amstel, a settlement of fishermen and farmers on the peat marshes of Holland.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "Then, in 1585, Spanish troops recaptured Antwerp, the dominant port of the Netherlands; the Dutch blockaded the Scheldt, Antwerp's only access to the sea, and the trade and merchants of the south moved north.",
+      "author": "From this article"
+    }
+  ],
+  "st-citta_vienna": [
+    {
+      "type": "image",
+      "img": "../../riferimenti/history_landing_v2/img/i22.jpg",
+      "caption": "View of Vienna and the Ringstrasse",
+      "credit": "MinervaLab Art archive · Public domain / CC"
+    },
+    {
+      "type": "quote",
+      "text": "Vienna began as a Celtic settlement, Vindobona — «white field» — on the Danube.",
+      "author": "From this article"
+    },
+    {
+      "type": "quote",
+      "text": "When the last male Babenberg died in 1246, a struggle for the inheritance ended in 1278 with Rudolf I of Habsburg defeating Ottokar II of Bohemia; the Habsburgs kept the domain for more than six hundred years.",
+      "author": "From this article"
+    }
+  ]
+}
