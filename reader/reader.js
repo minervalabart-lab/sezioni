@@ -7,6 +7,10 @@
   var BASE_PREFIX = scriptSrc.replace(/reader\/reader\.js(?:\?.*)?$/, "");
   if (BASE_PREFIX === scriptSrc) BASE_PREFIX = "../";
 
+  /* 17/12: dentro il Builder (iframe o ?embed=1) la pagina si mostra senza il proprio menu e footer:
+     il menu è quello del sito, la pagina tiene solo EN/IT, Reader e il resto */
+  try { if (/[?&]embed=1\b/.test(location.search) || window.top !== window.self) document.documentElement.classList.add("mla-embed"); } catch (e) { document.documentElement.classList.add("mla-embed"); }
+
   /* moduli 17/12: Reader «rivista» + lente comune */
   (function () {
     var v = "?v=1752";
@@ -537,6 +541,8 @@
       else homeNav.appendChild(li);
     } else {
       var nav = document.querySelector("header.site-h nav, header nav");
+      /* 17/12: nelle pagine col pulsante «Reader» a pillola il link testuale sarebbe un doppione */
+      nav = null; /* il pulsante a pillola «Reader» viene sempre aggiunto qui sotto */
       if (nav && !nav.querySelector('a[data-mla-reader-nav="1"]')) {
         var a = document.createElement("a");
         a.href = BASE_PREFIX + "reader/index.html";

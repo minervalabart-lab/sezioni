@@ -55,3 +55,7 @@
 .kick-tools{display:inline-flex;align-items:center;gap:6px;flex:none;text-transform:none;letter-spacing:0}
 .kick-tools .rd-read,.kick-tools .rd-btn{margin:0}
 .rd-read.ph{display:none!important}
+
+/* pagina mostrata dentro il Builder: niente secondo menu né secondo footer (17/12) */
+html.mla-embed .mla-mn-top,html.mla-embed .mla-mn-burger,html.mla-embed .mla-mn-panel,html.mla-embed .mla-mn-all{display:none!important}
+html.mla-embed footer.mla-ft{display:none!important}
