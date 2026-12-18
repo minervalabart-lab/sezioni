@@ -1,0 +1,689 @@
+{
+ "id": "ARC-0001",
+ "lang": "it",
+ "course_en": "Minerva Archive of Contemporary Architecture",
+ "course_it": "Archivio Minerva di Architettura Contemporanea",
+ "title_en": "Lecture 1 — Ideas and the American City, 1840–1893",
+ "title_it": "Lezione 1 — Le idee e la città americana, 1840–1893",
+ "author": "MinervaLab Art",
+ "article_slug": "arc-0001-lecture-1",
+ "section": "architecture",
+ "door": "#B3261E",
+ "voice_note_en": "Synthetic narration with three alternating voices generated with Kokoro (George, Emma, Lewis): declared as AI.",
+ "voice_note_it": "Narrazione sintetica a tre voci alternate (Kokoro: Nicola, Sara; Piper: Paola): dichiarata come IA.",
+ "stories_note_en": "The notes on each viewing were written with the help of AI.",
+ "stories_note_it": "Le schede delle visioni sono testi redatti con l'aiuto dell'IA.",
+ "oltre_note_en": "List written with the help of AI. Links open a search in public collections.",
+ "oltre_note_it": "Lista redatta con l'aiuto dell'IA. I link aprono una ricerca nelle collezioni pubbliche.",
+ "fasce": [
+  {
+   "n": 1,
+   "title": "Un continente che deve inventare le sue città",
+   "voice": [
+    "Buonasera, o buongiorno, a qualunque ora abbiate aperto questa lezione. Benvenuti all'Archivio Minerva di Architettura Contemporanea. [PAUSA 1s] Stasera cominciamo da un punto strano per un corso di architettura moderna: non da un edificio, ma da una domanda che di solito si rimanda. A che cosa serve l'architettura? Non come si costruisce, ma perché, per chi e per quale futuro. [PAUSA 0.5s] Tenetela stretta, questa domanda. La porteremo con noi per mezzo secolo, dal 1840 al 1893, e al di là di un oceano: dalle biblioteche di Londra, Parigi e Dresda ai parchi di New York, a una chiesa di Boston, alle strade bruciate di Chicago.",
+    "Perché l'America, e perché questi anni? Perché a metà dell'Ottocento gli Stati Uniti si trovano davanti a un problema che l'Europa aveva affrontato lentamente, nei secoli: devono inventare le loro città quasi dal nulla, e in fretta. Nel 1840 Chicago è un borgo fangoso di circa quattromila abitanti. Cinquant'anni dopo supera il milione. New York raddoppia e raddoppia ancora. Ferrovie, telegrafi, vapore e acciaio arrivano insieme, e con loro arrivano le folle, il denaro, gli incendi, la speculazione e la speranza. [PAUSA 0.5s] Quando una società cresce così in fretta, non può limitarsi a copiare il passato. Deve decidere a che cosa serve una città.",
+    "Prima di cominciare, tre parole antiche che ci accompagneranno per tutto il corso. Intorno al 25 avanti Cristo l'architetto romano Vitruvio scrive che ogni edificio deve avere firmitas, utilitas e venustas: solidità, utilità e bellezza. Nel 1624 il diplomatico inglese Henry Wotton le traduce in modo memorabile: firmness, commodity and delight. La solidità è la struttura: l'edificio deve stare in piedi. L'utilità è l'uso: deve servire chi ci vive dentro. La bellezza è il diletto: deve dare piacere alla mente e all'occhio. [PAUSA 0.5s] Ogni architetto di questa lezione, in un certo senso, discute su come bilanciare queste tre cose. C'è chi mette prima la struttura, chi l'uso, chi la bellezza. Tenete in tasca queste tre parole: sono lo strumento più semplice che abbiamo per giudicare qualunque edificio, antico o nuovo.",
+    "Questa lezione ha quindi due tempi. Nel primo guardiamo alle idee: un pugno di scrittori europei e americani che hanno dato agli architetti una lingua con cui pensare. Nel secondo andiamo nei luoghi: un parco, una chiesa, un incendio, un palazzo per uffici, un'esposizione universale. E in alcuni momenti smetteremo di parlare e guarderemo insieme: un film di Central Park nel 1904, le pietre di una chiesa, la Città Bianca del 1893. [PAUSA 1s] Cominciamo dalle idee, perché gli edifici sono sempre risposte a domande che qualcuno ha posto prima."
+   ],
+   "slides": [
+    {
+     "title": "A che cosa serve l'architettura?",
+     "bullets": [
+      "1840–1893: un continente che inventa le sue città",
+      "Due tempi: le idee, poi i luoghi",
+      "Visioni guidate"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/knapp-bethesda-terrace-1869.webp",
+    "file": "knapp-bethesda-terrace-1869.webp",
+    "credit": "Sarony, Major & Knapp, The Terrace, Bethesda, Central Park, 1869. Litografia. Geographicus Rare Antique Maps / Wikimedia Commons. Pubblico dominio.",
+    "title": "Un parco come promessa",
+    "caption_short": "Sarony, Major & Knapp, la Terrazza di Bethesda, Central Park, 1869"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1857_Bird's_Eye_View_of_Chicago_-_LOC.jpg?width=1600",
+    "file": "1857 Bird's Eye View of Chicago - LOC.jpg",
+    "credit": "Christian Inger da I. T. Palmatary, veduta a volo d'uccello di Chicago, litografia, 1857. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   }
+  },
+  {
+   "n": 2,
+   "title": "Idee che attraversano l'oceano",
+   "voice": [
+    "Nel 1849 il critico inglese John Ruskin pubblica Le sette lampade dell'architettura. Comincia distinguendo l'architettura dalla semplice costruzione. Costruire, per Ruskin, è mettere insieme le cose perché stiano in piedi e tengano fuori la pioggia. L'architettura è ciò che aggiungiamo, al di là dell'uso, perché la vista di un edificio faccia bene alla mente e allo spirito di chi lo guarda. [PAUSA 0.5s] E nel capitolo che chiama la Lampada della Memoria chiede ai lettori una cosa straordinaria: quando costruiamo, pensiamo di costruire per sempre. Un edificio è una promessa fatta a persone che non sono ancora nate.",
+    "Al di là della Manica, l'architetto e restauratore francese Eugène Viollet-le-Duc dà una risposta diversa. Nelle sue lezioni sull'architettura, pubblicate dal 1863, dice che un edificio deve essere vero in due modi: vero rispetto al programma, cioè ai bisogni a cui risponde, e vero rispetto ai procedimenti costruttivi, cioè ai materiali e al modo in cui sono messi insieme. Le cattedrali gotiche, per lui, non sono misteri della fede ma trionfi del ragionamento in pietra. [PAUSA 0.5s] In Germania, Gottfried Semper guarda ancora più indietro. Nel suo grande libro sullo stile, pubblicato all'inizio degli anni Sessanta, sostiene che l'architettura nasce da pochi gesti primitivi: il focolare, il tetto, la parete intessuta, il basamento. Lo stile, per Semper, è fedeltà a queste origini, trasformate dai materiali e dalla società.",
+    "Fermiamoci su due idee che questi scrittori hanno lasciato a tutti quelli venuti dopo. La prima è la differenza tra struttura e ornamento. La struttura è ciò che porta il peso: muri, pilastri, travi, volte. L'ornamento è ciò che si aggiunge perché la struttura parli: intagli, colori, modanature. Ruskin amava l'ornamento, purché fosse fatto da una mano libera e felice. Viollet-le-Duc voleva che l'ornamento nascesse dalla struttura, senza mai nasconderla. Semper andò oltre e disse che all'origine i muri erano tessuti intrecciati, e che la superficie di un edificio è una specie di abito, un rivestimento, che chiamò Bekleidung. [PAUSA 0.5s] La seconda idea è il programma: l'elenco dei bisogni a cui un edificio deve rispondere. Una chiesa, una stazione ferroviaria e un palazzo per uffici hanno programmi diversi, e un'architettura sincera deve permettere di leggere il programma da fuori. Vedrete tra poco perché questa idea contò così tanto in America, dove ogni anno nascevano programmi nuovi.",
+    "Questi libri attraversano presto l'Atlantico e incontrano voci americane che si pongono domande simili a modo loro. Ralph Waldo Emerson invita i lettori a guardare la natura, non i vecchi libri, e a trovarvi una legge per la propria vita. Lo scultore Horatio Greenough, scrivendo negli anni Quaranta e all'inizio dei Cinquanta, ammira navi, ponti e attrezzi perché la loro bellezza nasce dall'accordo tra forma e funzione. E nel 1855 Walt Whitman pubblica Foglie d'erba, un poema che canta la folla, la strada, il corpo e la città democratica. [PAUSA 0.5s] Trent'anni dopo, nel 1887, un giovane architetto di Chicago di nome Louis Sullivan scrive a Whitman per ringraziarlo. Lo incontreremo di nuovo: è l'uomo che proverà a trasformare tutte queste idee in un edificio.",
+    "Notate che cosa hanno in comune questi scrittori, nonostante le differenze. Nessuno di loro si interessa allo stile come a un costume da scegliere in un catalogo. Vogliono che l'architettura dica la verità: sui suoi materiali, sul suo scopo, sulla società che la produce. Questa richiesta di verità sarà il filo di tutto il corso. [PAUSA 1s] Vediamo ora che cosa succede quando incontra il terreno."
+   ],
+   "slides": [
+    {
+     "title": "Idee che attraversano l'oceano",
+     "bullets": [
+      "Ruskin, 1849: l'architettura oltre il costruire",
+      "Viollet-le-Duc e Semper: verità e origini",
+      "Emerson, Greenough, Whitman: le radici americane"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/ruskin-seven-lamps-plate09-1849.webp",
+    "file": "ruskin-seven-lamps-plate09-1849.webp",
+    "credit": "John Ruskin, Tracery from the Campanile of Giotto, at Florence, tavola IX da The Seven Lamps of Architecture, 1849. Wikimedia Commons (da Internet Archive). Pubblico dominio.",
+    "title": "Ruskin disegna il campanile di Giotto",
+    "caption_short": "John Ruskin, trafori del campanile di Giotto, Le sette lampade dell'architettura, 1849"
+   },
+   "bg": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/monadnock-elevation-root-1885.webp",
+    "file": "monadnock-elevation-root-1885.webp",
+    "credit": "John Wellborn Root, alzato su Jackson Street del Monadnock Block, 1885. Pubblico dominio."
+   }
+  },
+  {
+   "n": 3,
+   "title": "Il parco come macchina democratica",
+   "voice": [
+    "Immaginate New York negli anni Cinquanta dell'Ottocento. Una griglia di strade tracciata nel 1811 copre Manhattan di isolati tutti uguali, fatti per essere comprati e venduti. Di verde quasi non ce n'è. I ricchi hanno le loro tenute in campagna; i poveri hanno la strada. [PAUSA 0.5s] Nel 1858 la città bandisce un concorso per un grande parco pubblico nel cuore dell'isola. Lo vincono due uomini che non avevano mai progettato nulla del genere: Frederick Law Olmsted, agricoltore, giornalista e viaggiatore, e Calvert Vaux, architetto nato in Inghilterra. Il loro progetto si chiama Greensward Plan, il piano del manto erboso.",
+    "Chi era Olmsted? Nato a Hartford, nel Connecticut, nel 1822, non studia architettura. Da giovane naviga fino in Cina come marinaio, prova l'agricoltura scientifica a Staten Island e nel 1850 attraversa l'Inghilterra a piedi. A Birkenhead, vicino a Liverpool, visita uno dei primi parchi pubblici pagati da una città, e scrive che nella democratica America non esiste niente di simile. Il libro di quel viaggio esce nel 1852. Qualche anno dopo attraversa gli stati schiavisti come giornalista del New York Times, e i suoi reportage si leggono ancora come un ritratto lucido di una società fondata sulla schiavitù. [PAUSA 0.5s] Durante la guerra civile dirige la United States Sanitary Commission, che organizza le cure per i soldati feriti; nel 1865 scrive uno dei primi rapporti sulla tutela di Yosemite come paesaggio pubblico. Parchi, salute, democrazia: per Olmsted erano lo stesso argomento.",
+    "Propongono un paesaggio che sembra naturale ed è interamente costruito. Si fanno saltare le rocce, si prosciugano le paludi, si spostano milioni di carrettate di terra, si piantano alberi a centinaia di migliaia. Prati, un lago, un bosco in cui perdersi, una terrazza formale al centro. E, idea geniale, le strade che attraversano il parco da est a ovest sono incassate sotto il livello dei sentieri, così che carrozze e pedoni non si incontrino mai. [PAUSA 0.5s] Va ricordato che il parco non nasce su una terra vuota. Per fargli posto la città allontana chi ci abitava, compreso Seneca Village, un insediamento di proprietari afroamericani. Il parco democratico ha un inizio difficile, e una storia onesta deve dirlo.",
+    "Per Olmsted il parco non è un ornamento. In una conferenza del 1870 sui parchi pubblici e la crescita delle città lo descrive come una necessità della città moderna: un luogo in cui persone di ogni classe possono incontrarsi alla pari, respirare, riposare e riprendersi dalla fatica della vita urbana. È, in un certo senso, una macchina per la democrazia e per la salute. [PAUSA 1s] E ora guardiamo. Il film che state per vedere è stato girato a Central Park nell'inverno del 1904, una quarantina d'anni dopo l'apertura del parco. Guardate le persone, non solo gli alberi.",
+    "[ASCOLTO]",
+    "Che cosa avete visto? Slitte, cavalli, persone diverse che condividono la stessa strada innevata, un paesaggio che sembra selvaggio ed è stato progettato fino all'ultima curva. Ruskin chiedeva che l'architettura facesse bene alla mente di chi la guarda. Olmsted applica questa idea non a un singolo edificio, ma a una città intera."
+   ],
+   "slides": [
+    {
+     "title": "Il parco come macchina democratica",
+     "bullets": [
+      "Olmsted e Vaux, Greensward Plan, 1858",
+      "Un paesaggio costruito, non trovato",
+      "Un inizio difficile: Seneca Village"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Seneca_Village_from_Map_of_Central_Park_by_Viele_1856_(1697276).png?width=900",
+    "file": "Seneca Village from Map of Central Park by Viele 1856 (1697276).png",
+    "credit": "Egbert L. Viele, mappa dei terreni compresi nel Central Park (particolare: Seneca Village), 1856. Wikimedia Commons. Pubblico dominio.",
+    "commons": true,
+    "title": "La griglia di Manhattan e Seneca Village",
+    "caption_short": "Egbert Viele, mappa dei terreni del Central Park (particolare: Seneca Village), 1856"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Commissioners'_Plan_of_1811_by_John_Randel_published_in_1821.jpg?width=1600",
+    "file": "Commissioners' Plan of 1811 by John Randel published in 1821.jpg",
+    "credit": "John Randel Jr., il piano dei Commissari del 1811 per Manhattan, inciso da Peter Maverick, pubblicato nel 1821. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   },
+   "listen": {
+    "type": "video",
+    "video": "https://archive.org/download/minervalabart-architettura-2026/central-park-sleighing-1904.mp4",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Scott_Joplin_-_04_-_The_Entertainer_1902_piano_roll.mp3",
+    "from": 0,
+    "to": 50,
+    "composer": "Central Park, inverno 1904",
+    "work": "Film muto, 1904 · musica: Scott Joplin, The Entertainer (1902), rullo per pianola",
+    "performers": "Film dell'archivio MinervaLab Art su Internet Archive",
+    "license": "Film: pubblico dominio · Musica: Wikimedia Commons, pubblico dominio",
+    "listen_for": "le strade incassate che separano le carrozze dai pedoni; la curva dei sentieri; la mescolanza delle persone; il paesaggio che sembra selvaggio ed è progettato.",
+    "comment": "Olmsted voleva un parco in cui persone di ogni classe si incontrassero alla pari. Quarant'anni dopo l'apertura, il film mostra quell'idea al lavoro.",
+    "img": {
+     "src": "https://archive.org/download/minervalabart-architettura-2026/olmsted-c1895-kenney.webp",
+     "file": "olmsted-c1895-kenney.webp",
+     "credit": ""
+    },
+    "story": {
+     "kicker": "Il luogo",
+     "title": "Un paesaggio costruito, non trovato",
+     "text": [
+      "Central Park apre al pubblico per parti dalla fine degli anni Cinquanta dell'Ottocento, mentre i lavori sono ancora in corso; il pattinaggio sul nuovo lago diventa una mania fin dai primi inverni. Si estende per circa quattro chilometri tra la Fifth Avenue e Central Park West, e quasi tutto, dalle rocce ai laghi, è stato modellato a mano e con le macchine.",
+      "Al centro Olmsted e Vaux collocano la Terrazza di Bethesda, uno spazio formale di scale e arcate disegnato da Vaux con Jacob Wrey Mould. La fontana, l'Angelo delle Acque, è di Emma Stebbins, inaugurata nel 1873: la prima grande scultura pubblica commissionata a una donna a New York."
+     ],
+     "curio": "Le strade trasversali incassate, che permettono al traffico cittadino di attraversare il parco senza essere viste, furono una delle idee più audaci del Greensward Plan: un'infrastruttura nascosta dentro un paesaggio."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "title": "Una chiesa che pesa: la Trinity di Boston",
+   "voice": [
+    "Nel novembre del 1872 un grande incendio distrugge buona parte del centro di Boston, e con esso la vecchia Trinity Church. La parrocchia aveva già deciso di costruire una nuova chiesa nel quartiere di Back Bay, nell'attuale Copley Square, e aveva scelto come architetto un trentaquattrenne di nome Henry Hobson Richardson. [PAUSA 0.5s] Richardson aveva studiato all'École des Beaux-Arts di Parigi, la scuola di architettura più prestigiosa del mondo, ed era tornato con un'idea tutta sua.",
+    "La vita di Richardson è breve e intensa. Nato nel 1838 in una piantagione della Louisiana, studia a Harvard e nel 1860 va a Parigi, dove la guerra civile lo trattiene per cinque anni; lavora nello studio di Théodore Labrouste e assorbe il metodo dell'École: partire dalla pianta, comporre le masse, poi disegnare i dettagli. Tornato in America fatica all'inizio, poi vince il concorso della Trinity e diventa, in pochi anni, l'architetto più ammirato del paese. [PAUSA 0.5s] Le opere successive portano lo stesso peso in programmi nuovi: biblioteche pubbliche nelle piccole città del New England, il tribunale e il carcere della contea di Allegheny a Pittsburgh e, a Chicago, il Marshall Field Wholesale Store, un intero isolato di magazzini avvolto in grandi archi di pietra, completato nel 1887. Richardson muore nel 1886, a soli quarantasette anni. Il giovane Louis Sullivan studia da vicino il magazzino Marshall Field: impara che un grande edificio commerciale può avere ritmo e dignità senza prendere in prestito la facciata di un palazzo.",
+    "La Trinity Church, completata nel 1877, è fatta di pietra pesante, ruvida e calda di colore, raccolta attorno a una massiccia torre centrale. Gli archi sono a tutto sesto, non acuti; i muri sono spessi; tutto l'edificio sembra posarsi sul terreno con tutto il suo peso. Lo stile fu chiamato romanico richardsoniano, perché ricordava le chiese della Francia meridionale e della Spagna anteriori al gotico. Ma Richardson non copiava. Cercava un'architettura di massa e di quiete, solida e calma, in un paese che cambiava a una velocità spaventosa. [PAUSA 0.5s] All'interno, il pittore John La Farge e la sua squadra coprirono le pareti di colore, e più tardi le vetrate riempirono le finestre. Pittura, scultura e architettura lavoravano insieme, come in una bottega medievale.",
+    "Guardiamo l'edificio con calma. Vedrete un fotocromo, una delle prime fotografie a colori, del 1900 circa. Usate gli occhi come una lente: partite da terra e salite.",
+    "[ASCOLTO]",
+    "Peso, massa, ombra. La lezione di Richardson è che un edificio moderno non deve per forza essere leggero o fragile per essere moderno. Può essere onesto sulla sua pietra, come chiedeva Viollet-le-Duc, e può promettere durata, come chiedeva Ruskin. Molti giovani architetti di Chicago impareranno questa lezione, e proveranno ad applicarla a un tipo di edificio molto diverso."
+   ],
+   "slides": [
+    {
+     "title": "Una chiesa che pesa",
+     "bullets": [
+      "L'incendio di Boston, 1872",
+      "H. H. Richardson, Trinity Church, 1872–1877",
+      "Massa, quiete, collaborazione delle arti"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/richardson-herkomer.webp",
+    "file": "richardson-herkomer.webp",
+    "credit": "Hubert von Herkomer, Henry Hobson Richardson, verso il 1886. National Portrait Gallery, Washington. Fotografia: APK, CC BY 4.0.",
+    "title": "L'architetto del peso",
+    "caption_short": "Hubert von Herkomer, Henry Hobson Richardson, 1886 circa"
+   },
+   "bg": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/copley-square-19thc.webp",
+    "file": "copley-square-19thc.webp",
+    "credit": "Illustrazione idealizzata di Copley Square, con la Trinity Church di H. H. Richardson, da un catalogo della Boston Rubber Shoe Company, 1896–97. Pubblico dominio."
+   },
+   "listen": {
+    "type": "look",
+    "image": "https://archive.org/download/minervalabart-architettura-2026/trinity-church-boston-detroit-0370.webp",
+    "from": 0,
+    "to": 45,
+    "composer": "Trinity Church, Boston",
+    "work": "H. H. Richardson, 1872–1877 · fotocromo, Detroit Photographic Company, 1900 circa",
+    "performers": "Uno sguardo lento, in silenzio",
+    "license": "Immagine: pubblico dominio",
+    "listen_for": "la pietra ruvida e i suoi colori caldi; gli archi a tutto sesto; la pesante torre centrale; come l'intero edificio poggia sul terreno.",
+    "comment": "Richardson cercava un'architettura di massa e di quiete in un paese che cambiava a una velocità spaventosa.",
+    "img": {
+     "src": "https://archive.org/download/minervalabart-architettura-2026/richardson-herkomer.webp",
+     "file": "richardson-herkomer.webp",
+     "credit": ""
+    },
+    "story": {
+     "kicker": "L'edificio",
+     "title": "Una chiesa nata da un incendio",
+     "text": [
+      "La vecchia Trinity Church sorgeva nel centro di Boston e bruciò nel grande incendio del novembre 1872. La parrocchia aveva già comprato un terreno nel nuovo quartiere di Back Bay, e il progetto di Richardson, scelto con un concorso, vi fu costruito tra il 1872 e il 1877.",
+      "La grande torre centrale deve qualcosa alla Cattedrale Vecchia di Salamanca, in Spagna. All'interno John La Farge diresse una squadra di pittori che coprì le pareti di colori profondi: una delle prime grandi collaborazioni tra artisti in un edificio americano."
+     ],
+     "curio": "Nel 1885 la rivista American Architect and Building News chiese agli architetti di indicare i dieci edifici più belli degli Stati Uniti. La Trinity Church arrivò prima."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "title": "Chicago, ottobre 1871",
+   "voice": [
+    "La sera dell'8 ottobre 1871 scoppia un incendio in un fienile del West Side di Chicago. L'autunno è secco, il vento è forte, e la città è costruita in gran parte di legno: case di legno, marciapiedi di legno, perfino strade lastricate di legno. Per più di un giorno il fuoco avanza verso nord e verso est, oltre il fiume. [PAUSA 1s] Quando si spegne, il cuore di Chicago non c'è più. Circa trecento persone sono morte, un centinaio di migliaia hanno perso la casa, più di diciassettemila edifici sono distrutti. Di questo disastro non esiste un film: il cinema non era ancora nato. Abbiamo stampe, fotografie di rovine, le testimonianze dei sopravvissuti.",
+    "Per capire perché Chicago bruciò così in fretta serve un'altra idea di base: il balloon frame, il telaio leggero. Negli anni Trenta dell'Ottocento i costruttori di Chicago cominciano a fare le case con uno scheletro leggero di listelli di legno sottili e standard, inchiodati tra loro, invece di grosse travi unite dai carpentieri. È economico, veloce, e lo può montare quasi chiunque abbia un martello e una sega: un'intera città può sorgere in una stagione. Il balloon frame ha costruito il West americano. [PAUSA 0.5s] Ma una città di telai leggeri di legno, vicini l'uno all'altro, è anche una catasta di legna da ardere. La stessa tecnica che aveva fatto crescere Chicago così in fretta la fece bruciare così in fretta.",
+    "Quello che succede dopo è il motivo per cui Chicago conta nella storia dell'architettura. La città decide di ricostruire subito, e di ricostruire più in grande. Arrivano capitali dagli investitori dell'Est e dall'Europa. I terreni del centro diventano preziosissimi, perché tutti vogliono stare vicino alle ferrovie, alle banche e alle borse. E quando il terreno costa tanto, c'è una sola direzione possibile: verso l'alto. [PAUSA 0.5s] Due invenzioni lo rendono possibile. La prima è l'ascensore sicuro per le persone, sviluppato negli anni Cinquanta e perfezionato nei decenni successivi. La seconda è lo scheletro di ferro, e poi d'acciaio: un telaio che porta i solai e le pareti, così che i muri non devono più essere massicci alla base.",
+    "Il fuoco insegna anche una lezione dura. Il ferro, che non brucia, in un incendio può comunque ammorbidirsi e piegarsi. Così i costruttori di Chicago imparano ad avvolgere i telai metallici in terracotta e mattoni, per proteggerli dal fuoco. Il palazzo alto per uffici di Chicago nasce da questa combinazione: terreno caro, macchine nuove, materiali nuovi e il ricordo di una città in fiamme. [PAUSA 1s] Prima di andare in centro, guardiamo l'altra Chicago, quella che pagava tutto. Questo breve film è stato girato dalla compagnia di Edison nel 1897, ai recinti del bestiame, gli Union Stock Yards.",
+    "[ASCOLTO]",
+    "Animali, ferrovie, lavoratori, velocità. La Chicago dei macelli e la Chicago dei grattacieli sono la stessa città. Whitman l'avrebbe capito: cantava insieme la folla e la macchina."
+   ],
+   "slides": [
+    {
+     "title": "Chicago, ottobre 1871",
+     "bullets": [
+      "L'incendio e la ricostruzione",
+      "Ascensore, telaio, protezione dal fuoco",
+      "Il terreno che spinge verso l'alto"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1871_Chicago_Burnt_District_Map.jpg?width=1200",
+    "file": "1871 Chicago Burnt District Map.jpg",
+    "credit": "Gaylord Watson, mappa di Chicago con l'area bruciata, 1871 (edizione 1874). Rumsey Maps / Wikimedia Commons. Pubblico dominio.",
+    "commons": true,
+    "title": "L'area bruciata",
+    "caption_short": "Gaylord Watson, mappa di Chicago con l'area bruciata, 1871"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_City_of_Chicago,_showing_the_burnt_district._LOC_75693037.jpg?width=1600",
+    "file": "The City of Chicago, showing the burnt district. LOC 75693037.jpg",
+    "credit": "Currier & Ives, la città di Chicago con l'area bruciata, 1874. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   },
+   "listen": {
+    "type": "video",
+    "video": "https://archive.org/download/minervalabart-architettura-2026/edison-1897-sheep-run-stockyards.mp4",
+    "from": 0,
+    "to": 17,
+    "composer": "Union Stock Yards, Chicago",
+    "work": "Edison Manufacturing Company, film, 1897",
+    "performers": "Film dell'archivio MinervaLab Art su Internet Archive",
+    "license": "Film: pubblico dominio",
+    "listen_for": "la velocità degli animali; i recinti e le passerelle; la scala di un paesaggio industriale.",
+    "comment": "La Chicago dei macelli e la Chicago dei grattacieli sono la stessa città.",
+    "img": {
+     "src": "https://archive.org/download/minervalabart-architettura-2026/chicago-flames-currier-ives-1871.webp",
+     "file": "chicago-flames-currier-ives-1871.webp",
+     "credit": ""
+    },
+    "story": {
+     "kicker": "La città",
+     "title": "Macellaio di maiali del mondo",
+     "text": [
+      "Gli Union Stock Yards aprono nel 1865 nella zona sud-ovest di Chicago, dove si incontrano diverse ferrovie. Per decenni sono il più grande distretto della lavorazione della carne al mondo: gli animali arrivano in treno dalle praterie e ripartono come carne in scatola o refrigerata.",
+      "I vagoni frigoriferi, perfezionati tra gli anni Settanta e Ottanta, permettono di spedire la carne in tutto il paese. La ricchezza di queste industrie paga buona parte del nuovo centro, compresi i palazzi per uffici della prossima lezione."
+     ],
+     "curio": "Nel 1914 il poeta Carl Sandburg apre la poesia «Chicago» chiamando la città «macellaio di maiali del mondo»: i recinti del bestiame erano diventati la sua identità."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "title": "La Scuola di Chicago: un nome e una cautela",
+   "voice": [
+    "Conosciamo come si deve i primi architetti, perché sono i protagonisti di questo corso. William Le Baron Jenney, nato nel 1832 nel Massachusetts, era un ingegnere prima che un architetto. Studia all'École Centrale di Parigi, la scuola degli ingegneri, e durante la guerra civile serve come ingegnere nell'esercito dell'Unione. Il suo studio di Chicago è una scuola in sé: ci passano Louis Sullivan, Daniel Burnham, William Holabird e Martin Roche. [PAUSA 0.5s] Daniel Burnham, nato nel 1846, non supera gli esami di ammissione di Harvard e di Yale, tenta la fortuna nelle miniere del Nevada e trova il suo talento nell'organizzare: clienti, imprese, denaro, squadre. Nel 1873 fonda con John Wellborn Root lo studio Burnham and Root. Root, nato in Georgia nel 1850, educato in Inghilterra e a New York come ingegnere civile, è il progettista, il musicista, lo scrittore della coppia. Il loro studio costruirà il Rookery e il Monadnock, che visiteremo la prossima volta.",
+    "Tra il 1884 e il 1885 l'architetto William Le Baron Jenney costruisce a Chicago lo Home Insurance Building: dieci piani, con un telaio metallico che porta gran parte del peso. Lo si chiama spesso il primo grattacielo. [PAUSA 0.5s] Attenzione a quella parola, primo. Altri edifici a New York e a Chicago erano già alti, e gli storici discutono ancora su che cosa conti come vero scheletro portante. Lo Home Insurance Building fu demolito nel 1931, e la sua fama crebbe anche perché era utile a una storia che gli scrittori successivi volevano raccontare.",
+    "La stessa cautela vale per il nome Scuola di Chicago. Gli architetti che ricostruiscono il Loop negli anni Ottanta e Novanta, Jenney, Daniel Burnham e John Wellborn Root, William Holabird e Martin Roche, Dankmar Adler e Louis Sullivan, non si chiamavano una scuola. L'etichetta fu data dopo dagli storici, che volevano vedere a Chicago l'origine dell'architettura moderna. In quella storia c'è del vero, ma c'è anche una semplificazione. Erano uomini d'affari oltre che artisti, e i loro edifici dovevano rendere affitti.",
+    "E poi ci sono Adler e Sullivan. Dankmar Adler, nato in Germania nel 1844 e portato in America da bambino, era un ingegnere delle fondazioni e, soprattutto, dell'acustica: i suoi teatri sono ancora lodati per come ci si sente bene. Louis Sullivan, nato a Boston nel 1856, studia per poco al Massachusetts Institute of Technology e all'École des Beaux-Arts, lavora per Frank Furness a Filadelfia e per Jenney a Chicago, e nel 1880 entra nello studio di Adler; nel 1883 diventano soci. Adler porta l'ingegneria e i clienti, Sullivan le idee e l'ornamento. Nel loro studio, qualche anno dopo, un giovane disegnatore del Wisconsin imparerà il mestiere: Frank Lloyd Wright. Lo incontreremo nella Lezione 3.",
+    "Eppure qualcosa di nuovo accade davvero. Guardate le facciate di questi edifici: grandi finestre, talvolta la larga finestra orizzontale che verrà chiamata finestra di Chicago, una griglia chiara che mostra il telaio che sta dietro. Root, il più poeta di tutti, parlava di ragione e di una specie di chiaroveggenza, la capacità di vedere l'edificio intero prima che esista. Sullivan, che lavora con Adler dal 1880, si pone già la domanda che lo renderà famoso: se il palazzo alto per uffici è una cosa nuova al mondo, che aspetto deve avere? [PAUSA 1s] Risponderemo come si deve nella prossima lezione. Per ora tenete a mente l'immagine di un telaio, di una griglia e di una finestra: le ossa della città moderna."
+   ],
+   "slides": [
+    {
+     "title": "La Scuola di Chicago: un nome e una cautela",
+     "bullets": [
+      "Home Insurance Building, 1884–85",
+      "Un'etichetta data dopo",
+      "Telaio, griglia, finestra"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/home-insurance-building.webp",
+    "file": "home-insurance-building.webp",
+    "credit": "Chicago Architectural Photographing Company, Home Insurance Building. Library of Congress. Pubblico dominio.",
+    "title": "Dieci piani e un mito",
+    "caption_short": "Lo Home Insurance Building, Chicago, 1884–85"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1874_Birds_eye_map_of_Chicago_by_Currier_&_Ives.jpg?width=1600",
+    "file": "1874 Birds eye map of Chicago by Currier & Ives.jpg",
+    "credit": "Currier & Ives, la città di Chicago a volo d'uccello, 1874. Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   }
+  },
+  {
+   "n": 7,
+   "title": "1893: la Città Bianca",
+   "voice": [
+    "Nel 1893 Chicago ospita l'Esposizione colombiana, per celebrare i quattrocento anni dall'arrivo di Colombo nelle Americhe. È un'impresa gigantesca. Daniel Burnham dirige i lavori; Olmsted disegna il paesaggio, con lagune e isole boscose, su terreni paludosi in riva al lago. Root, socio di Burnham, era stato una delle menti del progetto, ma muore all'improvviso nel gennaio del 1891 e non lo vedrà realizzato. [PAUSA 0.5s] Quando la fiera apre, il primo maggio 1893, i visitatori trovano uno spettacolo sbalorditivo: una Corte d'Onore di edifici bianchi in stile classico, colonne, cupole e archi attorno a un grande bacino d'acqua. La chiamano la Città Bianca. Nei sei mesi successivi la fiera conta oltre ventisette milioni di ingressi.",
+    "La fiera fu anche una lezione di organizzazione. Burnham coordinò decine di architetti, scultori, pittori e ingegneri, e migliaia di operai, con tempi impossibili. Gli si attribuisce una frase famosa: non fate piccoli progetti, perché non hanno la magia di scaldare il sangue degli uomini. Non siamo sicuri che l'abbia mai detta con queste parole, ma descrive alla perfezione il suo metodo. Olmsted, ormai settantenne, si batté per lasciare l'Isola Boscosa libera da edifici: un cuore naturale e silenzioso nel mezzo della Città Bianca.",
+    "Ecco il paradosso. Chicago, la città dei telai d'acciaio e delle facciate pratiche, sceglie di mostrare al mondo una città di gesso, vestita da Roma antica. Gli edifici sono provvisori, fatti di staff, un impasto di gesso e fibre su strutture di legno e di metallo. Sembrano eterni e sono costruiti per durare un'estate. [PAUSA 0.5s] C'è una grande eccezione: il Transportation Building di Louis Sullivan, colorato, con un enorme ingresso ad arco coperto di ornamenti dorati, la Porta d'Oro. Trent'anni dopo, nella sua autobiografia, Sullivan scriverà che il danno fatto dalla fiera sarebbe durato mezzo secolo. Intendeva dire che aveva insegnato all'America a vestire i suoi edifici nuovi con costumi vecchi.",
+    "Guardiamo la Corte d'Onore, fotografata nel 1893, ascoltando una musica scritta quello stesso anno a New York da un europeo venuto in America per aiutarla a trovare la propria voce: Antonín Dvořák, la Sinfonia Dal Nuovo Mondo, secondo movimento, eseguita per la prima volta nel dicembre del 1893.",
+    "[ASCOLTO]",
+    "Aveva ragione Sullivan? In parte. La Città Bianca ispira il movimento City Beautiful, che dà alle città americane centri civici, viali e parchi, spesso di grande qualità. Ma mette da parte, per una generazione, la ricerca di un'architettura nuova. La storia sceglie di rado una sola strada."
+   ],
+   "slides": [
+    {
+     "title": "1893: la Città Bianca",
+     "bullets": [
+      "Esposizione colombiana",
+      "Gesso classico, eternità provvisoria",
+      "La Porta d'Oro di Sullivan"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bird's-eye_view_of_the_World's_Columbian_Exposition,_Chicago,_1893_LCCN2003677583.jpg?width=1200",
+    "file": "Bird's-eye view of the World's Columbian Exposition, Chicago, 1893 LCCN2003677583.jpg",
+    "credit": "Veduta a volo d'uccello dell'Esposizione colombiana, Chicago, 1893, cromolitografia. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+    "commons": true,
+    "title": "La fiera vista dall'alto",
+    "caption_short": "Veduta a volo d'uccello dell'Esposizione colombiana, 1893"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Honor,_Looking_West,_William_Henry_Jackson,_1893.jpg?width=1280",
+    "file": "Court of Honor, Looking West, William Henry Jackson, 1893.jpg",
+    "credit": "William Henry Jackson, la Court of Honor verso ovest, Esposizione colombiana di Chicago, 1893. Ball State University / Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   },
+   "listen": {
+    "type": "look",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Honor,_Looking_West,_William_Henry_Jackson,_1893.jpg?width=1600",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_ii._largo.ogg/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_ii._largo.ogg.mp3",
+    "from": 0,
+    "to": 120,
+    "composer": "La Corte d'Onore, 1893",
+    "work": "W. H. Jackson, fotografia · musica: Antonín Dvořák, Sinfonia n. 9 «Dal Nuovo Mondo», II. Largo (1893)",
+    "performers": "Registrazione Musopen",
+    "license": "Immagine e musica: pubblico dominio (Wikimedia Commons)",
+    "listen_for": "le facciate classiche bianche; il grande bacino d'acqua; la simmetria; il contrasto con la Chicago dei telai e delle finestre.",
+    "comment": "Chicago mostrò al mondo una città di gesso vestita da Roma antica. Sembrava eterna ed era costruita per durare un'estate.",
+    "img": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Transportation_Building_(3573568676).jpg?width=600",
+     "file": "Transportation Building (3573568676).jpg",
+     "credit": ""
+    },
+    "story": {
+     "kicker": "L'evento",
+     "title": "Sei mesi di una città sognata",
+     "text": [
+      "L'Esposizione colombiana apre il primo maggio 1893 e chiude alla fine di ottobre. I suoi edifici principali, progettati da alcuni dei più famosi architetti americani del tempo, sono fatti di staff, un impasto di gesso e fibre, dipinto di bianco: da qui il nome di Città Bianca. Quasi tutti vengono demoliti o distrutti dal fuoco poco dopo.",
+      "Dvořák, direttore del National Conservatory of Music di New York dal 1892, vi scrive la sua Nona Sinfonia; la prima esecuzione è alla Carnegie Hall il 16 dicembre 1893. Come la fiera, si chiede come debba suonare un'arte americana, e risponde con l'orecchio di un europeo."
+     ],
+     "curio": "Un edificio della fiera sopravvive: il Palazzo delle Belle Arti, ricostruito in materiali permanenti, che oggi ospita il Museum of Science and Industry di Chicago."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "title": "Le idee e le risposte",
+   "voice": [
+    "Raccogliamo i fili. [PAUSA 0.5s] Siamo partiti da una domanda: a che cosa serve l'architettura? Ruskin ha risposto: alla mente e alla memoria di chi la guarda. Viollet-le-Duc: alla verità rispetto allo scopo e alla costruzione. Semper: alla fedeltà ai primi gesti del costruire. Emerson, Greenough e Whitman hanno risposto ciascuno a modo suo: a una società democratica, in armonia con la natura e con l'uso.",
+    "E anche i luoghi hanno risposto. Il parco di Olmsted ha risposto con un paesaggio per tutti, a un prezzo che va ricordato. La chiesa di Richardson con il peso e la durata. Chicago, dopo l'incendio, con la velocità, l'acciaio e il palazzo alto per uffici. La Città Bianca con un sogno del passato, magnifico e provvisorio. [PAUSA 1s] Nessuna di queste risposte è definitiva. È questo che rende così interessante questo mezzo secolo: ogni soluzione apre un problema nuovo.",
+    "Nella prossima lezione torniamo nel Loop e incontriamo come si deve due uomini: John Wellborn Root e Louis Sullivan. Saliremo al Rookery e al Monadnock, entreremo nell'Auditorium e leggeremo con attenzione una frase che tutti citano e quasi nessuno legge per intero: la forma segue la funzione. [PAUSA 0.5s] Prima di salutarci, un'ultima musica del 1893: la marcia The Liberty Bell di John Philip Sousa, suonata dalla banda che un tempo aveva diretto, la United States Marine Band. È il suono dell'America sicura di sé, rumorosa e ottimista che ha costruito queste città.",
+    "[ASCOLTO]",
+    "Grazie per l'ascolto. L'architettura non è solo ciò che costruiamo: è la risposta che diamo a chi ci vivrà dentro. Ci vediamo alla Lezione 2."
+   ],
+   "slides": [
+    {
+     "title": "Le idee e le risposte",
+     "bullets": [
+      "Le domande prima degli edifici",
+      "Ogni risposta apre un problema",
+      "Prossima lezione: Root e Sullivan"
+     ]
+    }
+   ],
+   "photo": {
+    "src": "https://archive.org/download/minervalabart-architettura-2026/guaranty-boucher-vertical.webp",
+    "file": "guaranty-boucher-vertical.webp",
+    "credit": "Jack E. Boucher, Guaranty (Prudential) Building, Buffalo. Historic American Buildings Survey, Library of Congress (HABS, fotografia 116415). Pubblico dominio.",
+    "title": "La prossima volta: il Guaranty",
+    "caption_short": "Jack E. Boucher, Guaranty Building, Buffalo (HABS)"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Honor,_Looking_East,_William_Henry_Jackson,_1893.jpg?width=1280",
+    "file": "Court of Honor, Looking East, William Henry Jackson, 1893.jpg",
+    "credit": "William Henry Jackson, la Court of Honor verso est, Esposizione colombiana di Chicago, 1893. Ball State University / Wikimedia Commons. Pubblico dominio.",
+    "commons": true
+   },
+   "listen": {
+    "type": "look",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Honor,_Looking_East,_William_Henry_Jackson,_1893.jpg?width=1600",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/93/Sousa_The_Liberty_Bell_United_States_Marine_Band.ogg/Sousa_The_Liberty_Bell_United_States_Marine_Band.ogg.mp3",
+    "from": 0,
+    "to": 90,
+    "composer": "John Philip Sousa",
+    "work": "The Liberty Bell, marcia (1893)",
+    "performers": "United States Marine Band",
+    "license": "Wikimedia Commons · pubblico dominio (opera del governo degli Stati Uniti)",
+    "listen_for": "gli ottoni e i tamburi; il ritmo sicuro di sé; il suono della festa pubblica.",
+    "comment": "Il suono dell'America sicura di sé, rumorosa e ottimista che ha costruito queste città.",
+    "img": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Philip_Sousa_by_Guerin,_1897.jpg?width=600",
+     "file": "John Philip Sousa by Guerin, 1897.jpg",
+     "credit": ""
+    },
+    "story": {
+     "kicker": "La musica",
+     "title": "Il re della marcia",
+     "text": [
+      "John Philip Sousa dirige la United States Marine Band dal 1880 al 1892, poi fonda una banda tutta sua, che gira l'America e l'Europa. Scrive più di cento marce e viene chiamato il re della marcia.",
+      "The Liberty Bell è del 1893, l'anno della fiera di Chicago. Bande come quella di Sousa sono la colonna sonora di parchi, fiere e feste pubbliche: la musica della città democratica."
+     ],
+     "curio": "Settantasei anni dopo, nel 1969, The Liberty Bell trovò un pubblico nuovo e inatteso come sigla della serie comica britannica Monty Python's Flying Circus."
+    }
+   }
+  }
+ ],
+ "oltre": [
+  {
+   "composer": "John Ruskin",
+   "work": "Le sette lampade dell'architettura",
+   "year": "1849",
+   "note": "Il libro che insegnò ai vittoriani a guardare gli edifici con occhio morale."
+  },
+  {
+   "composer": "John Ruskin",
+   "work": "Le pietre di Venezia",
+   "year": "1851–53",
+   "note": "Venezia come lezione di mestiere, decadenza e onestà."
+  },
+  {
+   "composer": "Eugène Viollet-le-Duc",
+   "work": "Entretiens sur l'architecture",
+   "year": "1863–72",
+   "note": "Lezioni su ragione, struttura e futuro del ferro."
+  },
+  {
+   "composer": "Gottfried Semper",
+   "work": "Der Stil",
+   "year": "1860–63",
+   "note": "Lo stile nato dalla tessitura, dal focolare e dal tetto."
+  },
+  {
+   "composer": "Horatio Greenough",
+   "work": "Form and Function (saggi)",
+   "year": "1843–52",
+   "note": "Uno scultore americano scrive di navi e di attrezzi."
+  },
+  {
+   "composer": "Ralph Waldo Emerson",
+   "work": "Natura",
+   "year": "1836",
+   "note": "La fonte americana del pensiero organico."
+  },
+  {
+   "composer": "Walt Whitman",
+   "work": "Foglie d'erba",
+   "year": "1855",
+   "note": "Il poema della folla democratica."
+  },
+  {
+   "composer": "Frederick Law Olmsted",
+   "work": "Public Parks and the Enlargement of Towns",
+   "year": "1870",
+   "note": "Il parco come necessità della città moderna."
+  },
+  {
+   "composer": "Olmsted e Vaux",
+   "work": "Greensward Plan per Central Park",
+   "year": "1858",
+   "note": "Il progetto vincitore del concorso."
+  },
+  {
+   "composer": "Olmsted e Vaux",
+   "work": "Prospect Park, Brooklyn",
+   "year": "1866–73",
+   "note": "Il parco che consideravano il loro capolavoro."
+  },
+  {
+   "composer": "Olmsted",
+   "work": "Riverside, Illinois",
+   "year": "1869",
+   "note": "Un sobborgo progettato lungo un fiume vicino a Chicago."
+  },
+  {
+   "composer": "Olmsted",
+   "work": "Emerald Necklace, Boston",
+   "year": "1878–96",
+   "note": "Una catena di parchi che è anche un sistema di drenaggio."
+  },
+  {
+   "composer": "Calvert Vaux",
+   "work": "Villas and Cottages",
+   "year": "1857",
+   "note": "Un repertorio di modelli di case per l'America."
+  },
+  {
+   "composer": "H. H. Richardson",
+   "work": "Trinity Church, Boston",
+   "year": "1872–77",
+   "note": "L'edificio di questa lezione: se potete, andate a vederlo."
+  },
+  {
+   "composer": "H. H. Richardson",
+   "work": "Allegheny County Courthouse, Pittsburgh",
+   "year": "1883–88",
+   "note": "La massa romanica per un tribunale e un carcere."
+  },
+  {
+   "composer": "H. H. Richardson",
+   "work": "Marshall Field Wholesale Store, Chicago",
+   "year": "1885–87",
+   "note": "Demolito nel 1930; insegnò a Sullivan il ritmo e il peso."
+  },
+  {
+   "composer": "H. H. Richardson",
+   "work": "Glessner House, Chicago",
+   "year": "1885–87",
+   "note": "Una casa-fortezza ancora in piedi."
+  },
+  {
+   "composer": "John La Farge",
+   "work": "Pitture murali della Trinity Church",
+   "year": "1876–77",
+   "note": "La prima grande collaborazione americana tra le arti."
+  },
+  {
+   "composer": "William Le Baron Jenney",
+   "work": "Home Insurance Building, Chicago",
+   "year": "1884–85",
+   "note": "L'edificio al centro del dibattito sul «primo grattacielo»."
+  },
+  {
+   "composer": "Burnham e Root",
+   "work": "The Rookery, Chicago",
+   "year": "1885–88",
+   "note": "La corte di luce che ci porta alla Lezione 2."
+  },
+  {
+   "composer": "Burnham e Root",
+   "work": "Monadnock Building, Chicago",
+   "year": "1889–91",
+   "note": "L'ultima grande torre in muratura portante."
+  },
+  {
+   "composer": "Holabird e Roche",
+   "work": "Tacoma Building, Chicago",
+   "year": "1887–89",
+   "note": "Uno dei primi scheletri portanti, oggi perduto."
+  },
+  {
+   "composer": "Adler e Sullivan",
+   "work": "Auditorium Building, Chicago",
+   "year": "1887–89",
+   "note": "Albergo, uffici e un grande teatro in un solo isolato."
+  },
+  {
+   "composer": "Louis Sullivan",
+   "work": "Transportation Building, Chicago",
+   "year": "1893",
+   "note": "L'eccezione colorata della Città Bianca."
+  },
+  {
+   "composer": "Daniel Burnham",
+   "work": "Esposizione colombiana",
+   "year": "1893",
+   "note": "La fiera che diede forma al movimento City Beautiful."
+  },
+  {
+   "composer": "Daniel Burnham ed Edward Bennett",
+   "work": "Plan of Chicago",
+   "year": "1909",
+   "note": "Il piano nato dalla fiera."
+  },
+  {
+   "composer": "Louis Sullivan",
+   "work": "The Autobiography of an Idea",
+   "year": "1924",
+   "note": "La storia di Sullivan raccontata da lui, e il suo giudizio sulla fiera."
+  },
+  {
+   "composer": "Harriet Monroe",
+   "work": "John Wellborn Root: A Study of His Life and Work",
+   "year": "1896",
+   "note": "La biografia di Root scritta dalla cognata poetessa."
+  },
+  {
+   "composer": "Currier & Ives",
+   "work": "Chicago in Flames",
+   "year": "1871",
+   "note": "Come una stampa popolare raccontò l'incendio all'America."
+  },
+  {
+   "composer": "Edison Manufacturing Company",
+   "work": "Film su Chicago",
+   "year": "1897",
+   "note": "Le prime immagini in movimento della città."
+  }
+ ],
+ "image_credits": {
+  "knapp-bethesda-terrace-1869.webp": "Sarony, Major & Knapp, The Terrace, Bethesda, Central Park, 1869. Litografia. Geographicus Rare Antique Maps / Wikimedia Commons. Pubblico dominio.",
+  "1857 Bird's Eye View of Chicago - LOC.jpg": "Christian Inger da I. T. Palmatary, veduta a volo d'uccello di Chicago, litografia, 1857. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+  "ruskin-seven-lamps-plate09-1849.webp": "John Ruskin, Tracery from the Campanile of Giotto, at Florence, tavola IX da The Seven Lamps of Architecture, 1849. Wikimedia Commons (da Internet Archive). Pubblico dominio.",
+  "monadnock-elevation-root-1885.webp": "John Wellborn Root, alzato su Jackson Street del Monadnock Block, 1885. Pubblico dominio.",
+  "Seneca Village from Map of Central Park by Viele 1856 (1697276).png": "Egbert L. Viele, mappa dei terreni compresi nel Central Park (particolare: Seneca Village), 1856. Wikimedia Commons. Pubblico dominio.",
+  "Commissioners' Plan of 1811 by John Randel published in 1821.jpg": "John Randel Jr., il piano dei Commissari del 1811 per Manhattan, inciso da Peter Maverick, pubblicato nel 1821. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+  "olmsted-c1895-kenney.webp": "olmsted-c1895-kenney.webp",
+  "richardson-herkomer.webp": "richardson-herkomer.webp",
+  "copley-square-19thc.webp": "Illustrazione idealizzata di Copley Square, con la Trinity Church di H. H. Richardson, da un catalogo della Boston Rubber Shoe Company, 1896–97. Pubblico dominio.",
+  "1871 Chicago Burnt District Map.jpg": "Gaylord Watson, mappa di Chicago con l'area bruciata, 1871 (edizione 1874). Rumsey Maps / Wikimedia Commons. Pubblico dominio.",
+  "The City of Chicago, showing the burnt district. LOC 75693037.jpg": "Currier & Ives, la città di Chicago con l'area bruciata, 1874. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+  "chicago-flames-currier-ives-1871.webp": "chicago-flames-currier-ives-1871.webp",
+  "home-insurance-building.webp": "Chicago Architectural Photographing Company, Home Insurance Building. Library of Congress. Pubblico dominio.",
+  "1874 Birds eye map of Chicago by Currier & Ives.jpg": "Currier & Ives, la città di Chicago a volo d'uccello, 1874. Wikimedia Commons. Pubblico dominio.",
+  "Bird's-eye view of the World's Columbian Exposition, Chicago, 1893 LCCN2003677583.jpg": "Veduta a volo d'uccello dell'Esposizione colombiana, Chicago, 1893, cromolitografia. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+  "Court of Honor, Looking West, William Henry Jackson, 1893.jpg": "William Henry Jackson, la Court of Honor verso ovest, Esposizione colombiana di Chicago, 1893. Ball State University / Wikimedia Commons. Pubblico dominio.",
+  "Transportation Building (3573568676).jpg": "Transportation Building (3573568676).jpg",
+  "guaranty-boucher-vertical.webp": "Jack E. Boucher, Guaranty (Prudential) Building, Buffalo. Historic American Buildings Survey, Library of Congress (HABS, fotografia 116415). Pubblico dominio.",
+  "Court of Honor, Looking East, William Henry Jackson, 1893.jpg": "William Henry Jackson, la Court of Honor verso est, Esposizione colombiana di Chicago, 1893. Ball State University / Wikimedia Commons. Pubblico dominio.",
+  "John Philip Sousa by Guerin, 1897.jpg": "John Philip Sousa by Guerin, 1897.jpg"
+ },
+ "mappe": [
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Commissioners'_Plan_of_1811_by_John_Randel_published_in_1821.jpg?width=1400",
+   "file": "Commissioners' Plan of 1811 by John Randel published in 1821.jpg",
+   "tasl": "John Randel Jr., il piano dei Commissari del 1811 per Manhattan, inciso da Peter Maverick, pubblicato nel 1821. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+   "title": "The Commissioners' Plan of 1811 for Manhattan"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Viele_Map_1865.jpg?width=1400",
+   "file": "Viele Map 1865.jpg",
+   "tasl": "Egbert L. Viele, mappa topografica della città di New York, 1865. Wikimedia Commons. Pubblico dominio.",
+   "title": "Topographical map of the City of New York"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Seneca_Village_from_Map_of_Central_Park_by_Viele_1856_(1697276).png?width=1400",
+   "file": "Seneca Village from Map of Central Park by Viele 1856 (1697276).png",
+   "tasl": "Egbert L. Viele, mappa dei terreni compresi nel Central Park (particolare: Seneca Village), 1856. Wikimedia Commons. Pubblico dominio.",
+   "title": "Map of the lands included in the Central Park (detail: Seneca Village)"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1857_Bird's_Eye_View_of_Chicago_-_LOC.jpg?width=1400",
+   "file": "1857 Bird's Eye View of Chicago - LOC.jpg",
+   "tasl": "Christian Inger da I. T. Palmatary, veduta a volo d'uccello di Chicago, litografia, 1857. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+   "title": "Bird's-eye view of Chicago"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1871_Chicago_Burnt_District_Map.jpg?width=1400",
+   "file": "1871 Chicago Burnt District Map.jpg",
+   "tasl": "Gaylord Watson, mappa di Chicago con l'area bruciata, 1871 (edizione 1874). Rumsey Maps / Wikimedia Commons. Pubblico dominio.",
+   "title": "map of Chicago showing the burnt district"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_City_of_Chicago,_showing_the_burnt_district._LOC_75693037.jpg?width=1400",
+   "file": "The City of Chicago, showing the burnt district. LOC 75693037.jpg",
+   "tasl": "Currier & Ives, la città di Chicago con l'area bruciata, 1874. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+   "title": "The City of Chicago"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1874_Birds_eye_map_of_Chicago_by_Currier_&_Ives.jpg?width=1400",
+   "file": "1874 Birds eye map of Chicago by Currier & Ives.jpg",
+   "tasl": "Currier & Ives, la città di Chicago a volo d'uccello, 1874. Wikimedia Commons. Pubblico dominio.",
+   "title": "The City of Chicago"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bird's-eye_view_of_the_World's_Columbian_Exposition,_Chicago,_1893_LCCN2003677583.jpg?width=1400",
+   "file": "Bird's-eye view of the World's Columbian Exposition, Chicago, 1893 LCCN2003677583.jpg",
+   "tasl": "Veduta a volo d'uccello dell'Esposizione colombiana, Chicago, 1893, cromolitografia. Library of Congress / Wikimedia Commons. Pubblico dominio.",
+   "title": "Chicago"
+  },
+  {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_doomed_city!_Chicago_during_an_appalling_ordeal!_-_the_fire_demon's_carnival_-_the_conflagrations_in_the_West,_South_and_North_divisions_-_graphic_sketches_from_the_scene_of_the_disaster_(1871)_(14775835441).jpg?width=1400",
+   "file": "The doomed city! Chicago during an appalling ordeal! - the fire demon's carnival - the conflagrations in the West, South and North divisions - graphic sketches from the scene of the disaster (1871) (14775835441).jpg",
+   "tasl": "«The doomed city!», foglio illustrato sull'incendio di Chicago, 1871. Internet Archive Book Images / Wikimedia Commons. Nessuna restrizione nota.",
+   "title": "illustrated sheet on the Chicago fire"
+  }
+ ]
+}

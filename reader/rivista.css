@@ -147,3 +147,91 @@ html.mla-embed .mz-home{right:12px;bottom:12px}
 .rail .mz-cons b{display:block;font:500 15px "EB Garamond",Georgia,serif}
 .rail .mz-cons small{display:block;font-size:12px;color:rgba(30,26,23,.62)}
 .rail .mz-cons a:hover b{color:var(--sec,#8A3A1E);text-decoration:underline;text-underline-offset:3px}
+/* Minerva e Dossier con il loro colore nel menu 18/12 */
+.mla-mn-top.mz-minerva{--c:#8E44AD}
+.mla-mn-top.mz-dossier{--c:#C0397B}
+.mla-mn-top.mz-minerva::before,.mla-mn-top.mz-dossier::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--c);flex:none}
+.mla-mn-top.mz-minerva:hover,.mla-mn-top.mz-dossier:hover{border-bottom-color:var(--c)}
+/* porta attiva nel menu 18/12 */
+.mla-mn-top.mz-here{border-bottom-color:var(--c)!important;color:#fff}
+.mla-mn-top.mz-here::before{box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+/* Dossier: Pantone 877 C argento (resa a schermo #8A8D8F, con riflesso metallico) 18/12 */
+.mla-mn-top.mz-dossier{--c:#8A8D8F}
+.mla-mn-top.mz-dossier::before{background:linear-gradient(135deg,#E6E8EA 0%,#A7AAAD 38%,#8A8D8F 55%,#C9CBCD 80%,#7C7F82 100%)!important}
+/* «Dalle altre sezioni» nella colonna sinistra 18/12 */
+.rail .mz-sor{margin:6px 0 28px;padding:12px 14px 4px;border-top:2px solid var(--mz-door,#8A3A1E)}
+.rail .mz-sor a{display:flex;gap:10px;align-items:center;margin:0 0 12px;text-decoration:none;color:var(--ink,#1E1A17)}
+.rail .mz-sor img{width:68px;height:52px;object-fit:cover;flex:none;border-radius:2px;box-shadow:0 2px 6px rgba(30,26,23,.15)}
+.rail .mz-sor small{display:block;font:600 10.5px Cabin,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mz-door,#8A3A1E)}
+.rail .mz-sor b{display:block;font:500 14.5px/1.25 "EB Garamond",Georgia,serif}
+.rail .mz-sor a:hover b{color:var(--sec,#8A3A1E)}
+/* video d'apertura nella home di sezione 18/12 */
+.mz-herovideo{margin:0 0 26px}
+.mz-hv-frame{position:relative;background:#000;aspect-ratio:16/9;overflow:hidden;box-shadow:0 10px 30px rgba(23,29,43,.25)}
+.mz-hv-frame video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.mz-hv-tag{position:absolute;left:14px;top:14px;padding:5px 10px;background:var(--mz-door,#8A3A1E);color:var(--mz-door-ink,#fff);font:700 12px Cabin,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.mz-herovideo figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:9px;font-size:13px;color:rgba(30,26,23,.7)}
+.mz-herovideo figcaption b{font:600 16px "EB Garamond",Georgia,serif;color:var(--ink,#1E1A17)}
+.mz-herovideo figcaption a{margin-left:auto;color:rgba(30,26,23,.6);font-size:12px}
+.mz-hv-cover{position:absolute;inset:0;border:0;padding:0;margin:0;background:#000;cursor:pointer}
+.mz-hv-cover img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92;transition:opacity .25s,transform .6s}
+.mz-hv-cover:hover img{opacity:1;transform:scale(1.015)}
+.mz-hv-play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(247,242,232,.92);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.mz-hv-play::after{content:"";position:absolute;left:33px;top:24px;border-left:28px solid var(--mz-door,#8A3A1E);border-top:18px solid transparent;border-bottom:18px solid transparent}
+.mz-hv-tag{z-index:2}
+/* negli articoli niente percorso «SEZIONE › capitolo › titolo» e niente titolo del capitolo ripetuto sopra le miniature (Sator 18/12 01:45) */
+.view-toolbar:has(+ #viewMain .article-wrap) #viewCrumbs{display:none}
+.view-toolbar:has(+ #viewMain .article-wrap){justify-content:flex-end}
+#viewMain .article-wrap .m8strip .m8sk{display:none}
+#viewMain .mz-hv-hide{display:none!important}
+.mz-herovideo figcaption a.mz-hv-art{margin-left:0;font:600 12.5px Cabin,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--sec,#8A3A1E);text-decoration:none}
+.mz-herovideo figcaption a.mz-hv-art:hover{text-decoration:underline}
+.mz-herovideo figcaption a.mz-hv-lic{margin-left:auto}
+/* home di sezione: video a sinistra, colonna a destra con citazione, miniature, scheda (Sator 18/12 11:35) */
+.mz-hv-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start;margin:0 0 26px}
+.mz-hv-grid .mz-herovideo{margin:0}
+.mz-hv-side{display:flex;flex-direction:column;gap:22px}
+.mz-hv-q{margin:0;border-left:3px solid var(--mz-door,#8A3A1E);padding:2px 0 2px 14px}
+.mz-hv-q blockquote{margin:0;font:italic 400 19px/1.35 "EB Garamond",Georgia,serif;color:var(--ink,#1E1A17)}
+.mz-hv-q figcaption{margin-top:6px;font:600 11px Cabin,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sec,#8A3A1E)}
+.mz-hv-img{margin:0}
+.mz-hv-img img{width:100%;max-height:230px;object-fit:cover;background:#fff;padding:6px;box-shadow:0 6px 16px rgba(30,26,23,.16);transform:rotate(-1deg);box-sizing:border-box}
+.mz-hv-img:nth-of-type(even) img{transform:rotate(1deg)}
+.mz-hv-img figcaption{margin-top:8px;font-size:12.5px;line-height:1.3;color:rgba(30,26,23,.75)}
+.mz-hv-facts{background:#F3EADA;border-top:3px solid var(--mz-door,#8A3A1E);padding:12px 14px}
+.mz-hv-facts p{margin:0 0 8px;font:600 11px Cabin,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sec,#8A3A1E)}
+.mz-hv-facts ul{margin:0;padding-left:16px;font:400 15px/1.35 "EB Garamond",Georgia,serif}
+@media (max-width:1100px){.mz-hv-grid{grid-template-columns:1fr}.mz-hv-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Music home: video a tutta larghezza; sotto, testo ristretto a sinistra e miniature a destra (18/12) */
+.mz-hv-grid{grid-template-columns:minmax(0,1fr) 300px;column-gap:34px;row-gap:18px}
+.mz-hv-grid .mz-herovideo{display:contents}
+.mz-hv-grid .mz-hv-frame{grid-column:1/-1;grid-row:1}
+.mz-hv-grid .mz-herovideo>figcaption{grid-column:1;grid-row:2;align-self:start;margin:0;display:block;max-width:none}
+.mz-hv-grid .mz-herovideo>figcaption>*{display:block;margin:0 0 6px}
+.mz-hv-grid .mz-herovideo>figcaption b{font:600 24px/1.2 "EB Garamond",Georgia,serif;color:var(--ink,#1E1A17)}
+.mz-hv-grid .mz-herovideo>figcaption a.mz-hv-lic{margin-left:0;font-size:12px;opacity:.7}
+.mz-hv-grid .mz-hv-side{grid-column:2;grid-row:2 / span 3}
+@media (max-width:1100px){.mz-hv-grid{grid-template-columns:minmax(0,1fr) 230px}}
+@media (max-width:760px){.mz-hv-grid{grid-template-columns:1fr}.mz-hv-grid .mz-hv-side{grid-column:1;grid-row:auto}}
+.mz-hv-grid .mz-herovideo>figcaption p.mz-hv-intro{font:400 18px/1.55 "EB Garamond",Georgia,serif;color:var(--ink,#1E1A17);margin:12px 0 0}
+.mz-hv-grid .mz-herovideo>figcaption p.mz-hv-intro:first-of-type::first-letter{float:left;font-size:3.1em;line-height:.85;padding:4px 8px 0 0;color:var(--mz-door,#8A3A1E)}
+.mz-hv-grid .mz-herovideo>figcaption a.mz-hv-art{margin-top:14px}
+.mz-hv-grid .mz-hv-side{display:flex!important;flex-direction:column;gap:22px}
+@media (max-width:760px){.mz-hv-grid .mz-hv-side{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* testo sotto il video: Cabin come il resto del sito; ?font=garamond per confronto (temporaneo) */
+.mz-hv-grid .mz-herovideo>figcaption p.mz-hv-intro{font:400 17px/1.6 Cabin,system-ui,sans-serif}
+.mz-hv-grid .mz-herovideo>figcaption b{font:700 23px/1.25 Cabin,system-ui,sans-serif}
+html.mz-garamond .mz-hv-grid .mz-herovideo>figcaption p.mz-hv-intro{font:400 18px/1.55 "EB Garamond",Georgia,serif}
+html.mz-garamond .mz-hv-grid .mz-herovideo>figcaption b{font:600 24px/1.2 "EB Garamond",Georgia,serif}
+/* articolo che è anche lezione multimediale */
+.mz-lez{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:14px 0 22px;padding:12px 14px;background:#F3EADA;border-left:4px solid var(--mz-door,#8A3A1E);font:600 13px Cabin,system-ui,sans-serif}
+.mz-lez-on{letter-spacing:.08em;text-transform:uppercase;color:rgba(30,26,23,.6)}
+.mz-lez-go{background:var(--mz-door,#8A3A1E);color:var(--mz-door-ink,#fff)!important;padding:8px 14px;border-radius:3px;text-decoration:none!important;letter-spacing:.04em}
+.mz-lez-go:hover{filter:brightness(1.1)}
+.mz-lez small{font-weight:400;color:rgba(30,26,23,.6)}
+/* colonna laterale anche tra 821 e 1100 px (finestre e pannelli più stretti): prima andava sotto il testo (18/12) */
+@media (min-width:821px) and (max-width:1100px){
+ .art-cols.has-side{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(150px,190px)!important;column-gap:24px!important}
+ .art-aside{flex-direction:column!important;flex-wrap:nowrap!important;margin-top:0!important;gap:28px!important}
+ .art-aside .side-box{width:auto!important}
+}

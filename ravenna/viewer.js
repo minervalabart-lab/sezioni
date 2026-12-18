@@ -474,7 +474,7 @@
     document.getElementById("viewCrumbs").innerHTML =
       '<a href="./index.html">' + esc(secTitle) + "</a>" +
       '<span aria-hidden="true">›</span>' +
-      '<a href="../history/capitoli/' + esc(art.chapter) + '/index.html">' + esc(chapTitle) + "</a>" +
+      '<a href="index.html?chapter=' + encodeURIComponent(art.chapter) + '">' + esc(chapTitle) + "</a>" +
       '<span aria-hidden="true">›</span><span>' + esc(title) + "</span>";
 
     document.getElementById("viewTools").innerHTML =

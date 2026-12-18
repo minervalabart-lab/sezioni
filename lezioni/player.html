@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lezione · MinervaLab Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--door:#8A3A1E;--ink:#1E1A17;--paper:#F7F2E8;--night:#171D2B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--paper);font-family:"EB Garamond",Georgia,serif}
+.top{display:flex;align-items:center;gap:14px;padding:12px 22px;font:600 12px Cabin,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.top a{color:#d9cdb8;text-decoration:none}.top a:hover{color:#fff}
+.top .dot{width:10px;height:10px;border-radius:50%;background:var(--door);display:inline-block}
+.top .sp{flex:1}
+.lng{display:inline-flex;border:1px solid rgba(247,242,232,.35);border-radius:14px;overflow:hidden;margin-left:12px}.lng a{padding:4px 10px;font:700 11px Cabin,system-ui,sans-serif;letter-spacing:.08em}.lng a.on{background:#F7F2E8;color:#171D2B}
+.top .ai{font-weight:400;letter-spacing:.04em;text-transform:none;font-size:12.5px;color:#b8ad9b}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;padding:0 22px 22px;max-width:1500px;margin:0 auto}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.bg{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;filter:saturate(.85) brightness(.55)}
+.bg.on{opacity:1;animation:kb 70s linear infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,12,10,.72),rgba(15,12,10,.25) 60%,rgba(15,12,10,.5))}
+.card{position:absolute;opacity:0;transform:translateY(14px);transition:opacity .9s,transform .9s;pointer-events:none}
+.card.on{opacity:1;transform:none}
+.slide{left:6%;top:12%;width:52%}
+.slide .k{font:700 clamp(10px,1.1vw,14px) Cabin,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e9b48f}
+.slide h2{margin:.35em 0 .5em;font:600 clamp(24px,3.6vw,54px)/1.08 "EB Garamond",Georgia,serif;color:#fff}
+.slide ul{margin:0;padding:0;list-style:none;font:400 clamp(14px,1.7vw,25px)/1.45 "EB Garamond",Georgia,serif}
+.slide li{padding-left:1.1em;position:relative}.slide li::before{content:"❦";position:absolute;left:0;color:#e9b48f;font-size:.8em;top:.15em}
+.photo{right:6%;top:9%;width:31%;background:#fbf7ef;padding:10px 10px 12px;transform:rotate(1.5deg) translateY(14px);box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.photo.on{transform:rotate(1.5deg)}
+.photo img{display:block;width:100%;max-height:52vh;max-height:min(52vh,34vw);object-fit:contain;background:#efe7d8}
+.photo figcaption{margin-top:8px;color:var(--ink);font:italic 400 clamp(11px,1vw,15px)/1.3 "EB Garamond",Georgia,serif}
+.photo .pt{display:block;font:600 clamp(9px,.8vw,12px) Cabin,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--door);font-style:normal;margin-bottom:3px}
+.listen{left:6%;top:14%;width:58%}
+.listen .k{font:700 clamp(10px,1.1vw,14px) Cabin,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e9b48f;display:flex;align-items:center;gap:10px}
+.eq{display:inline-flex;gap:3px;align-items:flex-end;height:14px}.eq i{width:3px;background:#e9b48f;animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}.eq i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:3px}50%{height:14px}}
+.paused .eq i{animation-play-state:paused}
+.listen h2{margin:.35em 0 .1em;font:600 clamp(22px,3.2vw,48px)/1.1 "EB Garamond",Georgia,serif;color:#fff}
+.listen .w{font:italic 400 clamp(14px,1.6vw,24px)/1.3 "EB Garamond",Georgia,serif;color:#f1e6d4}
+.listen .pf{margin-top:.4em;font:400 clamp(10px,1vw,14px) Cabin,system-ui,sans-serif;color:#cbbfa9}
+.listen .lf{margin-top:1.1em;border-left:3px solid #e9b48f;padding-left:14px;font:400 clamp(13px,1.45vw,21px)/1.45 "EB Garamond",Georgia,serif;color:#fff}
+.listen .lf b{display:block;font:700 clamp(9px,.85vw,12px) Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b48f;margin-bottom:4px}
+.cc{position:absolute;left:8%;right:8%;bottom:5%;text-align:center;pointer-events:none}
+.cc span{display:inline;background:rgba(10,8,6,.72);color:#fff;padding:.15em .45em;font:400 clamp(14px,1.75vw,26px)/1.55 "EB Garamond",Georgia,serif;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.nocc .cc{display:none}
+.big{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:rgba(12,10,8,.55);border:0;color:#fff;cursor:pointer;font:inherit}
+.big .pl{width:96px;height:96px;border-radius:50%;background:rgba(247,242,232,.95);position:relative;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.big .pl::after{content:"";position:absolute;left:38px;top:27px;border-left:32px solid var(--door);border-top:21px solid transparent;border-bottom:21px solid transparent}
+.big .t{font:600 clamp(18px,2.4vw,34px)/1.15 "EB Garamond",Georgia,serif;max-width:80%;text-align:center}
+.big .s{font:600 12px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b48f}
+.big[hidden]{display:none}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 4px 0;font:600 12.5px Cabin,system-ui,sans-serif}
+.bar button{background:none;border:1px solid rgba(247,242,232,.35);color:var(--paper);border-radius:4px;padding:6px 10px;font:inherit;cursor:pointer}
+.bar button:hover{border-color:#fff}
+.bar .pp{width:40px}
+.prog{flex:1;position:relative;height:22px;cursor:pointer}
+.prog .tr{position:absolute;left:0;right:0;top:9px;height:4px;background:rgba(247,242,232,.2)}
+.prog .fi{position:absolute;left:0;top:9px;height:4px;background:var(--door);width:0}
+.prog .mk{position:absolute;top:5px;width:2px;height:12px;background:rgba(247,242,232,.55)}
+.prog .ls{position:absolute;top:9px;height:4px;background:rgba(233,180,143,.45)}
+.time{font-variant-numeric:tabular-nums;color:#cbbfa9;min-width:92px;text-align:right}
+aside{background:#1f2637;padding:16px 16px 18px;font:400 15px/1.35 "EB Garamond",Georgia,serif;align-self:start}
+aside h3{margin:0 0 10px;font:700 11px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b48f}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:c}
+aside li{counter-increment:c;padding:8px 8px 8px 34px;position:relative;cursor:pointer;border-left:2px solid transparent;color:#d9cdb8}
+aside li::before{content:counter(c);position:absolute;left:8px;top:8px;font:700 12px Cabin,system-ui,sans-serif;color:#8e8676}
+aside li small{display:block;font:400 11.5px Cabin,system-ui,sans-serif;color:#8e8676;margin-top:2px}
+aside li .tb{all:unset;display:block;cursor:pointer;width:100%}aside li .tb:focus-visible{outline:2px solid #e9b48f;outline-offset:3px}
+aside li:hover{background:rgba(255,255,255,.04)}
+aside li.cur{border-left-color:var(--door);background:rgba(138,58,30,.18);color:#fff}
+aside li.cur::before{color:#e9b48f}
+aside .links{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+aside .links a{color:#e9b48f;font:600 12px Cabin,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.brani{margin-top:18px;border-top:1px solid rgba(247,242,232,.15);padding-top:14px}
+.brani .bh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.brani .bh h3{margin:0}
+.brani .all{background:var(--door);border:0;color:#fff;font:700 11px Cabin,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:3px;cursor:pointer}
+.brani ul{list-style:none;margin:0;padding:0}
+.brani li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:7px 4px;align-items:start;border-left:2px solid transparent;cursor:pointer}
+.brani li:hover{background:rgba(255,255,255,.04)}
+.brani li.on{border-left-color:#e9b48f;background:rgba(233,180,143,.1)}
+.brani .pb{width:26px;height:26px;border-radius:50%;border:1px solid rgba(247,242,232,.45);background:none;color:#fff;font-size:11px;cursor:pointer;padding:0}
+.brani li.on .pb{background:#e9b48f;color:var(--night);border-color:#e9b48f}
+.brani b{display:block;font:600 14.5px/1.25 "EB Garamond",Georgia,serif;color:#fff}
+.brani i{display:block;font:italic 400 13.5px/1.3 "EB Garamond",Georgia,serif;color:#d9cdb8}
+.brani small{display:block;font:400 11px Cabin,system-ui,sans-serif;color:#8e8676;margin-top:2px}
+.brani .bar2{height:3px;background:rgba(247,242,232,.15);margin-top:5px;display:none}.brani li.on .bar2{display:block}
+.brani .bar2 span{display:block;height:3px;width:0;background:#e9b48f}
+.story{margin-top:22px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;background:#F7F2E8;color:var(--ink);padding:22px 24px;border-top:4px solid var(--door);transition:opacity .5s}
+.story.fade{opacity:.25}
+.story img{width:100%;max-height:230px;object-fit:contain;background:#efe7d8;padding:6px;box-shadow:0 6px 16px rgba(30,26,23,.18);transform:rotate(-1.2deg)}
+.story .sk{font:700 11px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--door)}
+.story h3{margin:4px 0 2px;font:700 24px/1.2 Cabin,system-ui,sans-serif}
+.story .sw{font:italic 400 17px/1.35 "EB Garamond",Georgia,serif;color:rgba(30,26,23,.75);margin-bottom:10px}
+.story p{margin:0 0 10px;font:400 16px/1.6 Cabin,system-ui,sans-serif}
+.story .cu{margin-top:12px;background:#F3EADA;border-left:3px solid var(--door);padding:10px 14px;font:400 15.5px/1.5 Cabin,system-ui,sans-serif}
+.story .cu b{display:block;font:700 10.5px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--door);margin-bottom:3px}
+.story .pt{margin-top:12px;font:italic 400 17px/1.45 "EB Garamond",Georgia,serif;color:rgba(30,26,23,.85)}
+.story .pt b{font:700 10.5px Cabin,system-ui,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--door);margin-right:6px}
+.story .ai2{margin-top:10px;font:400 11px Cabin,system-ui,sans-serif;color:rgba(30,26,23,.5)}
+@media (max-width:640px){.story{grid-template-columns:1fr}.story img{max-width:200px}}
+.oltre{margin-top:22px;background:#1f2637;padding:20px 24px}
+.oltre .oh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.oltre h3{margin:0;font:700 22px/1.2 Cabin,system-ui,sans-serif;color:#fff}
+.oltre .os{font:400 13px Cabin,system-ui,sans-serif;color:#b8ad9b}
+.oltre ol{margin:14px 0 0;padding:0;list-style:none;columns:2 340px;column-gap:34px;counter-reset:o}
+.oltre li{break-inside:avoid;counter-increment:o;position:relative;padding:8px 0 8px 34px;border-bottom:1px solid rgba(247,242,232,.08)}
+.oltre li::before{content:counter(o);position:absolute;left:0;top:9px;font:700 13px Cabin,system-ui,sans-serif;color:#e9b48f;width:24px;text-align:right}
+.oltre b{font:600 14.5px Cabin,system-ui,sans-serif;color:#fff}
+.oltre i{display:block;font:italic 400 16px/1.3 "EB Garamond",Georgia,serif;color:#f1e6d4}
+.oltre small{display:block;font:400 12.5px/1.4 Cabin,system-ui,sans-serif;color:#b8ad9b;margin-top:2px}
+.oltre a{font:600 11px Cabin,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e9b48f;text-decoration:none}
+.oltre a:hover{text-decoration:underline}
+.oltre[hidden]{display:none}
+.vis{position:absolute;inset:0;opacity:0;transition:opacity 1s;background:#000;z-index:1}
+.vis.on{opacity:1}
+.vis video,.vis img{width:100%;height:100%;object-fit:contain;display:block}
+.vis img.kb{animation:kb2 40s linear infinite alternate}
+@keyframes kb2{from{transform:scale(1)}to{transform:scale(1.18) translate(-3%,-2%)}}
+.listen.mini{left:3%;top:auto;bottom:4%;width:auto;max-width:62%;background:rgba(12,10,8,.72);padding:12px 16px;z-index:2}
+.listen.mini h2{font-size:clamp(16px,1.8vw,24px)}.listen.mini .w{font-size:clamp(12px,1.2vw,16px)}.listen.mini .lf,.listen.mini .pf{display:none}
+.card{z-index:2}.cc{z-index:3}.big{z-index:4}
+.sec2{margin-top:22px;background:#1f2637;padding:20px 24px}
+.sec2 h3{margin:0 0 4px;font:700 22px/1.2 Cabin,system-ui,sans-serif;color:#fff}
+.sec2 .os{font:400 13px Cabin,system-ui,sans-serif;color:#b8ad9b;margin:0 0 14px}
+.arcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.arc{all:unset;cursor:pointer;display:block;background:#F7F2E8;color:var(--ink);border-top:3px solid var(--door);transition:transform .2s}
+.arc:hover,.arc:focus-visible{transform:translateY(-3px);outline:2px solid #e9b48f}
+.arc .ph{height:150px;background:#e8dfcf center/cover no-repeat;display:flex;align-items:center;justify-content:center;font:700 34px Cabin,system-ui,sans-serif;color:var(--door)}
+.arc b{display:block;padding:8px 10px 0;font:700 14px/1.25 Cabin,system-ui,sans-serif}
+.arc small{display:block;padding:2px 10px 10px;font:400 12px/1.3 Cabin,system-ui,sans-serif;color:rgba(30,26,23,.65)}
+.gal{columns:4 220px;column-gap:12px}
+.gk{margin:16px 0 10px;font:700 12px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b48f}
+.gal button{all:unset;cursor:zoom-in;display:block;break-inside:avoid;margin:0 0 12px;background:#2a3245}
+.gal img{width:100%;display:block}
+.gal span{display:block;padding:6px 8px 8px;font:400 12px/1.35 Cabin,system-ui,sans-serif;color:#d9cdb8}
+.hum{background:#F7F2E8;color:var(--ink)}
+.hum h3{color:var(--ink)}
+.hum .md{columns:2 380px;column-gap:36px;font:400 16px/1.65 Cabin,system-ui,sans-serif}
+.hum .md h2,.hum .md h3{font:700 17px Cabin,system-ui,sans-serif;color:var(--door);break-after:avoid;margin:14px 0 6px}
+.modal{position:fixed;inset:0;background:rgba(10,12,18,.86);z-index:50;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:4vh 3vw}
+.modal.on{display:flex}
+.mbox{background:#F7F2E8;color:var(--ink);max-width:1100px;width:100%;position:relative;padding:28px 34px 34px}
+.mx{position:absolute;right:12px;top:10px;background:none;border:0;font:400 30px/1 Cabin,sans-serif;cursor:pointer;color:var(--ink)}
+.mbio{display:grid;grid-template-columns:260px minmax(0,1fr);gap:30px}
+.mbio .por img{width:100%;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.mbio .por small{display:block;font:400 11.5px/1.4 Cabin,system-ui,sans-serif;color:rgba(30,26,23,.6);margin-top:6px}
+.md{font:400 16.5px/1.65 Cabin,system-ui,sans-serif}
+.md h1{font:700 28px/1.2 Cabin,system-ui,sans-serif;margin:0 0 4px}
+.md h2{font:700 18px/1.3 Cabin,system-ui,sans-serif;color:var(--door);margin:22px 0 6px}
+.md p{margin:0 0 12px}.md a{color:var(--door)}
+.md ul{padding-left:18px;font-size:14px}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:22px}
+.works button{all:unset;cursor:zoom-in;display:block}
+.works img{width:100%;height:120px;object-fit:cover;display:block}
+.works span{display:block;font:400 11.5px/1.3 Cabin,system-ui,sans-serif;margin-top:4px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:60;display:none;flex-direction:column;align-items:center;justify-content:center;padding:3vh 6vw}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:76vh;object-fit:contain}
+.lb p{color:#eee;font:400 14px/1.5 Cabin,system-ui,sans-serif;max-width:900px;text-align:center;margin:12px 0 0}
+.lb small{color:#aaa;font:400 12px/1.4 Cabin,system-ui,sans-serif;max-width:900px;text-align:center;display:block;margin-top:6px}
+.lb .nv{position:absolute;top:45%;background:none;border:0;color:#fff;font:400 48px/1 Cabin,sans-serif;cursor:pointer;padding:10px}
+.lb .pv{left:1vw}.lb .nx{right:1vw}.lb .mx{color:#fff}
+@media (max-width:760px){.mbio{grid-template-columns:1fr}}
+.cred{display:none;margin:18px 22px;max-width:1456px;background:#1f2637;padding:18px 22px;font:400 14.5px/1.45 "EB Garamond",Georgia,serif;color:#d9cdb8}
+.cred.on{display:block}
+.cred h3{margin:0 0 8px;font:700 11px Cabin,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e9b48f}
+.cred a{color:#e9b48f}
+.cred ul{margin:0 0 12px;padding-left:18px}
+@media (max-width:980px){.wrap{grid-template-columns:1fr}.photo{width:36%}}
+@media (max-width:640px){.slide,.listen{width:88%}.photo{display:none}.top .ai{display:none}}
+</style>
+</head>
+<body>
+<div class="top"><span class="dot"></span><a id="back" href="../music/index.html" data-t="music">Music</a><span>·</span><span id="course"></span><span class="sp"></span><span class="ai" id="ainote"></span><span class="lng"><a id="lgen" href="#">ENG</a><a id="lgit" href="#">ITA</a></span></div>
+<div class="wrap">
+ <div>
+  <div class="stage paused" id="stage">
+   <div class="bg" id="bgA"></div><div class="bg" id="bgB"></div><div class="veil"></div><div class="vis" id="vis"><video id="vid" muted playsinline preload="none"></video><img id="vimg" alt=""></div>
+   <div class="card slide" id="slide"><div class="k" id="sk"></div><h2 id="st"></h2><ul id="sb"></ul></div>
+   <figure class="card photo" id="photo"><img id="pi" alt=""><figcaption><span class="pt" id="pt"></span><span id="pc"></span></figcaption></figure>
+   <div class="card listen" id="listen"><div class="k"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="lk" data-t="guided">Guided listening</span></div><h2 id="lc"></h2><div class="w" id="lw"></div><div class="pf" id="lp"></div><div class="lf"><b id="lfk" data-t="listenfor">What to listen for</b><span id="lf"></span></div></div>
+   <div class="cc" id="cc"><span id="cct"></span></div>
+   <button class="big" id="big" type="button"><span class="s" id="bs"></span><span class="pl"></span><span class="t" id="bt"></span><span class="s" id="bd"></span></button>
+  </div>
+  <div class="bar">
+   <button class="pp" id="pp" type="button" data-ta="playpause" aria-label="Play/pause">▶</button>
+   <button id="prev" type="button" data-tt="prev" title="Previous part">⏮</button><button id="next" type="button" data-tt="next" title="Next part">⏭</button>
+   <div class="prog" id="prog" role="slider" tabindex="0" data-ta="progress" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="tr"></div><div class="fi" id="fi"></div></div>
+   <span class="time" id="time">0:00 / 0:00</span>
+   <button id="ccb" type="button" data-tt="subs" title="Subtitles">CC</button>
+   <button id="brb" type="button" data-tt="musiconly" title="Listen to the music only"><span data-t="pieces">♪ Pieces</span></button>
+   <button id="olb" type="button" data-tt="thirty" title="30 recommended listenings">+30</button>
+   <button id="crb" type="button" data-t="credits">Credits</button>
+  </div>
+  <section class="story" id="story" hidden><div><img id="simg" alt=""></div><div><div class="sk" id="skk"></div><h3 id="sti"></h3><div class="sw" id="swk"></div><div id="stx"></div><div class="cu"><b data-t="curio">Did you know?</b><span id="scu"></span></div><div class="pt" id="spt"></div><div class="ai2" id="sai"></div></div></section>
+ </div>
+ <aside><h3 id="toch" data-t="chapters">Chapters</h3><ol id="toc"></ol><div class="brani" id="brani"><div class="bh"><h3 data-t="lessonpieces">♪ The pieces in this lesson</h3><button class="all" id="ball" type="button" data-t="playall">Play all</button></div><p class="bn" style="margin:0 0 8px;font:400 12px/1.4 Cabin,system-ui,sans-serif;color:#8e8676" data-t="fullnote">Here you hear each piece in full; the lesson plays an excerpt.</p><ul id="blist"></ul></div><div class="links"><a id="pairl" href="#" hidden></a><a id="art" href="#" data-t="readart">Read the lesson as an article →</a></div></aside>
+</div>
+<div class="wrap" style="display:block"><section class="oltre" id="oltre" hidden><div class="oh"><h3 data-t="beyond">Going further · 30 listenings</h3><span class="os" id="oltn"></span></div><p class="os" style="margin:6px 0 0" data-t="beyondsub">For those who want more than our seven: other music from the same half-century, 1700 to 1750, to enjoy whenever you like.</p><ol id="olist"></ol></section></div>
+<div class="wrap" style="display:block"><section class="sec2" id="arcsec" hidden><h3 data-t="people">The protagonists</h3><p class="os" data-t="peoplesub">Click a portrait to read the full biography and see the works.</p><div class="arcs" id="arcs"></div></section>
+<section class="sec2 hum" id="humsec" hidden><h3 data-t="climate">The cultural climate</h3><div class="md" id="hum"></div></section>
+<section class="sec2" id="galsec" hidden><h3 data-t="gallery">Gallery</h3><p class="os" data-t="gallerysub">More images for those who want to go further. Click to enlarge.</p><h4 class="gk" id="mapk" hidden data-t="maps">Maps and prints</h4><div class="gal" id="maps"></div><h4 class="gk" id="galk" hidden data-t="photos">Photographs and drawings</h4><div class="gal" id="gal"></div></section></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox"><button class="mx" id="mx" aria-label="Close">×</button><div id="mcont"></div></div></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="mx" id="lbx" aria-label="Close">×</button><button class="nv pv" id="lbp" aria-label="Previous">‹</button><img id="lbi" alt=""><p id="lbc"></p><small id="lbt"></small><button class="nv nx" id="lbn" aria-label="Next">›</button></div>
+<section class="cred" id="cred"></section>
+<audio id="va" preload="auto"></audio><audio id="ma" preload="auto"></audio><audio id="pa" preload="none"></audio>
+<script>
+(function(){
+var q=new URLSearchParams(location.search), ID=q.get("id")||"SMC-0001", L=q.get("lang")==="it"?"it":"en", VS=q.get("voce")==="piper"?"_piper":"";
+var $=function(i){return document.getElementById(i)};
+var UI={en:{music:"Music",guided:"Guided listening",listenfor:"What to listen for",playpause:"Play/pause",prev:"Previous part",next:"Next part",progress:"Lesson progress",subs:"Subtitles",musiconly:"Listen to the music only",pieces:"♪ Pieces",thirty:"30 recommended listenings",credits:"Credits",curio:"Did you know?",chapters:"Chapters",lessonpieces:"♪ The pieces in this lesson",playall:"Play all",fullnote:"Here you hear each piece in full; the lesson plays an excerpt.",readart:"Read the lesson as an article →",kA:"Lecture",kB:"Source seminar",toB:"Continue with the source seminar (B) →",toA:"← Back to the lecture (A)",people:"The protagonists",peoplesub:"Click a portrait to read the full biography and see the works.",climate:"The cultural climate",gallery:"Gallery",gallerysub:"More images for those who want to go further. Click to enlarge.",viewing:"Guided viewing",maps:"Maps and prints",photos:"Photographs and drawings",works:"Works",beyond:"Going further · 30 listenings",beyondsub:"For those who want more than our seven: other music from the same half-century, 1700 to 1750, to enjoy whenever you like.",
+ multimedia:"multimedia lesson",minutes:"minutes · synthetic voice (AI) and guided listening",part:"Part",of:"of",end:"End of the lesson",inlesson:"In the lesson",search:"Find a recording ↗",credtitle:"Credits and licences",text:"Text",noaff:"No affiliation with the institutions that hold the works.",listens:"Listening",images:"Images (Wikimedia Commons)",source:"Source",licence:"Licence",record:"record",piece:"Listen to the piece",partl:"part"},
+ it:{music:"Musica",guided:"Ascolto guidato",listenfor:"Che cosa ascoltare",playpause:"Play/pausa",prev:"Parte precedente",next:"Parte successiva",progress:"Avanzamento della lezione",subs:"Sottotitoli",musiconly:"Ascolta solo i brani musicali",pieces:"♪ Brani",thirty:"30 ascolti consigliati",credits:"Crediti",curio:"Curiosità",chapters:"Capitoli",lessonpieces:"♪ I brani della lezione",playall:"Ascolta tutti",fullnote:"Qui ascolti ogni brano per intero; nella lezione se ne sente un estratto.",readart:"Leggi la lezione come articolo →",kA:"Lezione",kB:"Seminario sulle fonti",toB:"Prosegui con il seminario sulle fonti (B) →",toA:"← Torna alla lezione (A)",people:"I protagonisti",peoplesub:"Clicca un ritratto per leggere la biografia completa e vedere le opere.",climate:"Il clima culturale",gallery:"Galleria",gallerysub:"Altre immagini per chi vuole approfondire. Clicca per ingrandire.",viewing:"Visione guidata",maps:"Mappe e stampe",photos:"Fotografie e disegni",works:"Opere",beyond:"Per andare oltre · 30 ascolti",beyondsub:"Per chi non si accontenta dei nostri sette: altre musiche dello stesso mezzo secolo, dal 1700 al 1750, da ascoltare quando vuoi.",
+ multimedia:"lezione multimediale",minutes:"minuti · voce sintetica (IA) e ascolti guidati",part:"Parte",of:"di",end:"Fine della lezione",inlesson:"Nella lezione",search:"Cerca un ascolto ↗",credtitle:"Crediti e licenze",text:"Testo",noaff:"Nessuna affiliazione con le istituzioni che conservano le opere.",listens:"Ascolti",images:"Immagini (Wikimedia Commons)",source:"Fonte",licence:"Licenza",record:"scheda",piece:"Ascolta il brano",partl:"parte"}};
+function S(k){return UI[L][k]||k}
+var TI="",CO="";
+document.documentElement.lang=L;
+[].forEach.call(document.querySelectorAll("[data-t]"),function(e){e.textContent=S(e.dataset.t)});
+[].forEach.call(document.querySelectorAll("[data-tt]"),function(e){e.title=S(e.dataset.tt)});
+[].forEach.call(document.querySelectorAll("[data-ta]"),function(e){e.setAttribute("aria-label",S(e.dataset.ta))});
+(function(){var u=function(l){var x=new URLSearchParams(location.search);x.set("lang",l);return "?"+x.toString()};$("lgen").href=u("en");$("lgit").href=u("it");$(L==="en"?"lgen":"lgit").className="on"})();
+
+var va=$("va"), ma=$("ma"), C, V, SEG=[], TOT=0, cur=-1, playing=false, cues=[], bgFlip=0, lastBg="";
+function fmt(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function vtt(txt){var out=[];txt.split(/\n\n+/).forEach(function(b){var m=b.match(/(\d+):(\d+):([\d.]+) --> (\d+):(\d+):([\d.]+)\n([\s\S]+)/);if(m)out.push({a:+m[1]*3600+ +m[2]*60+ +m[3],b:+m[4]*3600+ +m[5]*60+ +m[6],t:m[7].trim()})});return out}
+Promise.all([fetch(ID+"/copione_"+L+".json").then(function(r){return r.json()}),fetch(ID+"/voce_"+L+VS+".json").then(function(r){return r.json()})]).then(function(r){C=r[0];V=r[1];build()});
+function build(){
+ TI=C["title_"+L]||C.title_it; CO=C["course_"+L]||C.course_it; document.title=TI+" · MinervaLab Art";
+ $("course").textContent=CO; $("ainote").textContent=VS?"Voce narrante sintetica generata con Piper (voce «Paola»): dichiarata come IA.":(C["voice_note_"+L]||C.voice_note_it);
+ $("bs").textContent=CO+" · "+S("multimedia"); $("bt").textContent=TI;
+ C.fasce.forEach(function(f){
+  var parts=V[String(f.n)]||[], li=f.listen&&(f.listen.src||f.listen.video||f.listen.image);
+  parts.forEach(function(p,k){
+   SEG.push({type:"voice",f:f,k:k,src:ID+"/"+p.file,vtt:ID+"/"+p.vtt,dur:p.dur});
+   if(k===0&&li){SEG.push({type:"listen",f:f,src:f.listen.src||"",from:f.listen.src?(f.listen.from||0):0,dur:(f.listen.to||90)-(f.listen.from||0)})}
+  });
+ });
+ var t=0;SEG.forEach(function(s){s.t0=t;t+=s.dur});TOT=t;
+ $("bd").textContent=Math.round(TOT/60)+" "+S("minutes");
+ var prog=$("prog"), toc=$("toc"), seen={};
+ SEG.forEach(function(s,i){
+  if(s.type==="listen"){var d=document.createElement("div");d.className="ls";d.style.left=(s.t0/TOT*100)+"%";d.style.width=(s.dur/TOT*100)+"%";prog.appendChild(d)}
+  if(!seen[s.f.n]){seen[s.f.n]=1;var m=document.createElement("div");m.className="mk";m.style.left=(s.t0/TOT*100)+"%";prog.appendChild(m);
+   var li=document.createElement("li");li.dataset.n=s.f.n;li.innerHTML="<button type=\"button\" class=\"tb\"><span></span><small></small></button>";var tb=li.firstChild;tb.firstChild.textContent=s.f.title;
+   tb.lastChild.textContent=fmt(s.t0)+(s.f.listen&&s.f.listen.composer?" · ♪ "+s.f.listen.composer:"");tb.onclick=function(){if(!playing)play();go(i,0,true)};toc.appendChild(li)}
+ });
+ var SEC=C.section||"music",SN={music:["Music","Musica"],architecture:["Architecture","Architettura"],numismatics:["Numismatics","Numismatica"],philosophy:["Philosophy","Filosofia"],sociology:["Sociology","Sociologia"]}[SEC]||[SEC,SEC];$("art").href="../"+SEC+"/index.html#/"+SEC+"/"+(C.article_slug||"");$("back").href="../"+SEC+"/index.html";$("back").textContent=SN[L==="it"?1:0];
+ if(!C.article_slug)$("art").style.display="none";
+ if(C.door)document.documentElement.style.setProperty("--door",C.door);
+ if(C.kind){$("bs").textContent=CO+" · "+(C.kind==="B"?S("kB"):S("kA"))+" "+C.kind;if(C.pair){var pl=$("pairl");pl.hidden=false;pl.textContent=C.kind==="B"?S("toA"):S("toB");var u=new URLSearchParams(location.search);u.set("id",C.pair);pl.href="?"+u.toString()}} credits(); brani(); oltre(); extras(); $("time").textContent="0:00 / "+fmt(TOT); show(0,0);
+}
+
+/* brani della lezione: ascolto libero, senza seguire la lezione */
+var pa=$("pa"), BR=[], bi=-1, ball=false;
+function brani(){
+ var ul=$("blist");
+ C.fasce.forEach(function(f){var l=f.listen;if(!l||!l.src)return;BR.push({f:f,l:l});
+  var li=document.createElement("li");li.innerHTML='<button class="pb" type="button" aria-label="'+S("piece")+'">▶</button><div><b></b><i></i><small></small><div class="bar2"><span></span></div></div>';
+  li.querySelector("b").textContent=l.composer;li.querySelector("i").textContent=l.work;li.querySelector("small").textContent=l.performers+" · "+S("partl")+" "+f.n;
+  var k=BR.length-1;li.onclick=function(){ball=false;btoggle(k)};ul.appendChild(li)});
+}
+function bmark(){[].forEach.call(document.querySelectorAll("#blist li"),function(li,k){li.classList.toggle("on",k===bi);li.querySelector(".pb").textContent=(k===bi&&!pa.paused)?"❚❚":"▶"})}
+function bplay(k){if(playing)pause();bi=k;pa.src=BR[k].l.src;pa.currentTime=0;pa.volume=1;pa.play().catch(function(){});bmark()}
+function btoggle(k){if(k===bi&&!pa.paused){pa.pause();bmark();return}if(k===bi&&pa.src){if(playing)pause();pa.play();bmark();return}bplay(k)}
+pa.addEventListener("ended",function(){if(ball&&bi<BR.length-1)bplay(bi+1);else{bi=-1;bmark()}});
+pa.addEventListener("play",bmark);pa.addEventListener("pause",bmark);
+pa.addEventListener("timeupdate",function(){var li=document.querySelectorAll("#blist li")[bi];if(li&&pa.duration)li.querySelector(".bar2 span").style.width=(pa.currentTime/pa.duration*100)+"%"});
+$("ball").onclick=function(){ball=true;bplay(0)};
+$("olb").onclick=function(){$("oltre").scrollIntoView({behavior:"smooth"})};
+$("brb").onclick=function(){$("brani").scrollIntoView({behavior:"smooth",block:"center"});$("brani").animate([{background:"rgba(233,180,143,.25)"},{background:"transparent"}],{duration:1200})};
+
+/* storia del brano: segue il brano della parte in corso o quello scelto tra i brani */
+var storyF=null;
+function storyNow(){var f=null;if(bi>=0&&!pa.paused)f=BR[bi].f;else if(cur>=0&&SEG[cur].f.listen&&SEG[cur].f.listen.story)f=SEG[cur].f;else if(cur>=0){for(var i=cur;i<SEG.length;i++)if(SEG[i].type==="listen"){f=SEG[i].f;break}}else if(bi>=0)f=BR[bi].f;else f=BR.length?BR[0].f:null;
+ if(!f||f===storyF)return;storyF=f;var l=f.listen,st=l.story;if(!st)return;var box=$("story");box.hidden=false;box.classList.add("fade");
+ setTimeout(function(){$("simg").src=(l.img&&l.img.src)||(f.photo&&f.photo.src)||"";$("simg").alt=l.composer;$("skk").textContent=st.kicker+" · "+l.composer;$("sti").textContent=st.title;$("swk").textContent=l.work;
+  var tx=$("stx");tx.innerHTML="";st.text.forEach(function(t){var p=document.createElement("p");p.textContent=t;tx.appendChild(p)});$("scu").textContent=st.curio;
+  $("spt").innerHTML="";if(l.comment){var b=document.createElement("b");b.textContent=S("inlesson");$("spt").appendChild(b);$("spt").appendChild(document.createTextNode(l.comment))}
+  $("sai").textContent=C["stories_note_"+L]||C.stories_note_it||"";box.classList.remove("fade")},250)}
+
+function oltre(){var L=C.oltre||[];if(!L.length)return;$("oltre").hidden=false;$("oltn").textContent=C["oltre_note_"+L]||C.oltre_note_it||"";var ol=$("olist");
+ L.forEach(function(x){var li=document.createElement("li");li.innerHTML="<b></b> <span class=os></span><i></i><small></small><a target=_blank rel=noopener></a>";
+  li.querySelector("b").textContent=x.composer;li.querySelector(".os").textContent="· "+x.year;li.querySelector("i").textContent=x.work;li.querySelector("small").textContent=x.note;
+  li.querySelector("a").textContent=S("search");li.querySelector("a").href="https://www.youtube.com/results?search_query="+encodeURIComponent(x.composer+" "+x.work.replace(/«|»/g,""));ol.appendChild(li)});}
+
+/* protagonisti, clima culturale, galleria (se presenti) */
+function mdh(t){var esc=function(x){return x.replace(/&/g,"&amp;").replace(/</g,"&lt;")};var out=[],ul=false;t.split(/\n/).forEach(function(line){var l=line.trim();
+ var inl=function(x){return esc(x).replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>")};
+ if(/^- /.test(l)){if(!ul){out.push("<ul>");ul=true}out.push("<li>"+inl(l.slice(2))+"</li>");return}if(ul){out.push("</ul>");ul=false}
+ if(!l)return;var m=l.match(/^(#{1,3}) (.*)/);if(m){out.push("<h"+m[1].length+">"+inl(m[2])+"</h"+m[1].length+">");return}out.push("<p>"+inl(l)+"</p>")});if(ul)out.push("</ul>");return out.join("")}
+var LBL=[],LBI=0;
+function lbOpen(list,i){LBL=list;LBI=i;lbShow();$("lb").classList.add("on")}
+function lbShow(){var x=LBL[LBI];$("lbi").src=x.src;$("lbi").alt=x.title||"";$("lbc").textContent=(L==="it"?x.caption_it:x.caption_en)||x.title||"";$("lbt").textContent=x.tasl||"";$("lbp").style.display=$("lbn").style.display=LBL.length>1?"":"none"}
+$("lbx").onclick=function(){$("lb").classList.remove("on")};$("lbp").onclick=function(){LBI=(LBI+LBL.length-1)%LBL.length;lbShow()};$("lbn").onclick=function(){LBI=(LBI+1)%LBL.length;lbShow()};
+$("mx").onclick=function(){$("modal").classList.remove("on")};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("lb").classList.remove("on");$("modal").classList.remove("on")}if($("lb").classList.contains("on")){if(e.key==="ArrowRight")$("lbn").click();if(e.key==="ArrowLeft")$("lbp").click()}});
+function thumbs(box,list){list.forEach(function(x,i){var b=document.createElement("button");b.type="button";var im=document.createElement("img");im.loading="lazy";im.alt=x.title||"";im.src=x.src;var sp=document.createElement("span");sp.textContent=((L==="it"?x.caption_it:x.caption_en)||x.title||"").slice(0,140);b.appendChild(im);b.appendChild(sp);b.onclick=function(){lbOpen(list,i)};box.appendChild(b)})}
+function extras(){
+ fetch(ID+"/bios.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(B){if(!B.length)return;$("arcsec").hidden=false;var box=$("arcs");
+  B.forEach(function(b){var c=document.createElement("button");c.className="arc";c.type="button";var ph=document.createElement("div");ph.className="ph";if(b.portrait)ph.style.backgroundImage="url('"+b.portrait.src+"')";else ph.textContent=b.name.split(" ").map(function(w){return w[0]}).join("").slice(0,3);
+   var n=document.createElement("b");n.textContent=b.name;var sm=document.createElement("small");sm.textContent=b.years;c.appendChild(ph);c.appendChild(n);c.appendChild(sm);c.onclick=function(){bio(b)};box.appendChild(c)})}).catch(function(){});
+ fetch(ID+"/humus_"+L.toUpperCase()+".md").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){$("humsec").hidden=false;$("hum").innerHTML=mdh(t.replace(/^# .*\n/,""))}).catch(function(){});
+ if(C.mappe&&C.mappe.length){$("galsec").hidden=false;$("mapk").hidden=false;thumbs($("maps"),C.mappe.map(function(m){return {src:m.src,title:m.title,caption_en:m.tasl,caption_it:m.tasl,tasl:m.tasl}}))}
+ fetch(ID+"/galleria.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(G){if(!G.length)return;$("galsec").hidden=false;$("galk").hidden=!(C.mappe&&C.mappe.length);thumbs($("gal"),G)}).catch(function(){});
+}
+function bio(b){var mc=$("mcont");mc.innerHTML='<div class="mbio"><div class="por"></div><div class="md">…</div></div><h3 style="font:700 18px Cabin,sans-serif;margin:26px 0 0">'+S("works")+'</h3><div class="works"></div>';
+ var por=mc.querySelector(".por");if(b.portrait){var im=document.createElement("img");im.src=b.portrait.src;im.alt=b.name;por.appendChild(im);var sm=document.createElement("small");sm.textContent=b.portrait.tasl||"";por.appendChild(sm)}
+ fetch(ID+"/"+(L==="it"?b.bio_it:b.bio_en)).then(function(r){return r.text()}).then(function(t){mc.querySelector(".md").innerHTML=mdh(t)});
+ var w=mc.querySelector(".works");if(b.works.length)thumbs(w,b.works);else w.previousSibling.style.display="none";
+ $("modal").classList.add("on");$("modal").scrollTop=0}
+function credits(){
+ var esc=function(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML};
+ var h="<h3>"+S("credtitle")+"</h3><p>"+esc(TI)+". "+S("text")+": "+esc(C.author)+". "+esc($("ainote").textContent)+" "+esc(C["stories_note_"+L]||"")+" "+S("noaff")+"</p><h3>"+S("listens")+"</h3><ul>";
+ C.fasce.forEach(function(f){var l=f.listen;if(!l||!l.src)return;
+  if(l.credit){h+="<li>"+esc(l.credit.text)+' <a target="_blank" rel="noopener" href="'+l.credit.file+'">'+S("source")+'</a> · <a target="_blank" rel="noopener" href="'+l.credit.license_url+'">'+S("licence")+'</a></li>'}
+  else h+="<li>"+esc(l.composer)+", <i>"+esc(l.work)+"</i>. "+esc(l.performers)+". "+esc(l.license)+"</li>"});
+ h+="</ul><h3>"+S("images")+"</h3><ul>";var seen={};
+ C.fasce.forEach(function(f){[f.photo,f.bg,f.listen&&f.listen.img].forEach(function(x){if(!x)return;if(!x||!x.file||seen[x.file])return;seen[x.file]=1;var t=(C.image_credits||{})[x.file]||x.file.replace(/\.(jpg|png)$/i,"");h+='<li>'+esc(t)+' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(x.file.replace(/ /g,"_"))+'">'+S("record")+'</a></li>'})});
+ $("cred").innerHTML=h+"</ul>";
+}
+function setBg(src){if(src===lastBg)return;lastBg=src;var a=$(bgFlip?"bgA":"bgB"),b=$(bgFlip?"bgB":"bgA");bgFlip^=1;a.style.backgroundImage="url('"+src+"')";a.classList.add("on");b.classList.remove("on")}
+function show(i,off){
+ var s=SEG[i],f=s.f;if(f.bg&&f.bg.src)setBg(f.bg.src);
+ [].forEach.call(document.querySelectorAll("#toc li"),function(li){li.classList.toggle("cur",+li.dataset.n===f.n)});
+ if(s.type==="listen"){var l=f.listen;$("lk").textContent=(l.video||l.image)?S("viewing"):S("guided");$("lc").textContent=l.composer;$("lw").textContent=l.work;$("lp").textContent=l.performers+" · "+l.license;$("lf").textContent=l.listen_for;
+  $("listen").classList.add("on");$("slide").classList.remove("on");$("photo").classList.remove("on");$("cct").textContent="";$("cc").style.visibility="hidden";return}
+ $("listen").classList.remove("on");$("cc").style.visibility="";
+ var p=off/s.dur, sl=f.slides[Math.min(f.slides.length-1,s.k)]||f.slides[0];
+ var showSlide=(s.k===0&&p<.32)||(s.k>0&&p<.18)||(f.slides.length>1&&s===lastVoiceOf(f)&&p>.7);
+ if(f.slides.length>1&&s===lastVoiceOf(f)&&p>.7)sl=f.slides[f.slides.length-1];
+ if(sl){$("sk").textContent=S("part")+" "+f.n+" "+S("of")+" "+C.fasce.length;$("st").textContent=sl.title;var ul=$("sb");ul.innerHTML="";(sl.bullets||[]).forEach(function(b){var x=document.createElement("li");x.textContent=b;ul.appendChild(x)})}
+ $("slide").classList.toggle("on",!!showSlide);
+ var showPh=s.k===0?(p>.3&&p<.85):(p>.2&&p<.6);
+ if(f.photo&&f.photo.src){if($("pi").dataset.src!==f.photo.src){$("pi").dataset.src=f.photo.src;$("pi").src=f.photo.src;$("pt").textContent=f.photo.title||"";$("pc").textContent=f.photo.caption_short||""}}
+ $("photo").classList.toggle("on",showPh);
+ var c=cues.find(function(c){return off>=c.a-.05&&off<=c.b+.25});$("cct").textContent=c?c.t:"";
+}
+function lastVoiceOf(f){var r=null;SEG.forEach(function(s){if(s.f===f&&s.type==="voice")r=s});return r}
+var TM={currentTime:0,paused:true,readyState:4,dataset:{},volume:1,muted:false,_t:null,play:function(){var me=this;if(!me.paused)return Promise.resolve();me.paused=false;var t0=Date.now()-me.currentTime*1000;me._t=setInterval(function(){me.currentTime=(Date.now()-t0)/1000},100);return Promise.resolve()},pause:function(){this.paused=true;clearInterval(this._t)},addEventListener:function(){}};
+var vid=$("vid");
+function el(s){return s.type==="listen"?(s.src?ma:TM):va}
+var fadeT;
+function go(i,off,user){
+ if(i>=SEG.length){stop(true);return}
+ va.pause();ma.pause();TM.pause();vid.pause();clearInterval(fadeT);cur=i;var s=SEG[i];cues=[];
+ vis(s);
+ if(s.type==="voice"){fetch(s.vtt).then(function(r){return r.text()}).then(function(t){if(cur===i)cues=vtt(t)})}
+ var a=el(s), src=s.src;
+ if(a===TM){TM.pause();TM.currentTime=0}
+ else if(a.dataset.src!==src){a.dataset.src=src;a.src=src}
+ var start=function(){try{a.currentTime=(s.from||0)+off}catch(e){} if(playing){a.muted=false;a.volume=s.type==="listen"?0.15:1;a.play().catch(function(e){console.log("audio play",e&&e.name)});if(s.type==="listen")fade(a,0.15,1,1500)}};
+ if(a.readyState>=1)start();else a.addEventListener("loadedmetadata",start,{once:true});
+ show(i,off);
+}
+function fade(a,x,y,ms){clearInterval(fadeT);var t0=Date.now();a.volume=x;fadeT=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/ms);a.volume=x+(y-x)*k;if(k>=1)clearInterval(fadeT)},60)}
+function vis(s){var l=s.type==="listen"&&s.f.listen,on=l&&(l.video||l.image);$("vis").classList.toggle("on",!!on);$("listen").classList.toggle("mini",!!on);
+ if(!on){vid.pause();return}
+ if(l.video){$("vimg").style.display="none";vid.style.display="block";if(vid.dataset.src!==l.video){vid.dataset.src=l.video;vid.src=l.video}vid.loop=true;try{vid.currentTime=0}catch(e){}if(playing)vid.play().catch(function(){})}
+ else{vid.style.display="none";vid.pause();var im=$("vimg");im.style.display="block";if(im.dataset.src!==l.image){im.dataset.src=l.image;im.src=l.image}im.className="kb"}}
+function now(){var s=SEG[cur];if(!s)return 0;var a=el(s);return Math.min(s.dur,Math.max(0,a.currentTime-(s.from||0)))}
+function tick(){
+ if(cur>=0){var s=SEG[cur],o=now(),g=s.t0+o;$("fi").style.width=(g/TOT*100)+"%";$("prog").setAttribute("aria-valuenow",Math.round(g/TOT*100));$("time").textContent=fmt(g)+" / "+fmt(TOT);show(cur,o);
+  if(playing&&s.type==="listen"){if(s.src&&o>=s.dur-3&&!s._fo){s._fo=1;fade(ma,ma.volume,0,2800)}if(o>=s.dur-.1){s._fo=0;go(cur+1,0)}}}
+ storyNow();
+}
+setInterval(function(){try{tick()}catch(e){console.log("tick",e)}},200);
+va.addEventListener("ended",function(){if(playing)go(cur+1,0)});
+ma.addEventListener("ended",function(){if(playing){SEG[cur]._fo=0;go(cur+1,0)}});
+ma.addEventListener("error",function(){if(playing&&SEG[cur].type==="listen")go(cur+1,0)});
+var unlocked=false;
+function unlock(){if(unlocked)return;unlocked=true;try{ma.muted=true;var p=ma.play();if(p&&p.then)p.then(function(){ma.pause();ma.muted=false}).catch(function(){ma.muted=false});else{ma.pause();ma.muted=false}}catch(e){ma.muted=false}}
+function play(){unlock();if(!pa.paused){pa.pause();}playing=true;$("big").hidden=true;$("stage").classList.remove("paused");$("pp").textContent="❚❚";if(cur<0)go(0,0);else{var a=el(SEG[cur]);a.play().catch(function(){});if(SEG[cur].type==="listen"&&SEG[cur].f.listen.video)vid.play().catch(function(){})}}
+function pause(){playing=false;$("stage").classList.add("paused");$("pp").textContent="▶";va.pause();ma.pause();TM.pause();vid.pause()}
+function stop(end){pause();if(end){cur=-1;$("big").hidden=false;$("bs").textContent=S("end");}}
+$("big").onclick=play;$("pp").onclick=function(){playing?pause():play()};
+$("stage").addEventListener("click",function(e){if(e.target.id!=="big"&&!$("big").contains(e.target)){playing?pause():play()}});
+$("prog").onclick=function(e){var r=this.getBoundingClientRect(),g=(e.clientX-r.left)/r.width*TOT;for(var i=SEG.length-1;i>=0;i--)if(SEG[i].t0<=g){if(!playing)play();go(i,g-SEG[i].t0,true);break}};
+$("prog").addEventListener("keydown",function(e){if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;e.preventDefault();var g=(cur>=0?SEG[cur].t0+now():0)+(e.key==="ArrowRight"?10:-10);g=Math.max(0,Math.min(TOT-1,g));for(var i=SEG.length-1;i>=0;i--)if(SEG[i].t0<=g){go(i,g-SEG[i].t0,true);break}});
+$("next").onclick=function(){go(Math.min(SEG.length-1,Math.max(cur,0)+1),0)};
+$("prev").onclick=function(){go(Math.max(0,cur-1),0)};
+$("ccb").onclick=function(){document.body.classList.toggle("nocc");this.style.opacity=document.body.classList.contains("nocc")?.45:1};
+$("crb").onclick=function(){$("cred").classList.toggle("on");if($("cred").classList.contains("on"))$("cred").scrollIntoView({behavior:"smooth"})};
+document.addEventListener("keydown",function(e){if(e.code==="Space"&&e.target===document.body){e.preventDefault();playing?pause():play()}});
+})();
+</script>
+</body>
+</html>

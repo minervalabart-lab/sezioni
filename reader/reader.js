@@ -13,7 +13,7 @@
 
   /* moduli 17/12: Reader «rivista» + lente comune */
   (function () {
-    var v = "?v=1912";
+    var v = "?v=1921";
     [["link", "reader/rivista.css"], ["link", "reader/lente.css"], ["script", "reader/lente.js"], ["script", "reader/rivista.js"], ["script", "reader/ascolto.js"], ["script", "reader/margini.js"], ["script", "reader/musica.js"]].forEach(function (m) {
       if (document.querySelector('[data-mla-mod="' + m[1] + '"]')) return;
       var e = document.createElement(m[0]); e.setAttribute("data-mla-mod", m[1]);

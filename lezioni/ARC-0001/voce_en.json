@@ -1,0 +1,83 @@
+{
+ "1": [
+  {
+   "file": "voce/f01a_en.mp3",
+   "vtt": "voce/f01a_en.vtt",
+   "dur": 190.8
+  }
+ ],
+ "2": [
+  {
+   "file": "voce/f02a_en.mp3",
+   "vtt": "voce/f02a_en.vtt",
+   "dur": 214.7
+  }
+ ],
+ "3": [
+  {
+   "file": "voce/f03a_en.mp3",
+   "vtt": "voce/f03a_en.vtt",
+   "dur": 199.96
+  },
+  {
+   "file": "voce/f03b_en.mp3",
+   "vtt": "voce/f03b_en.vtt",
+   "dur": 21.43
+  }
+ ],
+ "4": [
+  {
+   "file": "voce/f04a_en.mp3",
+   "vtt": "voce/f04a_en.vtt",
+   "dur": 180.82
+  },
+  {
+   "file": "voce/f04b_en.mp3",
+   "vtt": "voce/f04b_en.vtt",
+   "dur": 25.22
+  }
+ ],
+ "5": [
+  {
+   "file": "voce/f05a_en.mp3",
+   "vtt": "voce/f05a_en.vtt",
+   "dur": 156.31
+  },
+  {
+   "file": "voce/f05b_en.mp3",
+   "vtt": "voce/f05b_en.vtt",
+   "dur": 12.91
+  }
+ ],
+ "6": [
+  {
+   "file": "voce/f06a_en.mp3",
+   "vtt": "voce/f06a_en.vtt",
+   "dur": 258.51
+  }
+ ],
+ "7": [
+  {
+   "file": "voce/f07a_en.mp3",
+   "vtt": "voce/f07a_en.vtt",
+   "dur": 167.69
+  },
+  {
+   "file": "voce/f07b_en.mp3",
+   "vtt": "voce/f07b_en.vtt",
+   "dur": 22.69
+  }
+ ],
+ "8": [
+  {
+   "file": "voce/f08a_en.mp3",
+   "vtt": "voce/f08a_en.vtt",
+   "dur": 88.47
+  },
+  {
+   "file": "voce/f08b_en.mp3",
+   "vtt": "voce/f08b_en.vtt",
+   "dur": 9.97
+  }
+ ]
+}

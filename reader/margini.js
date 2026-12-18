@@ -4,7 +4,7 @@
    compaiono come sottolineature. Su schermi stretti non cambia nulla. */
 (function () {
   "use strict";
-  var WIDE = 1100;
+  var WIDE = 821;
   var IT = function () { return (document.documentElement.lang || "").indexOf("it") === 0 || !!document.querySelector('[data-lang="it"].on, .lang-sw .on[data-l="it"]'); };
 
   function pickSentences(body, have, N) {
@@ -69,7 +69,7 @@
       if (!wrapFirst(body, name, "mz-key")) { var parts = name.split(/\s+/); wrapFirst(body, parts[parts.length - 1], "mz-key") || wrapFirst(body, parts[0], "mz-key"); }
     });
     /* 1b. grassetto sui nomi propri più ricorrenti (3-4 per articolo), alla prima menzione */
-    var STOPN = /^(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|This|That|These|Those|There|Their|When|While|Where|Which|What|With|From|After|Before|Between|Under|Over|Into|Like|Read|Even|Only|Both|Each|Such|Then|Thus|Here|Questo|Questa|Quando|Mentre|Dove|Dopo|Prima|Anche|Nella|Nelle|Negli|Della|Delle|Degli|Dalla|Sulla|Come|Ogni|Tutto|Tutti|Secondo|Bibliography|Bibliografia|Sources|Fonti)$/;
+    var STOPN = /^(National|English|British|French|German|Spanish|American|Concert|Concerto|Symphony|Sinfonia|Orchestra|Music|Musica|Hall|Sala|Section|Sezione|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|This|That|These|Those|There|Their|When|While|Where|Which|What|With|From|After|Before|Between|Under|Over|Into|Like|Read|Even|Only|Both|Each|Such|Then|Thus|Here|Questo|Questa|Quando|Mentre|Dove|Dopo|Prima|Anche|Nella|Nelle|Negli|Della|Delle|Degli|Dalla|Sulla|Come|Ogni|Tutto|Tutti|Secondo|Bibliography|Bibliografia|Sources|Fonti)$/;
     var freq = {};
     [].forEach.call(body.querySelectorAll(":scope > p"), function (p) {
       p.textContent.replace(/(^|[^.!?»]\s)([A-ZÀ-Ý][a-zà-ÿ]{3,}(?:\s(?:[A-ZÀ-Ý][a-zà-ÿ]{2,}|d'[A-Z][a-z]+))?)/g, function (_, pre, w) {
@@ -151,14 +151,15 @@
       });
       if (pick.length) aside.appendChild(box);
       /* 7. link nel testo verso gli altri articoli della sezione, quando il testo nomina il loro soggetto */
-      var GEN = /^(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|And|Civic|Foundation|Cycle|World|Fire|Techne|Mask|Oracles|Introduction|Brief|Debate|Critical|History|Storia|Breve|Dibattito|Bibliografia|Bibliography|From|Between|Della|Delle|Nella|Città|City|Society|Società)$/;
-      var linked = 0;
+      var GEN = /^(National|English|British|French|German|Spanish|American|Concert|Concerto|Symphony|Sinfonia|Orchestra|Music|Musica|Hall|Sala|Section|Sezione|Emperor|Imperatore|King|Pope|Papa|Duke|Duca|Medici|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|And|Civic|Foundation|Cycle|World|Fire|Techne|Mask|Oracles|Introduction|Brief|Debate|Critical|History|Storia|Breve|Dibattito|Bibliografia|Bibliography|From|Between|Della|Delle|Nella|Città|City|Society|Società)$/;
+      var linked = 0, USED = {};
       all.filter(function (x) { return x.section === cur.section && x.id !== cur.id; }).forEach(function (x) {
         if (linked >= 6) return;
         var ttl = it ? (x.title_it || x.title) : x.title;
         var keys = (ttl.replace(/^\d+\.\s*/, "").match(/[A-ZÀ-Ý][a-zà-ÿ']{4,}/g) || []).filter(function (w) { return !GEN.test(w); });
         for (var q = 0; q < keys.length; q++) {
-          if (wrapFirst(body, keys[q], "mz-link", "#/" + m[1] + "/" + x.id)) { linked++; break; }
+          if (USED[keys[q]]) continue;
+          if (wrapFirst(body, keys[q], "mz-link", "#/" + m[1] + "/" + x.id)) { USED[keys[q]] = 1; linked++; break; }
         }
       });
       /* 8. link verso articoli di altre sezioni (nomi propri lunghi, al massimo 4) */
@@ -172,7 +173,9 @@
             var ttl = it ? (x.title_it || x.title) : x.title;
             var keys = (String(ttl).replace(/^\d+\.\s*/, "").match(/[A-ZÀ-Ý][a-zà-ÿ']{5,}/g) || []).filter(function (w) { return !GEN.test(w); });
             for (var q = 0; q < keys.length; q++) {
+              if (USED[keys[q]]) continue;
               if (wrapFirst(body, keys[q], "mz-link mz-ext", S.page + "#/" + S.id + "/" + x.id)) {
+                USED[keys[q]] = 1;
                 var el = body.querySelector('a.mz-ext[href="' + S.page + "#/" + S.id + "/" + x.id + '"]');
                 if (el) el.title = (it ? (S.title_it || S.title) : S.title) + " · " + ttl;
                 ext++; linked++; break;
@@ -317,6 +320,9 @@
     var gate = a.closest(".mla-mn-gate"), st = gate ? gate.getAttribute("style") || "" : "";
     var c = (st.match(/--c:\s*([^;]+)/) || [])[1] || "#8A3A1E", o = (st.match(/--o:\s*([^;]+)/) || [])[1];
     var ink = o && o !== "transparent" ? o : c;
+    /* nel menu in alto si vede quale porta si sta leggendo */
+    [].forEach.call(document.querySelectorAll(".mla-mn-top.mz-here"), function (x) { x.classList.remove("mz-here"); });
+    if (gate) { var top = gate.querySelector(".mla-mn-top"); if (top) top.classList.add("mz-here"); }
     /* colore della porta disponibile a tutta la pagina (etichette sulle foto, ecc.) */
     document.documentElement.style.setProperty("--mz-door", c);
     document.documentElement.style.setProperty("--mz-door-ink", /F2C200/i.test(c) ? "#1E1A17" : "#fff");
@@ -370,14 +376,35 @@
     classis: ["https://www.classisravenna.it/", "Classis Ravenna", "Museo della città e del territorio", "Museum of the city and territory"],
     treccani: ["https://www.treccani.it/", "Treccani", "Enciclopedia e dizionari", "Encyclopaedia and dictionaries"],
     europeana: ["https://www.europeana.eu/", "Europeana", "Il patrimonio culturale europeo in rete", "Europe's cultural heritage online"],
-    icult: ["https://www.internetculturale.it/", "Internet Culturale", "Le biblioteche italiane digitalizzate", "Italy's digitised libraries"]
+    icult: ["https://www.internetculturale.it/", "Internet Culturale", "Le biblioteche italiane digitalizzate", "Italy's digitised libraries"],
+    imslp: ["https://imslp.org/", "IMSLP", "Partiture di pubblico dominio", "Public-domain scores"],
+    rism: ["https://rism.info/", "RISM", "Repertorio internazionale delle fonti musicali", "International inventory of musical sources"],
+    diamm: ["https://www.diamm.ac.uk/", "DIAMM", "Manoscritti musicali medievali e rinascimentali", "Medieval and Renaissance music manuscripts"],
+    mbol: ["https://www.museibologna.it/musica/", "Museo della Musica di Bologna", "Strumenti, libri e ritratti di musicisti", "Instruments, books and portraits of musicians"],
+    scala: ["https://www.teatroallascala.org/", "Teatro alla Scala", "Il sito ufficiale", "Official website"],
+    mcin: ["https://www.museodelcinema.it/", "Museo Nazionale del Cinema", "Torino, Mole Antonelliana", "Turin, Mole Antonelliana"],
+    cmil: ["https://www.cinetecamilano.it/", "Cineteca Milano", "Archivio e film restaurati", "Archive and restored films"],
+    bl: ["https://www.bl.uk/", "British Library", "Manoscritti e collezioni", "Manuscripts and collections"],
+    cisa: ["https://www.palladiomuseum.org/", "Centro Andrea Palladio", "Centro internazionale di studi di architettura, Vicenza", "International centre for architectural studies, Vicenza"],
+    sanluca: ["https://www.accademiasanluca.it/", "Accademia di San Luca", "Roma, dal 1593: archivio e collezioni di architettura", "Rome, since 1593: architecture archive and collections"],
+    biennale: ["https://www.labiennale.org/it/architettura", "La Biennale di Venezia", "Mostra internazionale di architettura", "International Architecture Exhibition"],
+    maxxi: ["https://www.maxxi.art/", "MAXXI Architettura", "Roma, archivi e collezioni di architettura del Novecento", "Rome, 20th-century architecture archives"],
+    cca: ["https://www.cca.qc.ca/", "Canadian Centre for Architecture", "Montréal, centro di ricerca e archivi", "Montreal, research centre and archives"],
+    riba: ["https://www.architecture.com/", "RIBA", "Royal Institute of British Architects, biblioteca e collezioni", "Royal Institute of British Architects, library and collections"],
+    avery: ["https://library.columbia.edu/libraries/avery.html", "Avery Library", "Columbia University, biblioteca di architettura", "Columbia University, architecture library"],
+    sah: ["https://sah-archipedia.org/", "SAH Archipedia", "Society of Architectural Historians: edifici d'America", "Society of Architectural Historians: buildings of the US"],
+    habs: ["https://www.loc.gov/pictures/collection/hh/", "HABS · Library of Congress", "Rilievi, disegni e foto di edifici storici americani", "Surveys, drawings and photographs of historic American buildings"],
+    momaad: ["https://www.moma.org/collection/", "MoMA", "Collezione di architettura e design", "Architecture and design collection"],
+    triennale: ["https://triennale.org/", "Triennale Milano", "Architettura, design e arti", "Architecture, design and the arts"]
   };
   var BY = {
     numismatics: ["ans", "bm", "chre", "met"], mythology: ["theoi", "perseus", "vat", "uffizi"],
     ravenna: ["rmos", "unesco", "classis", "europeana"], history: ["treccani", "europeana", "icult"], viewer: ["treccani", "europeana", "icult"],
-    art: ["uffizi", "met", "vat", "europeana"], archaeology: ["bm", "met", "europeana", "perseus"], architecture: ["europeana", "unesco", "treccani"],
+    art: ["uffizi", "met", "vat", "europeana"], archaeology: ["bm", "met", "europeana", "perseus"], architecture: ["cisa", "sanluca", "biennale", "maxxi", "cca", "riba", "avery", "sah", "habs", "momaad"],
     poetry: ["icult", "perseus", "treccani"], literature: ["icult", "perseus", "treccani"], books: ["icult", "europeana", "treccani"],
-    philosophy: ["perseus", "treccani", "icult"], gonzaga: ["treccani", "europeana", "icult"]
+    philosophy: ["perseus", "treccani", "icult"], gonzaga: ["treccani", "europeana", "icult"],
+    music: ["imslp", "rism", "diamm", "mbol"], theatre: ["scala", "europeana", "treccani"], cinema: ["mcin", "cmil", "europeana"],
+    comics: ["europeana", "bl", "treccani"]
   };
   function consigli() {
     var rail = document.querySelector(".rail"); if (!rail) return;
@@ -394,11 +421,59 @@
       box.appendChild(a);
     });
   }
+  /* «Dalle altre sezioni»: tre articoli con miniatura dalle sezioni sorelle della stessa porta, scelti a caso */
+  var SA = null;
+  function sorelle() {
+    var rail = document.querySelector(".rail"); if (!rail) return;
+    var sec = (location.pathname.match(/\/([^/]+)\/(?:index\.html)?$/) || [])[1] || ""; if (sec === "viewer") sec = "history";
+    var a = document.querySelector('.mla-mn-list a[href="../' + sec + '/index.html"]'), gate = a && a.closest(".mla-mn-gate");
+    if (!gate) return;
+    var sibs = [].map.call(gate.querySelectorAll(".mla-mn-panel > ul > li > a, .mla-mn-panel .sub a"), function (x) { return (x.getAttribute("href").match(/^\.\.\/([^/]+)\//) || [])[1]; })
+      .filter(function (x) { return x && x !== sec; });
+    (SA || (SA = fetch("../sezioni_articoli.json").then(function (r) { return r.json(); }))).then(function (G) {
+      var it = IT(), pool = [];
+      (G.sections || []).forEach(function (S) {
+        if (sibs.indexOf(S.id) < 0) return;
+        (S.articles || []).forEach(function (x) { if (x.image) pool.push({ S: S, x: x }); });
+      });
+      if (!pool.length) return;
+      var box = rail.querySelector(".mz-sor");
+      if (!box) {
+        box = document.createElement("nav"); box.className = "mz-sor";
+        for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = pool[i]; pool[i] = pool[j]; pool[j] = t; }
+        var seen = {}, pick = pool.filter(function (o) { if (seen[o.S.id]) return false; seen[o.S.id] = 1; return true; }).slice(0, 3);
+        box._pick = pick; rail.appendChild(box);
+      }
+      box.innerHTML = '<p class="mz-cons-k"></p>';
+      box.querySelector("p").textContent = it ? "Dalle altre sezioni" : "From other sections";
+      box._pick.forEach(function (o) {
+        var img = o.x.image; if (!/^(https?:|\.\.\/|data:)/.test(img)) img = "../" + o.S.id + "/" + img;
+        var l = document.createElement("a"); l.href = (o.S.page || ("../" + o.S.id + "/index.html")) + "#/" + o.S.id + "/" + o.x.id;
+        l.innerHTML = '<img alt="" loading="lazy"><span><small></small><b></b></span>';
+        l.querySelector("img").src = img.replace(/width=\d+/, "width=240");
+        l.querySelector("small").textContent = it ? (o.S.title_it || o.S.title) : o.S.title;
+        l.querySelector("b").textContent = it ? (o.x.title_it || o.x.title) : o.x.title;
+        box.appendChild(l);
+      });
+    }).catch(function () {});
+  }
+  new MutationObserver(function () { sorelle(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  addEventListener("DOMContentLoaded", sorelle); setTimeout(sorelle, 1000);
   new MutationObserver(function () { consigli(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   addEventListener("DOMContentLoaded", consigli); setTimeout(consigli, 900);
 
   new MutationObserver(function () { bncr(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   addEventListener("DOMContentLoaded", bncr); setTimeout(bncr, 800);
+
+  /* pallino colorato anche per Minerva (rivista) e Dossier nel menu in alto */
+  function menuDots() {
+    [].forEach.call(document.querySelectorAll(".mla-mn-list a.mla-mn-top"), function (a) {
+      var t = a.textContent.trim().toLowerCase();
+      if (t === "minerva") a.classList.add("mz-minerva");
+      if (t === "dossier") a.classList.add("mz-dossier");
+    });
+  }
+  addEventListener("DOMContentLoaded", menuDots); menuDots(); setTimeout(menuDots, 600);
 
   /* freccia «torna alla sezione» in fondo agli articoli lunghi */
   var homeBtn = null;
@@ -423,8 +498,101 @@
   addEventListener("scroll", function () { if (homeBtn) homeBtn.classList.toggle("on", !!document.querySelector("#viewMain .article-wrap .art-body") && document.documentElement.scrollHeight > window.innerHeight * 2.2 && window.scrollY > window.innerHeight * 1.2); else homeArrow(); }, { passive: true });
   addEventListener("hashchange", function () { setTimeout(homeArrow, 400); });
 
+
+  /* articoli che sono anche lezioni multimediali: pulsante «Segui la lezione» in cima all'articolo */
+  var LEZ = { "smc-0001-lezione-1": { href: "../lezioni/player.html?id=SMC-0001", min: 28, voce_it: "voce sintetica (IA) e ascolti guidati", voce_en: "synthetic voice (AI) and guided listening" },
+    "arc-0001-lecture-1": { href: "../lezioni/player.html?id=ARC-0001", min: 23, voce_it: "tre voci sintetiche (IA), visioni guidate, biografie e galleria", voce_en: "three synthetic voices (AI), guided viewings, biographies and gallery" } };
+  function lezBtn() {
+    var m = location.hash.match(/^#\/[^\/]+\/([^\/?#]+)/), w = document.querySelector("#viewMain .article-wrap");
+    if (!w) return; var old = w.querySelector(".mz-lez"); var cfg = m && LEZ[m[1]];
+    if (!cfg) { if (old) old.remove(); return; }
+    var it = (document.documentElement.lang || "").indexOf("it") === 0;
+    if (old && old.dataset.l === (it ? "it" : "en")) return; if (old) old.remove();
+    var d = document.createElement("div"); d.className = "mz-lez"; d.dataset.l = it ? "it" : "en";
+    d.innerHTML = '<span class="mz-lez-on"></span><a class="mz-lez-go"></a><small></small>';
+    d.querySelector(".mz-lez-on").textContent = it ? "Stai leggendo l'articolo" : "You are reading the article";
+    var a = d.querySelector(".mz-lez-go"); a.href = cfg.href + (it ? "&lang=it" : ""); a.textContent = (it ? "▶ Segui la lezione (" : "▶ Follow the lesson (") + cfg.min + " min)";
+    d.querySelector("small").textContent = it ? cfg.voce_it : cfg.voce_en;
+    var h = w.querySelector("h1, h2"); if (h && h.parentNode) h.parentNode.insertBefore(d, h.nextSibling); else w.insertBefore(d, w.firstChild);
+  }
+  addEventListener("hashchange", function () { setTimeout(lezBtn, 450); });
+  /* video grande in apertura della home di sezione, al posto della foto (con firma: autori, luogo, licenza) */
+  var HV = {
+    music: {
+      src: "https://upload.wikimedia.org/wikipedia/commons/1/11/The_Evergreen_Symphony_Orchestra_-_Haydn%27s_Symphony_No.104_in_D_major%2C_Hob.I-104_%28video%29.webm",
+      poster: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Evergreen_Symphony_Orchestra_-_Haydn%27s_Symphony_No.104_in_D_major%2C_Hob.I-104_%28video%29.webm/1280px-The_Evergreen_Symphony_Orchestra_-_Haydn%27s_Symphony_No.104_in_D_major%2C_Hob.I-104_%28video%29.webm.jpg",
+      cover: "../img/video/haydn104_copertina.webp",
+      t_it: "Haydn, Sinfonia n. 104 in re maggiore «London»", t_en: "Haydn, Symphony No. 104 in D major «London»",
+      by_it: "The Evergreen Symphony Orchestra, National Concert Hall di Taipei, 2022", by_en: "The Evergreen Symphony Orchestra, National Concert Hall, Taipei, 2022",
+      intro_it: ["Il video che apre la sezione Musica mostra un'orchestra al completo sul palco di una grande sala, con un organo monumentale alle spalle. È la Evergreen Symphony Orchestra che esegue la Sinfonia n. 104 in re maggiore di Franz Joseph Haydn, nota come «London», nella National Concert Hall di Taipei, nel 2022. Abbiamo scelto questo concerto perché riassume in mezz'ora quello che la sezione racconta: come la musica nasce dentro un luogo, un pubblico e un'occasione.", "Haydn la scrisse a Londra nel 1795, durante il secondo dei suoi soggiorni inglesi, e la diresse lui stesso al King's Theatre il 4 maggio di quell'anno, in una serata interamente dedicata alla sua musica. È la dodicesima e ultima delle sinfonie «londinesi», e anche l'ultima sinfonia della sua vita: dopo, Haydn non tornò più a questo genere, che aveva contribuito più di chiunque altro a definire."],
+      intro_en: ["The video that opens the Music section shows a full orchestra on the stage of a large hall, with a monumental organ behind it. It is the Evergreen Symphony Orchestra performing Joseph Haydn's Symphony No. 104 in D major, known as the «London», at the National Concert Hall in Taipei in 2022. We chose this concert because in half an hour it sums up what this section is about: how music is born inside a place, an audience and an occasion.", "Haydn wrote it in London in 1795, during the second of his English stays, and conducted it himself at the King's Theatre on 4 May of that year, in an evening devoted entirely to his own music. It is the twelfth and last of the «London» symphonies, and the last symphony of his life: Haydn never returned to the genre he had done more than anyone to shape."],
+      art: "#/music/haydn-104-in-concerto",
+      side: [
+        { k: "quote", it: "«Tutta la compagnia fu pienamente soddisfatta, e così pure io.»", en: "«The whole company was thoroughly pleased, and so was I.»", by_it: "Haydn, diario, 4 maggio 1795", by_en: "Haydn, diary, 4 May 1795" },
+        { k: "img", src: "https://commons.wikimedia.org/wiki/Special:FilePath/John_Hoppner_(1758-1810)_-_Franz_Joseph_Haydn_(1732-1809)_-_RCIN_406987_-_Royal_Collection.jpg?width=600", it: "John Hoppner, ritratto di Haydn, Londra 1791", en: "John Hoppner, portrait of Haydn, London 1791" },
+        { k: "facts", t_it: "La sinfonia in breve", t_en: "The symphony at a glance", it: ["Londra, King's Theatre, 4 maggio 1795", "Ultima delle 12 sinfonie «londinesi»", "Quattro movimenti, circa 30 minuti"], en: ["London, King's Theatre, 4 May 1795", "Last of the 12 «London» symphonies", "Four movements, about 30 minutes"] },
+        { k: "img", src: "https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_National-Concert-Hall-01.jpg?width=600", it: "La National Concert Hall di Taipei, 1987", en: "The National Concert Hall, Taipei, 1987" }
+      ],
+      lic: "Wikimedia Commons · CC BY 3.0", href: "https://commons.wikimedia.org/wiki/File:The_Evergreen_Symphony_Orchestra_-_Haydn%27s_Symphony_No.104_in_D_major,_Hob.I-104_(video).webm"
+    }
+  };
+  function heroVideo() {
+    var sec = (location.pathname.match(/\/([^/]+)\/(?:index\.html)?$/) || [])[1] || "";
+    var cfg = HV[sec], main = document.getElementById("viewMain"); if (!cfg || !main) return;
+    var inArt = !!main.querySelector(".article-wrap"), old = main.querySelector(".mz-hv-grid") || main.querySelector(".mz-herovideo");
+    if (inArt) { if (old) old.remove(); return; }
+    var it = IT();
+    if (old && (old.dataset.lang || (old.querySelector(".mz-herovideo") || {}).dataset && old.querySelector(".mz-herovideo").dataset.lang) === (it ? "it" : "en")) return;
+    if (old) old.remove();
+    var h = main.querySelector("h1"); if (!h) return;
+    var fig = document.createElement("figure"); fig.className = "mz-herovideo"; fig.dataset.lang = it ? "it" : "en";
+    fig.innerHTML = '<div class="mz-hv-frame"><video controls playsinline preload="none"></video><button type="button" class="mz-hv-cover"><img alt=""><span class="mz-hv-play" aria-hidden="true"></span></button><span class="mz-hv-tag"></span></div><figcaption><b></b><span class="mz-hv-by"></span><a class="mz-hv-art"></a><a class="mz-hv-lic" target="_blank" rel="noopener"></a></figcaption>';
+    var v = fig.querySelector("video"); v.src = cfg.src; v.poster = cfg.poster;
+    var cov = fig.querySelector(".mz-hv-cover"), cimg = cov.querySelector("img");
+    cimg.src = cfg.cover || cfg.poster;
+    /* fotogramma vero del concerto come copertina: un secondo video, muto, va al minuto scelto e se ne disegna l'immagine */
+    if (cfg.frameAt) {
+      var pv = document.createElement("video"); pv.crossOrigin = "anonymous"; pv.muted = true; pv.preload = "metadata"; pv.src = cfg.src;
+      pv.addEventListener("loadedmetadata", function () { try { pv.currentTime = Math.min(cfg.frameAt, (pv.duration || 600) - 5); } catch (e) {} });
+      pv.addEventListener("seeked", function () {
+        try {
+          var cv = document.createElement("canvas"); cv.width = pv.videoWidth || 1280; cv.height = pv.videoHeight || 720;
+          cv.getContext("2d").drawImage(pv, 0, 0, cv.width, cv.height);
+          cimg.src = cv.toDataURL("image/jpeg", .86); cimg.classList.add("mz-frame");
+        } catch (e) {}
+        pv.removeAttribute("src"); pv.load();
+      }, { once: true });
+    }
+    cov.setAttribute("aria-label", (it ? "Guarda: " : "Watch: ") + (it ? cfg.t_it : cfg.t_en));
+    cov.addEventListener("click", function () { cov.remove(); v.play().catch(function () {}); });
+    fig.querySelector(".mz-hv-tag").textContent = it ? "In concerto" : "In concert";
+    fig.querySelector("b").textContent = it ? cfg.t_it : cfg.t_en;
+    fig.querySelector(".mz-hv-by").textContent = it ? cfg.by_it : cfg.by_en;
+    var a = fig.querySelector(".mz-hv-lic"); a.href = cfg.href; a.textContent = cfg.lic;
+    if (/font=garamond/.test(location.search)) document.documentElement.classList.add("mz-garamond");
+    var cap = fig.querySelector("figcaption"); (it ? cfg.intro_it : cfg.intro_en || []).forEach(function (t) { var p = document.createElement("p"); p.className = "mz-hv-intro"; p.textContent = t; cap.insertBefore(p, cap.querySelector(".mz-hv-art")); });
+    var ar = fig.querySelector(".mz-hv-art"); if (cfg.art) { ar.href = cfg.art; ar.textContent = it ? "Leggi la storia di questo concerto →" : "Read the story of this concert →"; } else ar.remove();
+    var wrapHV = fig;
+    if (cfg.side) {
+      wrapHV = document.createElement("div"); wrapHV.className = "mz-hv-grid";
+      var side = document.createElement("aside"); side.className = "mz-hv-side";
+      cfg.side.forEach(function (x) {
+        var el;
+        if (x.k === "quote") { el = document.createElement("figure"); el.className = "mz-hv-q"; el.innerHTML = "<blockquote></blockquote><figcaption></figcaption>"; el.querySelector("blockquote").textContent = it ? x.it : x.en; el.querySelector("figcaption").textContent = it ? x.by_it : x.by_en; }
+        else if (x.k === "img") { el = document.createElement("figure"); el.className = "mz-hv-img"; el.innerHTML = '<img alt="" loading="lazy"><figcaption></figcaption>'; el.querySelector("img").src = x.src; el.querySelector("figcaption").textContent = it ? x.it : x.en; }
+        else if (x.k === "facts") { el = document.createElement("div"); el.className = "mz-hv-facts"; el.innerHTML = "<p></p><ul></ul>"; el.querySelector("p").textContent = it ? x.t_it : x.t_en; (it ? x.it : x.en).forEach(function (t) { var li = document.createElement("li"); li.textContent = t; el.querySelector("ul").appendChild(li); }); }
+        if (el) side.appendChild(el);
+      });
+      wrapHV.appendChild(fig); wrapHV.appendChild(side);
+    }
+    h.parentNode.insertBefore(wrapHV, h);
+    /* con il video in apertura non servono il titolo «… — Article Index» e la riga di spiegazione che seguono */
+    h.classList.add("mz-hv-hide"); var nx = h.nextElementSibling; if (nx && nx.tagName === "P") nx.classList.add("mz-hv-hide");
+  }
+  new MutationObserver(function () { heroVideo(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
   var t = null;
-  function soon() { clearTimeout(t); t = setTimeout(layout, 120); }
+  function soon() { clearTimeout(t); t = setTimeout(function () { layout(); heroVideo(); lezBtn(); }, 120); }
   new MutationObserver(function (m) {
     for (var i = 0; i < m.length; i++) if (m[i].target.id === "viewMain" || (m[i].target.closest && m[i].target.closest("#viewMain") && m[i].addedNodes.length)) { soon(); return; }
   }).observe(document.documentElement, { childList: true, subtree: true });

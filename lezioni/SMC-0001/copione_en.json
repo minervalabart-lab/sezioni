@@ -1,0 +1,679 @@
+{
+ "fasce": [
+  {
+   "n": 1,
+   "title": "1700: a plural world",
+   "tc_in": "00:00:00",
+   "tc_out": "00:03:00",
+   "voice": [
+    "It is 1700. [PAUSA 1s] Make yourself comfortable and turn up the volume: from here on, we listen. Imagine crossing Europe in a single day, like a montage in a film. In Venice, a young cleric who turns twenty-two this year, destined for the priesthood, is about to become the most famous violinist in the city: his name is Antonio Vivaldi. In France, Jean-Philippe Rameau, who turns seventeen, is studying music and dreaming of the theatre. In Germany, Georg Philipp Telemann turns nineteen; Johann Sebastian Bach and Georg Friedrich Handel turn fifteen. [PAUSA 0.5s] None of them wakes up in the morning feeling «baroque». The word will come much later, first as an insult, then as a textbook label. [PAUSA 1s] The eighteenth century does not know it is the eighteenth century. It is an archipelago of courts, cities, churches and theatres, each with its own musical dialect.",
+    "This is where the lesson begins: not with a compact era, but with a plural world. The question that guides us is simple and difficult: how do we get from the late Baroque to the galant style and to Empfindsamkeit? How does a music made of counterpoint, basso continuo and codified affects become a music of periodic melodies, of clarity, of feeling? [PAUSA 1s] The short answer is: it does not happen suddenly. There is no day on which the Baroque dies and Classicism is born. There is a long work of transformation, made of institutions, audiences, taste, economics and ideas.",
+    "Three words will travel with us. Baroque: tension, contrast, perpetual motion, basso continuo, ritornello, the rhetoric of the affects. Galant: clarity, naturalness, periodic melody, social pleasure. Empfindsamkeit: sensibility, inwardness, music that speaks. [PAUSA 0.5s] They are labels, not truths. We will use them as handles, not as walls. The history of music is full of labels that look like eras and are really library conveniences.",
+    "In 1700 musical Europe is an archipelago. Every court has its chapel, every city its theatres, every church its organs. Musicians travel, copy, imitate, and steal with elegance. Ideas move more slowly than people, but they move. An Italian violinist can work in Dresden, a castrato singer in London, a French theorist in Berlin: a career is a sequence of contracts, not a settled biography. Letters, hand-copied manuscripts and prints from Amsterdam and Paris do the rest: music travels in suitcases of paper. And it is precisely in this web of provinces and capitals that, around 1730, one of the most important transformations in the history of music begins: the birth of an art that wants to please, to move, to be understood at once. [PAUSA 1s] Let us see where it starts."
+   ],
+   "slides": [
+    {
+     "tc_in": "00:00:20",
+     "title": "1700: a plural world",
+     "bullets": [
+      "Nobody feels «baroque»",
+      "An archipelago of courts and cities",
+      "Three labels, one process"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:00:45",
+    "tc_out": "00:01:45",
+    "title": "Musical Europe is an archipelago",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Claude_Dezauche_-_Map_of_Europe_-_Google_Art_Project.jpg?width=900",
+    "file": "Jean-Claude Dezauche - Map of Europe - Google Art Project.jpg",
+    "caption_short": "Jean-Claude Dezauche, map of Europe made for the King, 18th century"
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bellotto_View_of_Dresden_from_the_Left_Shore_of_the_Elbe.jpg?width=1280",
+    "file": "Bellotto View of Dresden from the Left Shore of the Elbe.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Who pays for music?",
+   "tc_in": "00:03:00",
+   "tc_out": "00:07:00",
+   "voice": [
+    "The first question is not «what is being played?». It is «who pays?». [PAUSA 1s] In 1700 music is a service. The court pays the Kapellmeister, the chapel master, and the musicians; the church pays the organist and the cantor; the theatre pays the singers and the impresario; the hospital pays the violin master and the girls of the choir. A musician is a craftsman with a contract, a rank and a livery. Bach in Leipzig is the Thomaskantor: he must write cantatas for Sunday, teach the boys, look after the organ, and argue with the town council about expenses. Vivaldi at the Pietà is the violinist priest of a Venetian hospital: he writes concertos for the figlie, the girls who study, sing and play. Handel in London is an impresario: he rents theatres, hires singers, sells subscriptions, and risks bankruptcy.",
+    "Then there is the public. In London, in Paris, in the German cities, concert societies, subscriptions, music journals and halls are born. Music begins to be a market. Dedications become currency: a title page bearing a prince's name is worth protection, a pension, a recommendation. Prints are sold by subscription, librettos are handed out to spectators, gazettes review the premieres. The eighteenth century also invents the public as opinion: fame is built in the gazettes, not only at court. [PAUSA 0.5s] The musician is no longer only an employee: he is also his own entrepreneur. This double identity, craftsman and entrepreneur, is the key to the whole century.",
+    "Let us listen to Vivaldi. The Concerto op. 3 no. 10, RV 580, is written for four violins, strings and basso continuo. Four violins: not one soloist, but four speakers. The ritornello is the town square; the episodes are the conversations. [PAUSA 0.5s] Listen to how the four violins hand the word to one another, chase each other, challenge each other, and meet again. It is a social machine before it is a musical form. And remember that all this is born in a hospital: the Pietà is not a conservatory in the modern sense, but a charitable institution that turned welfare into a music school of European fame. [PAUSA 1s] Wonder, in the eighteenth century, is also an institutional fact.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:03:10",
+     "title": "Who pays for music?",
+     "bullets": [
+      "Court, church, theatre",
+      "Hospital, academy",
+      "Audience and market"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:03:20",
+    "tc_out": "00:04:20",
+    "title": "Vivaldi caricatured: this too is fame",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Vivaldi_(by_Pier_Leone_Ghezzi)_Rom,_Bibl_Vat_-_Codici_Ottoboniani_latini_3114,_fol26.jpg?width=900",
+    "file": "Antonio Vivaldi (by Pier Leone Ghezzi) Rom, Bibl Vat - Codici Ottoboniani latini 3114, fol26.jpg",
+    "caption_short": "Pier Leone Ghezzi, caricature of Antonio Vivaldi, 1723 (Vatican Library)"
+   },
+   "listen": {
+    "tc_in": "00:03:45",
+    "tc_out": "00:05:15",
+    "composer": "Antonio Vivaldi",
+    "work": "L'estro armonico, Concerto op. 3 no. 10 in B minor for four violins, RV 580, I. Allegro",
+    "listen_for": "the four violins handing the word to one another; the ritornello that returns like a town square; the episodes that open like conversations; the basso continuo holding the floor; the sequences that push forward.",
+    "comment": "Vivaldi writes for the girls of the Pietà: virtuosity is a school exam, a showcase for the institution, a way of proving that those girls were worth a court orchestra. Wonder, here, is an institutional fact.",
+    "performers": "The Modena Chamber Orchestra",
+    "license": "Wikimedia Commons · public domain",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_L%27estro_armonico%2C_Concerto_No._10%2C_RV_580_-_I._Allegro.ogg/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_L%27estro_armonico%2C_Concerto_No._10%2C_RV_580_-_I._Allegro.ogg.mp3",
+    "from": 0,
+    "to": 90,
+    "story": {
+     "kicker": "The story of the piece",
+     "title": "Twelve concertos for a prince",
+     "text": [
+      "L'estro armonico is the first collection of concertos that Vivaldi published: twelve concertos printed in Amsterdam in 1711 by Estienne Roger and dedicated to Ferdinando de' Medici, Grand Prince of Tuscany. Thanks to the Dutch edition, distributed all over Europe, Vivaldi's name reached courts and musicians' homes that had never been to Venice.",
+      "Concerto no. 10 in B minor stages four solo violins that pass phrases to one another like actors on a stage. Vivaldi wrote it while teaching the violin at the Ospedale della Pietà, the Venetian institution for orphaned girls where he worked from 1703: his pupils were among the most admired performers in the city."
+     ],
+     "curio": "Johann Sebastian Bach studied L'estro armonico by copying and transcribing it: in his hands this concerto for four violins became the Concerto for four harpsichords BWV 1065."
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_Domenico_Oliviero_-_The_Royal_Theater_in_Turin-crop.jpg?width=1280",
+    "file": "Pietro Domenico Oliviero - The Royal Theater in Turin-crop.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The late Baroque: the machine of the affects",
+   "tc_in": "00:07:00",
+   "tc_out": "00:11:00",
+   "voice": [
+    "What is an affect? [PAUSA 1s] It is not an emotion in the modern psychological sense. It is a rhetorical category: a movement of the soul that music can imitate and arouse. The late Baroque does not tell the story of the self: it stages a universal affect. The listener is not asked to identify, but to recognise. [PAUSA 0.5s] Music is an oration: it has figures, pauses, accents, gestures. The composer is an orator; the performer is an actor; the listener is the audience that lets itself be persuaded.",
+    "The grammar is complex. The basso continuo is the harmonic backbone: a harpsichord, an organ, a lute, a viola da gamba holding the floor. The ritornello is the block that returns, the load-bearing wall of the concerto. The da capo aria is an ABA form: the first part, the second, then the return of the first, ornamented by the singer. The dance suite lines up allemande, courante, sarabande and gigue: the body, the step, memory. [PAUSA 0.5s] And then there is variation: the same idea seen from thirty different windows. Behind this architecture there is also technique: tuning, temperament, writing for instruments with different registers. The concerto grosso sets a small group of soloists, the concertino, against a larger group, the ripieno: a dialogue between the few and the many, in other words a metaphor of court society. And the fugue is not a school exercise: it is a way of thinking, a conversation in which every voice must have something to say.",
+    "Let us listen to the Aria of Bach's Goldberg Variations, BWV 988, published in 1741. It is a slow aria in G major, with a bass that falls and rises again. [PAUSA 0.5s] Do not listen to the melody: listen to the bass. It is the bass that holds everything together, the bass that the thirty variations will transform, hide and reinvent. Variation is a form of memory: each time the same house, but from another window. [PAUSA 1s] Bach writes in 1741, when the galant style is already triumphant. And yet his Aria is not a fossil: it is one of the most modern things ever written, because it turns memory into form.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:07:10",
+     "title": "The machine of the affects",
+     "bullets": [
+      "Basso continuo and ritornello",
+      "Aria and rhetoric",
+      "Variation and memory"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:07:20",
+    "tc_out": "00:08:20",
+    "title": "The title page of a monument",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldberg-titlepage.png?width=900",
+    "file": "Goldberg-titlepage.png",
+    "caption_short": "Title page of the Goldberg Variations, Nuremberg 1741"
+   },
+   "listen": {
+    "tc_in": "00:07:45",
+    "tc_out": "00:09:15",
+    "composer": "Johann Sebastian Bach",
+    "work": "Goldberg Variations, BWV 988, Aria",
+    "listen_for": "the bass that falls and rises; the slow, ornamented melody; the stillness of the aria; the house that the variations will visit from thirty windows.",
+    "comment": "Bach publishes the Goldberg Variations in 1741, when the galant style is already triumphant. The Aria is not a fossil: it is memory turned into form.",
+    "performers": "Kimiko Ishizaka, piano (Open Goldberg Variations)",
+    "license": "Wikimedia Commons · CC0",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kimiko_Ishizaka_-_J.S._Bach-_-Open-_Goldberg_Variations%2C_BWV_988_%28Piano%29_-_01_Aria.mp3",
+    "from": 0,
+    "to": 90,
+    "story": {
+     "kicker": "The story of the piece",
+     "title": "One aria and thirty variations",
+     "text": [
+      "Bach published the Variations in 1741 in Nuremberg, with the publisher Balthasar Schmid, as the fourth part of his Clavier-Übung, his «keyboard practice». The theme is an aria in G major that already appears, copied by hand, in Anna Magdalena Bach's notebook: on its thirty-two-bar bass Bach builds thirty variations, with a canon every third one.",
+      "The recording we hear is by the pianist Kimiko Ishizaka: the «Open Goldberg Variations» project, funded in 2012 by thousands of supporters, recorded the work and gave it to the public domain, so that anyone can listen to it and reuse it."
+     ],
+     "curio": "The name «Goldberg» comes from a story told in 1802 by the biographer Forkel: the sleepless Count Keyserlingk supposedly had these variations played to him at night by the young harpsichordist Johann Gottlieb Goldberg. Many scholars doubt it: in 1741 Goldberg was about fourteen."
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomaskirche_und_-schule_1723.jpg?width=1280",
+    "file": "Thomaskirche und -schule 1723.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "title": "The galant turn: music learns to smile",
+   "tc_in": "00:11:00",
+   "tc_out": "00:15:00",
+   "voice": [
+    "In the seventeen-thirties, something changes. The watchword is «galant». [PAUSA 1s] In French, galant means pleasing, elegant, at ease in society. It is not an insult: it is a compliment. Galant music wants to please, to be understood, to enter the salon, the theatre, the conversation. [PAUSA 0.5s] It is not «easy» music: it is music that hides its complexity beneath clarity. Simplicity is the most difficult of the arts.",
+    "What changes, in practice? Melody is organised in short, symmetrical periods, with questions and answers; harmony becomes simpler; the bass is no longer counterpoint but accompaniment; cadences come more often; the musical text breathes like a sentence. [PAUSA 0.5s] It is a new grammar: no longer the architecture of counterpoint, but the rhetoric of conversation. Robert Gjerdingen has shown that the galant style is made of schemata, patterns of harmonic and melodic progressions that listeners recognise. This is not poverty: it is a shared language, like the idioms of a tongue. Think of the cadence: it is not only the end of a phrase, it is a ritual that the audience hears coming and that the performer can delay, ornament or deny. Galant music plays with expectation: it promises a conclusion and moves it a moment further. It is an art of conversation, with its pauses, its courtesies, its awkward silences. Simplicity, in this sense, is a form of social intelligence.",
+    "The theatre is the perfect laboratory. In 1733, in Naples, Pergolesi stages La serva padrona, a comic intermezzo: two characters, a maid who will marry her master, and a mute servant. [PAUSA 0.5s] To hear this new smile, let us listen to another Neapolitan, Domenico Scarlatti, in a harpsichord sonata, K 159: short, symmetrical phrases, a playful rhythm, a melody that seems to speak. It is the galant style walking on stage and bursting out laughing. [PAUSA 1s] La serva padrona will become a European virus: we will meet it again in Paris in 1752, at the centre of the Querelle des Bouffons. But that is another story, and we will tell it shortly.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:11:10",
+     "title": "The galant style",
+     "bullets": [
+      "Periodic melody",
+      "Clarity and naturalness",
+      "Schemata and society"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:11:20",
+    "tc_out": "00:12:20",
+    "title": "A libretto, a European virus",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Battista_Pergolesi.jpg?width=900",
+    "file": "Giovanni Battista Pergolesi.jpg",
+    "caption_short": "Giovanni Battista Pergolesi (1710–1736)"
+   },
+   "listen": {
+    "tc_in": "00:11:45",
+    "tc_out": "00:13:15",
+    "composer": "Domenico Scarlatti",
+    "work": "Sonata in C major, K 159",
+    "listen_for": "the opening call; the answers between low and high registers; the repeated notes and the leaps of the hand; how the cadences set the game going again.",
+    "comment": "Scarlatti brings to the keyboard the same lightness that Neapolitan comic theatre brings to the stage: short phrases, clarity, a smile. The galant turn is not one genre: it is a new way of addressing the listener.",
+    "performers": "Veronica van der Knaap",
+    "license": "Wikimedia Commons · public domain",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/D-Scarlatti-Sonata-K159-C.ogg/D-Scarlatti-Sonata-K159-C.ogg.mp3",
+    "from": 0,
+    "to": 90,
+    "story": {
+     "kicker": "The composer",
+     "title": "A Neapolitan at the Spanish court",
+     "text": [
+      "Domenico Scarlatti was born in Naples in 1685, the same year as Bach and Handel, the son of the great opera composer Alessandro. He left Italy for Lisbon, where he taught music to the Infanta Maria Barbara of Portugal, and followed her to Spain when she married the heir to the throne: he lived in Madrid until his death in 1757.",
+      "For Maria Barbara he wrote his harpsichord sonatas: we know 555 of them, almost all in a single movement, short, full of leaps, repeated notes and rhythms borrowed from the guitar and Iberian dances. The letter K before the number comes from the harpsichordist Ralph Kirkpatrick, who catalogued them in 1953."
+     ],
+     "curio": "In Rome, around 1709, Cardinal Ottoboni organised a contest between Scarlatti and the young Handel: according to an account of the time, they tied at the harpsichord, and Handel won at the organ. The two remained friends and admirers for life."
+    },
+    "img": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico_Scarlatti.jpg?width=600",
+     "file": "Domenico Scarlatti.jpg"
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Watteau_-_Fête_galante_in_a_Wooded_Landscape,_c._1719_-_1721.jpg?width=1280",
+    "file": "Watteau - Fête galante in a Wooded Landscape, c. 1719 - 1721.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Empfindsamkeit: the soul that speaks",
+   "tc_in": "00:15:00",
+   "tc_out": "00:19:00",
+   "voice": [
+    "In the seventeen-forties, in Germany, a beautiful word appears: Empfindsamkeit. [PAUSA 1s] Sensibility, sentiment, the capacity to feel. It is still a social art, still of the Enlightenment, but the heart begins to speak in the first person. Music no longer wants only to please: it wants to move, to touch, to make us tremble. [PAUSA 0.5s] Is it Romanticism before Romanticism? Not exactly. It is a social sensibility that puts the self at the centre of the stage without giving up conversation.",
+    "Its protagonist is Carl Philipp Emanuel Bach, son of Johann Sebastian. From 1740 he serves Frederick the Great in Berlin. He plays the clavichord, an intimate, delicate instrument that can vibrate under the finger. [PAUSA 0.5s] His music is full of sighs, fractures, silences and sudden contrasts. It is music that speaks: it has pauses, hesitations and surges, like an emotional speech. In 1753 he publishes his Versuch, the Essay on the True Art of Playing Keyboard Instruments: a treatise that teaches not only how to play, but how to express. The performer is not a craftsman who executes: he is an actor who speaks. The clavichord has one string per note, struck from below by a small brass blade, the tangent: the sound is almost a whisper, but the player can make it vibrate with the finger, the Bebung, an oscillation that imitates the trembling of the voice. A technical detail becomes an aesthetic: music must have the breath, the uncertainty and the fragility of a speaking body. Frederick the Great, an amateur flautist, knows this well: his court is a laboratory of sensibility.",
+    "To hear where this road leads, let us take a small leap forward, beyond 1750: we listen to a later piece of his, written around 1766, the Solfeggietto in C minor. We will meet it again in a later lesson. [PAUSA 0.5s] Listen to the almost continuous motion, the arpeggios, the sudden changes of register. There is no Baroque continuity here: there is the fracture of the self. [PAUSA 1s] Empfindsamkeit is the moment when music learns to say «I» without using words. And it does so with an instrument that can barely be heard: the clavichord, the most intimate voice of the eighteenth century.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:15:10",
+     "title": "Empfindsamkeit",
+     "bullets": [
+      "Sensibility and the self",
+      "Clavichord and Bebung",
+      "Rhetoric and silence"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:15:20",
+    "tc_out": "00:16:20",
+    "title": "The composed face of a restless musician",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Philipp_Emanuel_Bach_(1733).jpg?width=900",
+    "file": "Carl Philipp Emanuel Bach (1733).jpg",
+    "caption_short": "Carl Philipp Emanuel Bach, portrait of 1733"
+   },
+   "listen": {
+    "tc_in": "00:15:45",
+    "tc_out": "00:17:15",
+    "composer": "Carl Philipp Emanuel Bach",
+    "work": "Solfeggietto in C minor, Wq 117/2 (c. 1766)",
+    "listen_for": "the almost continuous motion; the arpeggios; the changes of register; the restlessness of C minor; the abrupt ending.",
+    "comment": "C. P. E. Bach loved the clavichord, the most intimate instrument of the eighteenth century. His music is not «expression» in the Romantic sense: it is a rhetoric of feeling, an art of saying «I» with the gestures of conversation. The Versuch of 1753 is the handbook of this new art. The later Solfeggietto shows where this road will lead.",
+    "performers": "recording by Nieb (instrument not specified)",
+    "license": "Wikimedia Commons · public domain",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Carl_Philipp_Emanuel_Bach_-_Solfeggietto.ogg/Carl_Philipp_Emanuel_Bach_-_Solfeggietto.ogg.mp3",
+    "from": 0,
+    "to": 64,
+    "story": {
+     "kicker": "The composer",
+     "title": "The son who revolutionised the keyboard",
+     "text": [
+      "Carl Philipp Emanuel is the second son of Johann Sebastian Bach. For almost thirty years he was harpsichordist at the court of Frederick II of Prussia, in Berlin and Potsdam, accompanying the king, a passionate flautist; in 1768 he moved to Hamburg as director of music of the city's churches, succeeding his godfather Telemann.",
+      "In the eighteenth century «the Bach» was him, more famous than his father. His Versuch, the treatise on the true art of playing keyboard instruments, was studied by Haydn, Mozart and Beethoven."
+     ],
+     "curio": "The Solfeggietto in C minor, written around 1766, has been one of the pieces most played by piano students for over two centuries: one minute of racing notes, almost an exercise, but with the restlessness typical of Empfindsamkeit."
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavichord_MET_DT8133.jpg?width=1280",
+    "file": "Clavichord MET DT8133.jpg"
+   }
+  },
+  {
+   "n": 6,
+   "title": "Geographies of Europe: Naples, Paris, Berlin, London",
+   "tc_in": "00:19:00",
+   "tc_out": "00:23:00",
+   "voice": [
+    "The Europe of music is not a centre with a periphery. It is a network of capitals that copy, envy and plagiarise one another. [PAUSA 1s] Take Italy. Naples is the capital of opera seria: conservatories, castrati, librettists, impresarios. Venice is the capital of publishing and of commercial theatre. Rome is the capital of sacred music. Italian is the language of music: people sing in Italian in London, in Vienna, in Saint Petersburg. [PAUSA 0.5s] France answers with the tragédie lyrique, ballet, and the goût français. Rameau is its monument: theorist, courtier, dramatist. Germany invents the vermischter Geschmack, the mixed taste: Italian, French and German, counterpoint and galanterie. England has Handel, the oratorio, the ballad opera, the public concert, and a middle-class audience that buys tickets. And then there is Vienna, not yet the musical capital it will become: an imperial court, a diplomatic laboratory, a crossroads of Italians, Bohemians and Germans. Metastasio, the imperial court poet, writes librettos that will be set to music a hundred times all over Europe. This too is the eighteenth century: a common poetic language, Italian, travelling with scores and singers.",
+    "Let us listen to Rameau. «Les Sauvages» begins as a harpsichord piece and in 1735 enters Les Indes galantes. It is a dance: a marked rhythm, an exotic mask. We hear it in a digital realisation, with harpsichord and oboe timbres. [PAUSA 0.5s] Listen to its theatricality: it is not a portrait of the Other, it is a reflection of Europe looking at itself in the Other. Eighteenth-century exoticism is a stage, not an encounter. And that is exactly why it is a precious document: it tells us what Europe wanted to see, and what it did not want to know. [PAUSA 1s] Music travels with goods, with ships, with fashions. And every city rewrites it in its own dialect.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:19:10",
+     "title": "Four geographies",
+     "bullets": [
+      "Italy and France: opera and dance",
+      "Germany: sensibility and court",
+      "England: audience and oratorio"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:19:20",
+    "tc_out": "00:20:20",
+    "title": "The composed face of the French eighteenth century",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Attribué_à_Joseph_Aved,_Portrait_de_Jean-Philippe_Rameau_(vers_1728)_-_001.jpg?width=900",
+    "file": "Attribué à Joseph Aved, Portrait de Jean-Philippe Rameau (vers 1728) - 001.jpg",
+    "caption_short": "Attributed to Joseph Aved, portrait of Jean-Philippe Rameau, c. 1728"
+   },
+   "listen": {
+    "tc_in": "00:19:45",
+    "tc_out": "00:21:15",
+    "composer": "Jean-Philippe Rameau",
+    "work": "Les Sauvages (Nouvelles suites de pièces de clavecin, c. 1728; later in Les Indes galantes, 1735)",
+    "listen_for": "the marked rhythm; the dance phrases; the obstinate repetition; the theatricality of the scene; the contrast between apparent simplicity and artifice.",
+    "comment": "Rameau is the composer who theorises harmony and stages it at the same time. «Les Sauvages» is an example of galant exoticism: a mask, a rhythm, a colour. It is not an encounter with the Other: it is Europe looking in the mirror and finding itself exotic.",
+    "performers": "digital realisation by Pracchia-78, harpsichord and oboe timbres",
+    "license": "Wikimedia Commons · public domain",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ec/Jean-Philippe_Rameau_-_Les_Sauvages.ogg/Jean-Philippe_Rameau_-_Les_Sauvages.ogg.mp3",
+    "from": 0,
+    "to": 90,
+    "story": {
+     "kicker": "The story of the piece",
+     "title": "Two dancers from Louisiana",
+     "text": [
+      "In 1725 two Native American men, brought from French Louisiana, danced at the Théâtre-Italien in Paris. Rameau saw the performance and drew from it a harpsichord piece, «Les Sauvages», published in his Nouvelles suites de pièces de clavecin around 1728.",
+      "A few years later he reused the same music in the opéra-ballet Les Indes galantes (1735), where it becomes the great dance of an entrée set in America. It is Europe's gaze on the «exotic»: more a portrait of the Parisian audience than of the peoples it claims to describe."
+     ],
+     "curio": "Rameau came to opera late, at fifty, after being known mainly as a theorist: his Traité de l'harmonie (1722) is still at the basis of the study of harmony."
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Claude_Dezauche_-_Map_of_Europe_-_Google_Art_Project.jpg?width=1280",
+    "file": "Jean-Claude Dezauche - Map of Europe - Google Art Project.jpg"
+   }
+  },
+  {
+   "n": 7,
+   "title": "1750: the threshold and the myth",
+   "tc_in": "00:23:00",
+   "tc_out": "00:27:00",
+   "voice": [
+    "In 1750 Bach dies. [PAUSA 2s] The date has become a threshold: the end of the Baroque, the beginning of Classicism. But history does not work like that. The galant style has been mature for twenty years; Empfindsamkeit is already on stage; the symphony and the string quartet are being born. [PAUSA 0.5s] 1750 is a handle, not a wall. And like every handle, it is there to turn a door, not to close a room.",
+    "What really happens? European taste changes. Music wants to be natural, clear, expressive. The Querelle des Bouffons, between 1752 and 1754, forces Paris to choose: French tragedy or Italian comic opera? [PAUSA 0.5s] It is a debate about nature, language, melody and national identity. It is also a media campaign: pamphlets, caricatures, polemics. The eighteenth century invents musical public opinion.",
+    "And Bach? Bach becomes «Bach» later. In 1829 Mendelssohn conducts the St Matthew Passion in Berlin; in 1850 the Bach-Gesellschaft is founded; in the nineteenth century the Leipzig cantor becomes the father of German music. [PAUSA 0.5s] 1750 is a monument built afterwards. It is not a natural border: it is a choice of memory. Historians have learned to call this period the «long eighteenth century»: an age that begins in the seventeenth century and ends with the revolutions, in which the Baroque, the galant and Empfindsamkeit live side by side, contaminate and contradict one another. The words «classical» and «Classicism» are labels applied after the fact too: no eighteenth-century composer called himself that. And yet the word became an ideal: balance, clarity, measure. The risk is to believe that measure was born without conflict.",
+    "Let us listen to Handel, «Ombra mai fu», from Serse, 1738. [PAUSA 0.5s] It is a famous aria, simple, almost motionless. Long notes, suspended time, ornamental sighs. It is the opposite of the Baroque ritornello: there is no motion, there is contemplation. Handel dies in 1759, but this aria of 1738 already seems to belong to another age: simplicity is the new luxury. [PAUSA 1s] And perhaps this is the secret of the transition: not rupture, but the ability to seem simple.",
+    "[ASCOLTO]"
+   ],
+   "slides": [
+    {
+     "tc_in": "00:23:10",
+     "title": "1750: a threshold, not a wall",
+     "bullets": [
+      "Bach dies",
+      "The galant wins",
+      "The canon is born later"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:23:20",
+    "tc_out": "00:24:20",
+    "title": "Handel, the European par excellence",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/PPN770290450_Händel_(1749).jpg?width=900",
+    "file": "PPN770290450 Händel (1749).jpg",
+    "caption_short": "Thomas Hudson, portrait of George Frideric Handel, 1749"
+   },
+   "listen": {
+    "tc_in": "00:23:45",
+    "tc_out": "00:25:15",
+    "composer": "George Frideric Handel",
+    "work": "Serse, HWV 40, «Ombra mai fu»",
+    "listen_for": "the long notes; the suspended time; the ornamental sighs; the stillness of contemplation; the simplicity that becomes luxury.",
+    "comment": "Handel writes an aria for a king singing to a tree: it is almost a joke, yet it became one of the most famous melodies in the world. Simplicity, here, is a mark of supreme craft.",
+    "performers": "Lea Desandre (mezzo-soprano), Les Arts Florissants, 2020",
+    "license": "Wikimedia Commons · CC BY 3.0",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f3/Les_Arts_Florissants_-_Handel%27s_Serse%2C_HWV_40_-_Ombra_mai_fu.ogg/Les_Arts_Florissants_-_Handel%27s_Serse%2C_HWV_40_-_Ombra_mai_fu.ogg.mp3",
+    "from": 0,
+    "to": 100,
+    "story": {
+     "kicker": "The story of the piece",
+     "title": "A king who sings to a tree",
+     "text": [
+      "«Ombra mai fu» opens the opera Serse, which Handel presented in London in 1738. The Persian king Xerxes sings to a plane tree, thanking it for its shade: a deliberately slightly comic scene, written for the famous castrato Caffarelli.",
+      "The opera was a failure: five performances and then oblivion. But the aria survived, and in the nineteenth century it became hugely famous in arrangements for orchestra, organ and violin as «Handel's Largo», even though Handel had marked it Larghetto."
+     ],
+     "curio": "It is said that on Christmas Eve 1906 the inventor Reginald Fessenden broadcast Handel's «Largo» by radio from the United States: it would be one of the first pieces of music ever sent over the air, although historians debate the story."
+    },
+    "credit": {
+     "text": "«Ombra mai fu» (Serse, HWV 40), Lea Desandre and Les Arts Florissants, recorded 12 July 2020. Author: Les Arts Florissants. Source: Wikimedia Commons (from the Les Arts Florissants YouTube channel). Licence CC BY 3.0. Excerpt of about 100 seconds with fade.",
+     "file": "https://commons.wikimedia.org/wiki/File:Les_Arts_Florissants_-_Handel%27s_Serse,_HWV_40_-_Ombra_mai_fu.ogg",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canaletto_-_London-_The_Thames_from_Somerset_House_Terrace_towards_the_City_-_Google_Art_Project.jpg?width=1280",
+    "file": "Canaletto - London- The Thames from Somerset House Terrace towards the City - Google Art Project.jpg"
+   }
+  },
+  {
+   "n": 8,
+   "title": "Synthesis and bridge",
+   "tc_in": "00:27:00",
+   "tc_out": "00:30:00",
+   "voice": [
+    "What do we take home? Three things. [PAUSA 0.5s] First: the Baroque does not die in 1750. It lives alongside the galant style and Empfindsamkeit; labels are handles, not walls. Second: music changes because its audience changes. From the court to the salon, from the theatre to the concert hall, from the patron to the market. Third: music learns to speak. First it stages the affects, then it seeks clarity, then it says «I». [PAUSA 1s]",
+    "Next time we go to Venice, to Vivaldi. How do you build a concerto? How do you run a hospital? How do you become a European brand? [PAUSA 0.5s] But first, let us pause for a moment on a question: what does «baroque» mean today? It is not a judgement, it is a problem. Every time we use a category, we should ask who invented it, for whom, and against whom. The history of music is also a history of words. And let us listen to one last page: Pergolesi's Stabat Mater, in a transcription for solo violin by the Swedish composer Johan Helmich Roman, a sign of how quickly this music crossed Europe. Listen to its simplicity, its suspension, its grief.",
+    "[ASCOLTO]",
+    "Pergolesi dies at twenty-six; his music crosses Europe like a meteor. [PAUSA 1s] The history of music does not change because someone decides; it changes because someone listens in a new way. See you in Lesson 2."
+   ],
+   "slides": [
+    {
+     "tc_in": "00:27:10",
+     "title": "What we take home",
+     "bullets": [
+      "Three labels, one transition",
+      "The audience changes",
+      "Music learns to speak"
+     ]
+    },
+    {
+     "tc_in": "00:27:50",
+     "title": "Next lesson: Vivaldi and Venice",
+     "bullets": [
+      "The Pietà",
+      "The concerto as enterprise",
+      "The myth of the red priest"
+     ]
+    }
+   ],
+   "photo": {
+    "tc_in": "00:27:20",
+    "tc_out": "00:28:20",
+    "title": "The manifesto of a new art of playing",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/C_Ph_E_Bach_Versuch.png?width=900",
+    "file": "C Ph E Bach Versuch.png",
+    "caption_short": "Title page of C. P. E. Bach's Versuch, Berlin 1753"
+   },
+   "listen": {
+    "tc_in": "00:27:45",
+    "tc_out": "00:29:15",
+    "composer": "Giovanni Battista Pergolesi",
+    "work": "Stabat Mater (1736), excerpt in the transcription for solo violin by Johan Helmich Roman",
+    "listen_for": "the violin line singing on its own; the suspended dissonances; the silences; the restrained grief; how a vocal page becomes instrumental.",
+    "comment": "Pergolesi dies at twenty-six, in 1736. The Stabat Mater is one of the most celebrated sacred works of the eighteenth century: the galant turned into prayer, a simplicity with nothing superficial about it. That a Swedish composer transcribed it for violin shows how far it travelled.",
+    "performers": "Tania-Lio Faucon-Cohen, violin; Conservatoire national supérieur de musique et de danse de Paris, directed by Pascal Duc",
+    "license": "Internet Archive · CC BY 4.0",
+    "src": "https://archive.org/download/PERGOLESIStabatMaterExtract/PERGOLESI%20-%20Stabat%20Mater-extract.mp3",
+    "from": 0,
+    "to": 90,
+    "story": {
+     "kicker": "The story of the piece",
+     "title": "Written at twenty-six",
+     "text": [
+      "In 1736, shortly before his death in Pozzuoli, Pergolesi composed the Stabat Mater; according to tradition he worked on it during his stay at the Franciscan monastery where he had withdrawn, ill with tuberculosis. He was twenty-six. The work was commissioned by a Neapolitan confraternity that wanted to replace the Stabat Mater by Alessandro Scarlatti performed until then.",
+      "For soprano, alto and strings, the Stabat joins the prayer of the church to the sweetness of the theatre: for this very reason it divided the critics of the time, and for this very reason it conquered Europe."
+     ],
+     "curio": "It was one of the most printed pieces of music of the eighteenth century. Bach too reworked it, with a new German text, in the motet «Tilge, Höchster, meine Sünden» BWV 1083."
+    },
+    "credit": {
+     "text": "Giovanni Battista Pergolesi, Stabat Mater, excerpt transcribed for solo violin by Johan Helmich Roman. Tania-Lio Faucon-Cohen, violin; recorded by the Conservatoire national supérieur de musique et de danse de Paris, directed by Pascal Duc, for M. Hobson (ed.), Denis Diderot's «Rameau's Nephew», Open Book Publishers, 2016 (DOI 10.11647/OBP.0098). Licence CC BY 4.0. Excerpt of about 90 seconds with fade.",
+     "file": "https://archive.org/details/PERGOLESIStabatMaterExtract",
+     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "img": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Battista_Pergolesi.jpg?width=600",
+     "file": "Giovanni Battista Pergolesi.jpg"
+    }
+   },
+   "bg": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste_Siméon_Chardin_013.jpg?width=1280",
+    "file": "Jean-Baptiste Siméon Chardin 013.jpg"
+   }
+  }
+ ],
+ "id": "SMC-0001",
+ "course_it": "Storia della musica classica",
+ "course_en": "History of Classical Music",
+ "title_it": "Lezione 1 — Dal tardo Barocco allo stile galante e all'Empfindsamkeit (1700–1750)",
+ "title_en": "Lesson 1 — From the late Baroque to the galant style and Empfindsamkeit (1700–1750)",
+ "author": "Metello · MinervaLab Art",
+ "voice_note_it": "Voce narrante sintetica generata con Kokoro (voce «Sara»): dichiarata come IA.",
+ "voice_note_en": "Synthetic narration generated with Kokoro («Emma» voice): declared as AI.",
+ "article_slug": "smc-0001-lezione-1",
+ "stories_note_it": "Le schede dei brani sono testi redatti con l'aiuto dell'IA.",
+ "oltre": [
+  {
+   "composer": "Arcangelo Corelli",
+   "work": "Concerto grosso op. 6 no. 8 «Christmas Concerto»",
+   "year": "1714",
+   "note": "The model of the Roman concerto grosso, published after the composer's death."
+  },
+  {
+   "composer": "Antonio Vivaldi",
+   "work": "The Four Seasons, from op. 8",
+   "year": "1725",
+   "note": "Four concertos with descriptive sonnets: music that tells a story."
+  },
+  {
+   "composer": "Antonio Vivaldi",
+   "work": "Gloria RV 589",
+   "year": "1710s",
+   "note": "Written for the voices of the Pietà, the best-loved sacred Vivaldi."
+  },
+  {
+   "composer": "Tomaso Albinoni",
+   "work": "Concertos op. 9",
+   "year": "1722",
+   "note": "The solo oboe enters the Venetian concerto."
+  },
+  {
+   "composer": "Alessandro Marcello",
+   "work": "Oboe Concerto in D minor",
+   "year": "c. 1717",
+   "note": "An Adagio that Bach transcribed for keyboard."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Brandenburg Concertos BWV 1046–1051",
+   "year": "1721",
+   "note": "Six different ways of making instruments talk."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "The Well-Tempered Clavier, Book I",
+   "year": "1722",
+   "note": "Twenty-four preludes and fugues, in every key."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "St Matthew Passion BWV 244",
+   "year": "1727 (first version); 1736 (revised)",
+   "note": "The great sacred theatre of Leipzig."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Italian Concerto BWV 971",
+   "year": "1735",
+   "note": "Bach imitates the Italian concerto on a single keyboard."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "The Musical Offering BWV 1079",
+   "year": "1747",
+   "note": "Born from a theme proposed by Frederick II of Prussia."
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Mass in B minor BWV 232",
+   "year": "1749 (completed)",
+   "note": "The summa of counterpoint, assembled in his last years."
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Water Music",
+   "year": "1717",
+   "note": "Open-air music for a royal outing on the Thames."
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Giulio Cesare in Egitto",
+   "year": "1724",
+   "note": "Italian opera seria in the heart of London."
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Messiah",
+   "year": "1742",
+   "note": "First performed in Dublin: the oratorio goes public."
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Music for the Royal Fireworks",
+   "year": "1749",
+   "note": "A state celebration with winds and drums."
+  },
+  {
+   "composer": "Georg Philipp Telemann",
+   "work": "Tafelmusik",
+   "year": "1733",
+   "note": "Table music sold by subscription: the middle-class market."
+  },
+  {
+   "composer": "Georg Philipp Telemann",
+   "work": "Viola Concerto in G major TWV 51:G9",
+   "year": "1710s–1720s",
+   "note": "One of the first viola concertos in history."
+  },
+  {
+   "composer": "François Couperin",
+   "work": "Les Barricades mystérieuses, from the Second Book of harpsichord pieces",
+   "year": "1717",
+   "note": "The French harpsichord, all ornament and allusion."
+  },
+  {
+   "composer": "Jean-Philippe Rameau",
+   "work": "Hippolyte et Aricie",
+   "year": "1733",
+   "note": "Rameau's operatic debut, at fifty."
+  },
+  {
+   "composer": "Jean-Philippe Rameau",
+   "work": "Pièces de clavecin en concerts",
+   "year": "1741",
+   "note": "Harpsichord, violin and viol in conversation."
+  },
+  {
+   "composer": "Jean-Marie Leclair",
+   "work": "Violin sonatas, from the First Book",
+   "year": "1723",
+   "note": "The Italian violin translated into French."
+  },
+  {
+   "composer": "Alessandro Scarlatti",
+   "work": "Il primo omicidio (oratorio)",
+   "year": "1707",
+   "note": "Cain and Abel in the sacred theatre of Rome."
+  },
+  {
+   "composer": "Domenico Scarlatti",
+   "work": "Sonata in D minor K 9",
+   "year": "London, 1738–39",
+   "note": "From the Essercizi per gravicembalo, the only collection published with his consent."
+  },
+  {
+   "composer": "Giovanni Battista Pergolesi",
+   "work": "La serva padrona",
+   "year": "1733",
+   "note": "The comic intermezzo that sparked the Querelle des Bouffons."
+  },
+  {
+   "composer": "Giuseppe Tartini",
+   "work": "Violin Sonata «The Devil's Trill»",
+   "year": "first half of the century",
+   "note": "Tartini said he had dreamt it."
+  },
+  {
+   "composer": "Johann Adolph Hasse",
+   "work": "Cleofide",
+   "year": "1731",
+   "note": "Opera seria in Dresden, with Faustina Bordoni."
+  },
+  {
+   "composer": "Jan Dismas Zelenka",
+   "work": "Missa Dei Patris ZWV 19",
+   "year": "1740",
+   "note": "The sacred music of Dresden, daring and severe."
+  },
+  {
+   "composer": "Johann Joachim Quantz",
+   "work": "Flute Concerto in G major QV 5:174",
+   "year": "1745 (first performed at Charlottenburg)",
+   "note": "Written for the flute-playing king Frederick II."
+  },
+  {
+   "composer": "Carl Philipp Emanuel Bach",
+   "work": "Prussian Sonatas Wq 48",
+   "year": "1742",
+   "note": "Dedicated to Frederick II: the new keyboard style."
+  },
+  {
+   "composer": "Giovanni Battista Sammartini",
+   "work": "Milanese symphonies",
+   "year": "1730s–1740s",
+   "note": "The symphony is born from the opera overture."
+  }
+ ],
+ "oltre_note_it": "Lista redatta con l'aiuto dell'IA. I link aprono una ricerca su YouTube: scegli l'esecuzione che preferisci.",
+ "image_credits": {
+  "Jean-Claude Dezauche - Map of Europe - Google Art Project.jpg": "Jean-Claude Dezauche, Carte d'Europe dressée pour l'usage du Roi · Google Art Project · public domain",
+  "Bellotto View of Dresden from the Left Shore of the Elbe.jpg": "Bernardo Bellotto, Dresden from the left bank of the Elbe · public domain",
+  "Antonio Vivaldi (by Pier Leone Ghezzi) Rom, Bibl Vat - Codici Ottoboniani latini 3114, fol26.jpg": "Pier Leone Ghezzi, caricature of Antonio Vivaldi, 1723 · Vatican Apostolic Library, Ott. lat. 3114, f. 26 · public domain",
+  "Pietro Domenico Oliviero - The Royal Theater in Turin-crop.jpg": "Pietro Domenico Olivero, The Teatro Regio in Turin (detail) · Palazzo Madama, Turin · public domain",
+  "Goldberg-titlepage.png": "Title page of the Goldberg Variations, Nuremberg, Balthasar Schmid, 1741 · public domain",
+  "Thomaskirche und -schule 1723.jpg": "Johann Gottfried Krügner, the Thomaskirche and Thomasschule in Leipzig, 1723 · Deutsche Fotothek · public domain",
+  "Giovanni Battista Pergolesi.jpg": "Domenico Antonio Vaccaro, portrait of Giovanni Battista Pergolesi · public domain",
+  "Watteau - Fête galante in a Wooded Landscape, c. 1719 - 1721.jpg": "Antoine Watteau, Fête galante in a Wooded Landscape, c. 1719–21 · The Wallace Collection, London · public domain",
+  "Carl Philipp Emanuel Bach (1733).jpg": "Gottlieb Friedrich Bach, portrait of Carl Philipp Emanuel Bach, 1733 · Bachhaus Eisenach · public domain",
+  "Clavichord MET DT8133.jpg": "Johann Heinrich Gräbner, clavichord · The Metropolitan Museum of Art, New York · CC0",
+  "Attribué à Joseph Aved, Portrait de Jean-Philippe Rameau (vers 1728) - 001.jpg": "Attributed to Joseph Aved, portrait of Jean-Philippe Rameau, c. 1728 · public domain",
+  "PPN770290450 Händel (1749).jpg": "Thomas Hudson, portrait of George Frideric Handel, 1749 · Staats- und Universitätsbibliothek Hamburg · public domain",
+  "Canaletto - London- The Thames from Somerset House Terrace towards the City - Google Art Project.jpg": "Canaletto, London: the Thames from Somerset House Terrace towards the City · Google Art Project · public domain",
+  "C Ph E Bach Versuch.png": "Title page of C. P. E. Bach's Versuch über die wahre Art das Clavier zu spielen, Berlin 1753 · public domain",
+  "Jean-Baptiste Siméon Chardin 013.jpg": "Jean-Baptiste-Siméon Chardin, Woman Sealing a Letter · public domain",
+  "Domenico Scarlatti.jpg": "Domingo Antonio Velasco, portrait of Domenico Scarlatti · public domain"
+ },
+ "lang": "en",
+ "stories_note_en": "The piece notes were written with the help of AI.",
+ "oltre_note_en": "List written with the help of AI. The links open a YouTube search: choose the performance you prefer."
+}
