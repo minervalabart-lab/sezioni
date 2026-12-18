@@ -582,14 +582,19 @@
     if (!boxes.length) return "";
     return '<aside class="art-aside" aria-label="Related images and notes">' + boxes.map(function (b) {
       if (b.type === "quote") {
-        return '<figure class="side-box side-quote"><blockquote>' + esc(b.text) + "</blockquote>" + (b.author ? "<figcaption>" + esc(state.lang === "it" && /^From this article/i.test(b.author) ? b.author.replace(/^From this article/i, "Dall\u2019articolo") : b.author) + "</figcaption>" : "") + "</figure>";
+        var qt = state.lang === "it" ? (b.text_it || b.text) : b.text;
+        return '<figure class="side-box side-quote"><blockquote>' + esc(qt) + "</blockquote>" + (b.author ? "<figcaption>" + esc(state.lang === "it" && /^From this article/i.test(b.author) ? b.author.replace(/^From this article/i, "Dall\u2019articolo") : b.author) + "</figcaption>" : "") + "</figure>";
       }
       if (b.type === "bio") {
-        return '<div class="side-box side-bio"><p class="side-k">Biography</p><p class="side-name">' + esc(b.name) + (b.dates ? ' <span>' + esc(b.dates) + "</span>" : "") + '</p><p class="side-text">' + esc(b.text) + "</p>" + (b.href ? '<a href="' + esc(b.href) + '">Read the article →</a>' : "") + "</div>";
+        return '<div class="side-box side-bio"><p class="side-k">' + (state.lang === "it" ? "Biografia" : "Biography") + '</p><p class="side-name">' + esc(b.name) + (b.dates ? ' <span>' + esc(b.dates) + "</span>" : "") + '</p><p class="side-text">' + esc(state.lang === "it" ? (b.text_it || b.text) : b.text) + "</p>" + (b.href ? '<a href="' + esc(b.href) + '">Read the article →</a>' : "") + (b.source_url ? '<a class="side-src" href="' + esc(b.source_url) + '" target="_blank" rel="noopener">' + (state.lang === "it" ? "Fonte" : "Source") + " ↗</a>" : "") + "</div>";
+      }
+      if (b.type === "video" && b.youtube) {
+        var vt = state.lang === "it" ? (b.title_it || b.title) : b.title;
+        return '<figure class="side-box mz-yt"><button type="button" class="mz-yt-play" data-yt="' + esc(b.youtube) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(b.youtube) + '/hqdefault.jpg)" aria-label="Play"><span>▶</span></button><figcaption><b>' + esc(vt) + "</b><span>" + esc((b.by || "") + (b.duration ? " · " + b.duration : "")) + " · YouTube" + (state.lang === "it" ? " · si carica solo quando premi play" : " · loads only when you press play") + "</span></figcaption></figure>";
       }
       var cap = state.lang === "it" ? (b.caption_it || b.caption) : b.caption;
       var inner = '<img src="' + esc(resolveAsset(b.img)) + '" alt="' + esc(cap) + '" loading="lazy">' +
-        "<figcaption><b>" + esc(cap) + "</b>" + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption>";
+        "<figcaption><b>" + esc(cap) + "</b>" + (b.credit ? "<span>" + esc(b.credit) + (b.source_url ? ' · <a href="' + esc(b.source_url) + '" target="_blank" rel="noopener">' + (state.lang === "it" ? "fonte" : "source") + "</a>" : "") + "</span>" : "") + "</figcaption>";
       return '<figure class="side-box">' + (b.href ? '<a href="' + esc(b.href) + '">' + inner + "</a>" : inner) + "</figure>";
     }).join("") + "</aside>";
   }
@@ -850,8 +855,8 @@
     }, true);
     sortSel.addEventListener("change", function (e) {
       var v = e.target.value;
-      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/minerva"; }
-      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/dicembre"; }
+      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "../rivista/index.html"; }
+      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "../dossier/index.html"; }
     }, true);
     document.querySelectorAll("[data-set-lang]").forEach(function (b) {
       b.addEventListener("click", function () { setTimeout(mlaFill, 0); });
@@ -1555,4 +1560,5 @@
     })();
   })();
 
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest(".mz-yt-play"); if (!b) return; var f = document.createElement("iframe"); f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.className = "mz-yt-frame"; b.replaceWith(f); });
 })();

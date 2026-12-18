@@ -521,6 +521,8 @@
     var bodyHtml = blocks
       .map(function (b) {
         if (b.type === "img") return '<figure class="in-testo ' + (b.variant === "margine" ? "margine" : "rottura") + '"><img src="' + esc(resolveAsset(b.src)) + '" alt="' + esc(b.alt || b.cap || "") + '" loading="lazy"><figcaption>' + esc(b.cap || "") + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption></figure>";
+        if (b.type === "video") return '<figure class="in-testo ' + (b.variant === "margine" ? "margine" : "rottura") + ' mz-vid' + (b.vertical ? " mz-vid-v" : "") + '"><video controls preload="none" playsinline poster="' + esc(resolveAsset(b.poster || "")) + '" src="' + esc(resolveAsset(b.src)) + '"></video><figcaption>' + esc(b.cap || "") + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption></figure>";
+        if (b.type === "link") return '<p class="mz-book-link"><a href="' + esc(b.href) + '" target="_blank" rel="noopener">' + esc(b.text) + " ↗</a></p>";
         if (b.type === "h2" || b.type === "h" || b.type === "h3") return "<h2>" + esc(b.text) + "</h2>";
         if (b.type === "verse") return '<p style="white-space:pre-line">' + esc(b.text) + "</p>";
         return "<p>" + linkifyParagraph(b.text, id) + "</p>";
@@ -850,8 +852,8 @@
     }, true);
     sortSel.addEventListener("change", function (e) {
       var v = e.target.value;
-      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/minerva"; }
-      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/dicembre"; }
+      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "../rivista/index.html"; }
+      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "../dossier/index.html"; }
     }, true);
     document.querySelectorAll("[data-set-lang]").forEach(function (b) {
       b.addEventListener("click", function () { setTimeout(mlaFill, 0); });

@@ -850,8 +850,8 @@
     }, true);
     sortSel.addEventListener("change", function (e) {
       var v = e.target.value;
-      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/minerva"; }
-      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/dicembre"; }
+      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "../rivista/index.html"; }
+      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "../dossier/index.html"; }
     }, true);
     document.querySelectorAll("[data-set-lang]").forEach(function (b) {
       b.addEventListener("click", function () { setTimeout(mlaFill, 0); });

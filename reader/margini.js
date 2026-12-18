@@ -3,6 +3,13 @@
    a cui si riferiscono; le immagini «da margine» passano nella colonna; due frasi chiave dell'articolo
    compaiono come sottolineature. Su schermi stretti non cambia nulla. */
 (function () {
+  /* percorso delle immagini come nel viewer (riferimenti/ sta fuori da fase_a in locale, alla radice online) */
+  function mzImg(rel) {
+    if (!rel) return "";
+    if (/^(https?:|data:|\.\.\/|\/)/.test(rel)) return rel;
+    if (rel.indexOf("riferimenti/") === 0) return (/\/fase_a\//.test(location.pathname) ? "../../" : "../") + rel;
+    return "../" + rel;
+  }
   "use strict";
   var WIDE = 821;
   var IT = function () { return (document.documentElement.lang || "").indexOf("it") === 0 || !!document.querySelector('[data-lang="it"].on, .lang-sw .on[data-l="it"]'); };
@@ -146,7 +153,7 @@
         var l = document.createElement("a"); l.href = "#/" + m[1] + "/" + a.id;
         var ttl = it ? (a.title_it || a.title) : a.title;
         l.innerHTML = (a.image ? '<img alt="" loading="lazy">' : "") + "<span></span>";
-        if (a.image) l.querySelector("img").src = a.image.replace(/width=\d+/, "width=240");
+        if (a.image) l.querySelector("img").src = mzImg(a.image).replace(/width=\d+/, "width=240");
         l.querySelector("span").textContent = ttl; box.appendChild(l);
       });
       if (pick.length) aside.appendChild(box);
@@ -197,7 +204,7 @@
           more.forEach(function (a) {
             var l = document.createElement("a"); l.href = "#/" + m[1] + "/" + a.id;
             l.innerHTML = '<span class="mz-th"></span><span class="mz-tt"></span>';
-            if (a.image) { var im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; im.src = a.image.replace(/width=\d+/, "width=480"); l.querySelector(".mz-th").appendChild(im); }
+            if (a.image) { var im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; im.src = mzImg(a.image).replace(/width=\d+/, "width=480"); l.querySelector(".mz-th").appendChild(im); }
             l.querySelector(".mz-tt").textContent = it ? (a.title_it || a.title) : a.title;
             g.appendChild(l);
           });
@@ -310,15 +317,80 @@
   }
 
 
+
+  /* Menu a tendina «Dossier» (Sator 18/12 14:09 e 18:20): mesi → articoli del mese.
+     Novembre 2026 = Dossier Ferrara (sezione dossier/); dicembre = dossier in corso sul sito. */
+  function dossierMenu() {
+    var top = [].slice.call(document.querySelectorAll(".mla-mn-list a.mla-mn-top")).filter(function (a) { return /^\s*Dossier\s*$/.test(a.textContent); })[0];
+    if (!top || top.dataset.mzDos) return; top.dataset.mzDos = "1";
+    var inSec = /\/fase_a\/|\/sezioni\//.test(location.pathname) || true;
+    top.href = "../dossier/index.html"; top.removeAttribute("target"); top.removeAttribute("rel");
+    var li = top.parentNode; li.classList.add("mz-dos");
+    var box = document.createElement("div"); box.className = "mz-dos-panel"; li.appendChild(box);
+    fetch("../dossier/indice.json").then(function (r) { return r.json(); }).then(function (d) {
+      var it = IT(), chs = d.sections[0].chapters || [], h = "";
+      function n(c) { return d.articles.filter(function (a) { return a.chapter === c.id; }).length; }
+      [["dic-", it ? "Dicembre 2026 · Il Dossier Lorenzo" : "December 2026 · The Lorenzo Dossier", "dic-presentazione"],
+       ["", it ? "Novembre 2026 · Il Dossier Ferrara" : "November 2026 · The Ferrara Dossier", "melpomene"]].forEach(function (m) {
+        var mine = chs.filter(function (c) { return m[0] ? c.id.indexOf(m[0]) === 0 : c.id.indexOf("dic-") !== 0; });
+        if (!mine.length) return;
+        var tot = mine.reduce(function (s, c) { return s + n(c); }, 0);
+        h += '<div class="mz-dos-m"><a class="mz-dos-mt" href="../dossier/index.html?chapter=' + m[2] + '">' + m[1] + " (" + tot + ")</a><ul>";
+        mine.forEach(function (c) {
+          var t = (it ? c.title_it : c.title_en).replace(/^(Dicembre|December) 2026 · /, "");
+          h += '<li><a href="../dossier/index.html?chapter=' + c.id + '">' + t + " <small>(" + n(c) + ")</small></a></li>";
+        });
+        h += "</ul></div>";
+      });
+      box.innerHTML = h;
+    }).catch(function () {});
+  }
+  new MutationObserver(function () { var t = document.querySelector(".mz-dos"); if (t) { t.querySelector(".mz-dos-panel").innerHTML = ""; delete t.querySelector("a").dataset.mzDos; t.querySelector(".mz-dos-panel").remove(); } dossierMenu(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  addEventListener("DOMContentLoaded", dossierMenu); setTimeout(dossierMenu, 300);
+
+
+  /* Menu a tendina «Minerva» (Rivista, Sator 18/12 19:08): numero/mese → rubriche → articoli */
+  function rivistaMenu() {
+    var top = [].slice.call(document.querySelectorAll(".mla-mn-list a.mla-mn-top")).filter(function (a) { return /^\s*Minerva\s*$/.test(a.textContent); })[0];
+    if (!top || top.dataset.mzRiv) return; top.dataset.mzRiv = "1";
+    top.href = "../rivista/index.html"; top.removeAttribute("target"); top.removeAttribute("rel");
+    var li = top.parentNode; li.classList.add("mz-dos", "mz-riv");
+    var box = document.createElement("div"); box.className = "mz-dos-panel"; li.appendChild(box);
+    fetch("../rivista/indice.json").then(function (r) { return r.json(); }).then(function (d) {
+      var it = IT(), chs = d.sections[0].chapters || [], groups = {}, order = [], h = "";
+      chs.forEach(function (c) { var k = c.id.split("-")[0]; if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(c); });
+      order.forEach(function (k) {
+        var g = groups[k], first = g[0];
+        var tot = d.articles.filter(function (a) { return a.chapter.indexOf(k + "-") === 0; }).length;
+        h += '<div class="mz-dos-m"><a class="mz-dos-mt" href="../rivista/index.html?chapter=' + first.id + '">' + (it ? first.title_it : first.title_en) + " (" + tot + ")</a><ul>";
+        g.slice(1).forEach(function (c) {
+          var n = d.articles.filter(function (a) { return a.chapter === c.id; }).length;
+          h += '<li><a href="../rivista/index.html?chapter=' + c.id + '">' + (it ? c.title_it : c.title_en).replace(/^N(o)?\. \d+ · /, "") + " <small>(" + n + ")</small></a></li>";
+        });
+        h += "</ul></div>";
+      });
+      box.innerHTML = h;
+    }).catch(function () {});
+  }
+  new MutationObserver(function () { var t = document.querySelector(".mz-riv"); if (t) { t.querySelector(".mz-dos-panel").remove(); delete t.querySelector("a").dataset.mzRiv; } rivistaMenu(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  addEventListener("DOMContentLoaded", rivistaMenu); setTimeout(rivistaMenu, 300);
+
   /* etichetta del carosellino: colore della porta + nome della sezione che si sta visitando */
   function sectionLabel() {
     var lab = document.getElementById("showcaseLabel"); if (!lab) return;
     var sec = (location.pathname.match(/\/([^/]+)\/(?:index\.html)?$/) || [])[1]; if (!sec) return;
     if (sec === "viewer") sec = "history";
     var links = [].slice.call(document.querySelectorAll('.mla-mn-list a[href="../' + sec + '/index.html"]'));
-    var a = links.filter(function (x) { return x.querySelector(".mla-mn-dot"); }).pop() || links[0]; if (!a) return;
-    var gate = a.closest(".mla-mn-gate"), st = gate ? gate.getAttribute("style") || "" : "";
+    var a = links.filter(function (x) { return x.querySelector(".mla-mn-dot"); }).pop() || links[0];
+    if (!a && (sec === "dossier" || sec === "rivista")) {  /* il Dossier non è dentro una porta: argento Pantone 877 C, come nel menu */
+      a = document.createElement("a"); a.href = "../" + sec + "/index.html"; a.textContent = sec === "dossier" ? "Dossier" : "Minerva";
+      var g0 = document.createElement("li"); g0.setAttribute("style", "--c:#8A8D8F"); g0.className = "mz-dos-gate"; g0.appendChild(a);
+    }
+    if (!a) return;
+    var gate = a.closest(".mla-mn-gate"), st = gate ? gate.getAttribute("style") || "" : (a.parentNode && a.parentNode.getAttribute ? a.parentNode.getAttribute("style") || "" : "");
     var c = (st.match(/--c:\s*([^;]+)/) || [])[1] || "#8A3A1E", o = (st.match(/--o:\s*([^;]+)/) || [])[1];
+    if (sec === "dossier") { c = "#8A8D8F"; o = "transparent"; }
+    if (sec === "rivista") { c = "#8E44AD"; o = "transparent"; }
     var ink = o && o !== "transparent" ? o : c;
     /* nel menu in alto si vede quale porta si sta leggendo */
     [].forEach.call(document.querySelectorAll(".mla-mn-top.mz-here"), function (x) { x.classList.remove("mz-here"); });
@@ -447,7 +519,7 @@
       box.innerHTML = '<p class="mz-cons-k"></p>';
       box.querySelector("p").textContent = it ? "Dalle altre sezioni" : "From other sections";
       box._pick.forEach(function (o) {
-        var img = o.x.image; if (!/^(https?:|\.\.\/|data:)/.test(img)) img = "../" + o.S.id + "/" + img;
+        var img = mzImg(o.x.image);
         var l = document.createElement("a"); l.href = (o.S.page || ("../" + o.S.id + "/index.html")) + "#/" + o.S.id + "/" + o.x.id;
         l.innerHTML = '<img alt="" loading="lazy"><span><small></small><b></b></span>';
         l.querySelector("img").src = img.replace(/width=\d+/, "width=240");
@@ -516,6 +588,63 @@
     var h = w.querySelector("h1, h2"); if (h && h.parentNode) h.parentNode.insertBefore(d, h.nextSibling); else w.insertBefore(d, w.firstChild);
   }
   addEventListener("hashchange", function () { setTimeout(lezBtn, 450); });
+
+  /* home di sezione: carosellino → IMMAGINE GRANDE (primo articolo con foto) → miniature. Dove c'è il video (HV) vale il video. */
+  function heroFeature() {
+    var sec = (location.pathname.match(/\/([^/]+)\/(?:index\.html)?$/) || [])[1] || "";
+    var main = document.getElementById("viewMain"); if (!main || HV[sec]) return;
+    var old = main.querySelector(".mz-feat-wrap"), grid = main.querySelector(".idx-grid");
+    if (main.querySelector(".article-wrap") || !grid) { if (old) old.remove(); return; }
+    var cards = [].slice.call(grid.querySelectorAll(".icard")).filter(function (c) { var i = c.querySelector("img"); return i && i.getAttribute("src") && !/placeholder|blank/.test(i.getAttribute("src")); });
+    if (!cards.length) { if (old) old.remove(); return; }
+    var first = cards[0], a = first.querySelector("a"), key = a.getAttribute("href") + "|" + (IT() ? "it" : "en");
+    if (old && old.dataset.k === key) return; if (old) old.remove();
+    [].forEach.call(grid.querySelectorAll(".mz-feat-hidden"), function (c) { c.classList.remove("mz-feat-hidden"); }); first.classList.add("mz-feat-hidden");
+    var wrap = document.createElement("section"); wrap.className = "mz-feat-wrap"; wrap.dataset.k = key;
+    /* come nella pagina dell'articolo: striscia di miniature → occhiello e titolo → immagine grande */
+    var strip = document.createElement("nav"); strip.className = "m8strip mz-feat-strip"; strip.innerHTML = '<p class="m8sk mz-feat-stk"></p><div class="m8sr"></div>';
+    strip.querySelector(".mz-feat-stk").textContent = ((document.querySelector("#showcaseLabel .mz-cur") || {}).textContent || "") + (IT() ? " · tutti gli articoli" : " · all articles");
+    cards.forEach(function (c) {
+      var ca = c.querySelector("a"), ci = c.querySelector("img"), ch = c.querySelector("h2");
+      var x = document.createElement("a"); x.className = "m8sc"; x.href = ca.getAttribute("href");
+      x.innerHTML = '<span class="m8th"><img alt="" loading="lazy"></span><span class="m8st"></span>'; x.querySelector("img").src = ci.currentSrc || ci.src; x.querySelector(".m8st").textContent = ch ? ch.textContent : "";
+      strip.querySelector(".m8sr").appendChild(x);
+    });
+    wrap.appendChild(strip);
+    var hk = document.createElement("p"); hk.className = "art-kick mz-feat-kick"; hk.textContent = (first.querySelector(".kick") || {}).textContent || ""; wrap.appendChild(hk);
+    var ht = document.createElement("h2"); ht.className = "art-title mz-feat-title"; var hta = document.createElement("a"); hta.href = a.getAttribute("href"); hta.textContent = (first.querySelector("h2") || {}).textContent || ""; ht.appendChild(hta); wrap.appendChild(ht);
+    var f = document.createElement("div"); f.className = "mz-feat mz-hv-grid"; wrap.appendChild(f);
+    var img = first.querySelector("img"), kick = first.querySelector(".kick"), h2 = first.querySelector("h2"), abs = first.querySelector(".abs");
+    f.innerHTML = '<figure class="mz-herovideo mz-feat-fig"><a class="mz-hv-frame mz-feat-img"><img alt=""><span class="mz-hv-tag"></span></a><figcaption><span class="mz-feat-k"></span><b></b><p class="mz-hv-intro"></p><a class="mz-hv-art"></a></figcaption></figure><aside class="mz-hv-side mz-feat-side"></aside>';
+    f.querySelector(".mz-feat-img").href = a.getAttribute("href");
+    var fi = f.querySelector(".mz-feat-img img"); fi.src = img.currentSrc || img.src; fi.alt = img.alt || "";
+    var tag = (document.querySelector("#showcaseLabel .mz-cur") || {}).textContent || (first.querySelector(".minilogo") || {}).textContent || "";
+    f.querySelector(".mz-hv-tag").textContent = tag;
+    f.querySelector(".mz-feat-k").remove(); f.querySelector("figcaption b").remove();
+    f.querySelector(".mz-hv-intro").textContent = abs ? abs.textContent : "";
+    var ar = f.querySelector(".mz-hv-art"); ar.href = a.getAttribute("href"); ar.textContent = IT() ? "Leggi l'articolo →" : "Read the article →";
+    /* sotto l'immagine grande, accanto a «Da non perdere»: miniature degli articoli successivi */
+    var th = document.createElement("div"); th.className = "mz-feat-thumbs";
+    cards.slice(5, 11).forEach(function (c) {
+      var ca = c.querySelector("a"), ci = c.querySelector("img"), ch = c.querySelector("h2"), ck = c.querySelector(".kick");
+      var x = document.createElement("a"); x.href = ca.getAttribute("href");
+      x.innerHTML = "<span class='mz-ft-i'><img alt='' loading='lazy'></span><small></small><span class='mz-ft-t'></span>";
+      x.querySelector("img").src = ci.currentSrc || ci.src; x.querySelector("small").textContent = ck ? ck.textContent : ""; x.querySelector(".mz-ft-t").textContent = ch ? ch.textContent : "";
+      th.appendChild(x);
+    });
+    /* (Sator 18:00) niente miniature extra: sotto l'immagine viene subito la griglia approvata */
+    var side = f.querySelector(".mz-feat-side");
+    var k = document.createElement("p"); k.className = "mz-feat-sk"; k.textContent = IT() ? "Da non perdere" : "Not to be missed"; side.appendChild(k);
+    cards.slice(1, 5).forEach(function (c) {
+      var ca = c.querySelector("a"), ci = c.querySelector("img"), ch = c.querySelector("h2");
+      var x = document.createElement("a"); x.className = "mz-feat-mini"; x.href = ca.getAttribute("href");
+      x.innerHTML = "<img alt='' loading='lazy'><span></span>"; x.querySelector("img").src = ci.currentSrc || ci.src; x.querySelector("span").textContent = ch ? ch.textContent : "";
+      side.appendChild(x);
+    });
+    var h = main.querySelector("h1");
+    if (h) { h.parentNode.insertBefore(wrap, h); h.classList.add("mz-hv-hide"); var nx = h.nextElementSibling; if (nx && nx.tagName === "P") nx.classList.add("mz-hv-hide"); }
+    else grid.parentNode.insertBefore(wrap, grid);
+  }
   /* video grande in apertura della home di sezione, al posto della foto (con firma: autori, luogo, licenza) */
   var HV = {
     music: {
@@ -592,7 +721,7 @@
   new MutationObserver(function () { heroVideo(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
 
   var t = null;
-  function soon() { clearTimeout(t); t = setTimeout(function () { layout(); heroVideo(); lezBtn(); }, 120); }
+  function soon() { clearTimeout(t); t = setTimeout(function () { layout(); heroVideo(); heroFeature(); lezBtn(); }, 120); }
   new MutationObserver(function (m) {
     for (var i = 0; i < m.length; i++) if (m[i].target.id === "viewMain" || (m[i].target.closest && m[i].target.closest("#viewMain") && m[i].addedNodes.length)) { soon(); return; }
   }).observe(document.documentElement, { childList: true, subtree: true });

@@ -521,6 +521,8 @@
     var bodyHtml = blocks
       .map(function (b) {
         if (b.type === "img") return '<figure class="in-testo ' + (b.variant === "margine" ? "margine" : "rottura") + '"><img src="' + esc(resolveAsset(b.src)) + '" alt="' + esc(b.alt || b.cap || "") + '" loading="lazy"><figcaption>' + esc(b.cap || "") + (b.credit ? "<span>" + esc(b.credit) + "</span>" : "") + "</figcaption></figure>";
+        if (b.type === "youtube") return '<figure class="in-testo margine mz-yt"><button type="button" class="mz-yt-play" data-yt="' + esc(b.id) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(b.id) + '/hqdefault.jpg)" aria-label="Play"><span>▶</span></button><figcaption>' + esc(b.cap || "") + '<span>' + (state.lang === "it" ? "YouTube · il video si carica solo quando premi play" : "YouTube · the video loads only when you press play") + '</span></figcaption></figure>';
+        if (b.type === "link") return '<p class="mz-book-link"><a href="' + esc(b.href) + '">' + esc(b.text) + " →</a></p>";
         if (b.type === "h2" || b.type === "h" || b.type === "h3") return "<h2>" + esc(b.text) + "</h2>";
         if (b.type === "verse") return '<p style="white-space:pre-line">' + esc(b.text) + "</p>";
         return "<p>" + linkifyParagraph(b.text, id) + "</p>";
@@ -850,8 +852,8 @@
     }, true);
     sortSel.addEventListener("change", function (e) {
       var v = e.target.value;
-      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/minerva"; }
-      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "https://minervalabart.com/dicembre"; }
+      if (v === "magazine") { e.stopImmediatePropagation(); location.href = "../rivista/index.html"; }
+      else if (v === "dossier") { e.stopImmediatePropagation(); location.href = "../dossier/index.html"; }
     }, true);
     document.querySelectorAll("[data-set-lang]").forEach(function (b) {
       b.addEventListener("click", function () { setTimeout(mlaFill, 0); });
@@ -1555,4 +1557,5 @@
     })();
   })();
 
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest(".mz-yt-play"); if (!b) return; var f = document.createElement("iframe"); f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.className = "mz-yt-frame"; b.replaceWith(f); });
 })();
