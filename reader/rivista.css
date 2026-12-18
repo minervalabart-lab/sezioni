@@ -83,7 +83,7 @@ html.mla-embed footer.mla-ft{display:none!important}
 /* bordo laterale creativo 18/12 */
 #showcaseLabel.mz-seclab{display:inline-flex;align-items:center;gap:10px}
 #showcaseLabel .mz-dot{width:12px;height:12px;border-radius:50%;flex:none}
-.art-aside.mz-flow .side-quote{position:relative;padding-top:18px}
+.art-aside.mz-flow .side-quote{padding-top:18px}
 .art-aside.mz-flow .side-quote::before{content:"«";position:absolute;left:-6px;top:-26px;font:italic 400 74px/1 "EB Garamond",Georgia,serif;color:var(--sec,#8A3A1E);opacity:.22;pointer-events:none}
 .art-aside.mz-flow .side-hl::after,.art-aside.mz-flow .side-quote::after{content:"❦";display:block;text-align:center;margin-top:14px;font-size:15px;color:var(--sec,#8A3A1E);opacity:.45}
 .art-aside.mz-flow > figure.side-box:not(.side-hl):not(.side-quote):not(.mz-video) img{background:#fff;padding:6px 6px 6px;box-shadow:0 6px 16px rgba(30,26,23,.16);transform:rotate(-1.2deg);transition:transform .3s}
@@ -117,3 +117,33 @@ html.mla-embed footer.mla-ft{display:none!important}
 #showcaseLabel .mz-sib{grid-column:2;display:flex;flex-wrap:wrap;gap:2px 10px;letter-spacing:.06em;text-transform:none;font-weight:500}
 #showcaseLabel .mz-sib a{font-size:12.5px;color:inherit;opacity:.72;text-decoration:none}
 #showcaseLabel .mz-sib a:hover{opacity:1;text-decoration:underline}
+/* cornice «foto appoggiata» aderente all'immagine, anche verticale 18/12 */
+.art-aside.mz-flow > figure.side-box:not(.side-hl):not(.side-quote):not(.mz-video) img{width:auto!important;max-width:100%;height:auto!important;max-height:300px;object-fit:initial!important;display:block;box-sizing:border-box}
+/* link nel testo 18/12 */
+.art-body a.mz-link{color:var(--sec,#8A3A1E);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(138,58,30,.45)}
+.art-body a.mz-link:hover{text-decoration-color:currentColor;background:rgba(201,162,94,.18)}
+.art-body a.mz-ext::after{content:"↗";font-size:.72em;margin-left:2px;vertical-align:super;opacity:.7}
+/* etichetta sulla foto nel colore della porta 18/12 */
+.frame .minilogo{background:var(--mz-door,rgba(23,29,43,.78))!important;color:var(--mz-door-ink,#F7F2E8)!important}
+/* freccia torna alla sezione 18/12 */
+.mz-home{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:8px;padding:10px 16px 10px 12px;border:0;border-radius:999px;background:var(--mz-door,#8A3A1E);color:var(--mz-door-ink,#fff);font:600 13px Cabin,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 6px 18px rgba(30,26,23,.28);cursor:pointer;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .25s,transform .25s}
+.mz-home.on{opacity:1;transform:none;pointer-events:auto}
+.mz-home span{font-size:18px;line-height:1}
+.mz-home:hover{filter:brightness(1.08)}
+html.mla-embed .mz-home{right:12px;bottom:12px}
+@media (max-width:600px){.mz-home b{display:none}.mz-home{padding:12px}}
+/* Biblioteca Nazionale Centrale di Roma nella colonna sinistra 18/12 */
+.rail .mz-bncr{display:flex;align-items:center;gap:12px;margin:18px 0 8px;padding:12px 14px;border:1px solid rgba(138,58,30,.25);border-left:3px solid var(--mz-door,#8A3A1E);background:rgba(255,255,255,.55);color:var(--ink,#1E1A17);text-decoration:none;line-height:1.25;transition:background .2s}
+.rail .mz-bncr:hover{background:#fff}
+.rail .mz-bncr svg{width:28px;height:28px;flex:none;fill:none;stroke:var(--sec,#8A3A1E);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.rail .mz-bncr span{display:flex;flex-direction:column;flex:1}
+.rail .mz-bncr small{font:600 11px Cabin,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sec,#8A3A1E)}
+.rail .mz-bncr b{font:500 15px "EB Garamond",Georgia,serif}
+.rail .mz-bncr i{font-style:normal;color:var(--sec,#8A3A1E)}
+/* link consigliati nella colonna sinistra 18/12 */
+.rail .mz-cons{margin:14px 0 24px;padding:12px 14px 6px;border-top:2px solid var(--mz-door,#8A3A1E)}
+.rail .mz-cons-k{margin:0 0 10px;font:600 11px Cabin,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sec,#8A3A1E)}
+.rail .mz-cons a{display:block;margin:0 0 11px;text-decoration:none;color:var(--ink,#1E1A17);line-height:1.25}
+.rail .mz-cons b{display:block;font:500 15px "EB Garamond",Georgia,serif}
+.rail .mz-cons small{display:block;font-size:12px;color:rgba(30,26,23,.62)}
+.rail .mz-cons a:hover b{color:var(--sec,#8A3A1E);text-decoration:underline;text-underline-offset:3px}

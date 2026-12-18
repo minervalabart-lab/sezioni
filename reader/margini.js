@@ -46,7 +46,7 @@
       .catch(function () { return null; });
     return IDX;
   }
-  function wrapFirst(body, word, cls) {
+  function wrapFirst(body, word, cls, href) {
     if (!word || word.length < 4) return false;
     var re = new RegExp("(^|[^\\wÀ-ÿ])(" + word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![\\wÀ-ÿ])");
     var w = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, null), n;
@@ -55,7 +55,8 @@
       if (p.closest("a, strong, b, h2, h3, figure, blockquote, .mz-runin, .rd-read, .kick-tools")) continue;
       var m = re.exec(n.data); if (!m) continue;
       var start = m.index + m[1].length, r = n.splitText(start); r.splitText(m[2].length);
-      var el = document.createElement("strong"); el.className = cls; el.textContent = r.data;
+      var el = document.createElement(href ? "a" : "strong"); el.className = cls; el.textContent = r.data;
+      if (href) el.href = href;
       p.replaceChild(el, r); return true;
     }
     return false;
@@ -67,6 +68,17 @@
       var name = (e.firstChild && e.firstChild.nodeType === 3 ? e.firstChild.data : e.textContent).trim();
       if (!wrapFirst(body, name, "mz-key")) { var parts = name.split(/\s+/); wrapFirst(body, parts[parts.length - 1], "mz-key") || wrapFirst(body, parts[0], "mz-key"); }
     });
+    /* 1b. grassetto sui nomi propri più ricorrenti (3-4 per articolo), alla prima menzione */
+    var STOPN = /^(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|This|That|These|Those|There|Their|When|While|Where|Which|What|With|From|After|Before|Between|Under|Over|Into|Like|Read|Even|Only|Both|Each|Such|Then|Thus|Here|Questo|Questa|Quando|Mentre|Dove|Dopo|Prima|Anche|Nella|Nelle|Negli|Della|Delle|Degli|Dalla|Sulla|Come|Ogni|Tutto|Tutti|Secondo|Bibliography|Bibliografia|Sources|Fonti)$/;
+    var freq = {};
+    [].forEach.call(body.querySelectorAll(":scope > p"), function (p) {
+      p.textContent.replace(/(^|[^.!?»]\s)([A-ZÀ-Ý][a-zà-ÿ]{3,}(?:\s(?:[A-ZÀ-Ý][a-zà-ÿ]{2,}|d'[A-Z][a-z]+))?)/g, function (_, pre, w) {
+        if (!STOPN.test(w.split(" ")[0])) freq[w] = (freq[w] || 0) + 1; return _;
+      });
+    });
+    Object.keys(freq).filter(function (w) { return freq[w] >= 2; })
+      .sort(function (a, b) { return freq[b] - freq[a]; }).slice(0, 4)
+      .forEach(function (w) { if (!body.querySelector(".mz-key")) {} wrapFirst(body, w, "mz-key"); });
     /* 2. salto di font: le prime parole dopo ogni sottotitolo in maiuscoletto */
     [].forEach.call(body.querySelectorAll(":scope > h2, :scope > figure.in-testo:not(.mz-moved)"), function (h) {
       var p = h.nextElementSibling; while (p && p.classList.contains("mz-moved")) p = p.nextElementSibling; if (!p || p.tagName !== "P" || p.querySelector(".mz-runin")) return;
@@ -138,6 +150,38 @@
         l.querySelector("span").textContent = ttl; box.appendChild(l);
       });
       if (pick.length) aside.appendChild(box);
+      /* 7. link nel testo verso gli altri articoli della sezione, quando il testo nomina il loro soggetto */
+      var GEN = /^(One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Hundred|Thousand|First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Last|Greek|Greeks|Roman|Romans|Latin|Italian|Italy|Etruscan|Etruscans|Ancient|Classical|Modern|Middle|Great|Empire|Church|Museum|Century|Republic|Kingdom|North|South|East|West|Europe|European|World|Life|Death|Gods|Myth|Myths|Story|Stories|Women|Image|Images|Light|Night|Golden|Venus|Year|Years|Primo|Secondo|Terzo|Quarto|Greco|Greci|Romano|Romani|Latino|Italiano|Italia|Etrusco|Etruschi|Antico|Antica|Moderno|Grande|Impero|Chiesa|Museo|Secolo|Repubblica|Regno|Europa|Mondo|Vita|Morte|Storia|Storie|Donne|The|And|Civic|Foundation|Cycle|World|Fire|Techne|Mask|Oracles|Introduction|Brief|Debate|Critical|History|Storia|Breve|Dibattito|Bibliografia|Bibliography|From|Between|Della|Delle|Nella|Città|City|Society|Società)$/;
+      var linked = 0;
+      all.filter(function (x) { return x.section === cur.section && x.id !== cur.id; }).forEach(function (x) {
+        if (linked >= 6) return;
+        var ttl = it ? (x.title_it || x.title) : x.title;
+        var keys = (ttl.replace(/^\d+\.\s*/, "").match(/[A-ZÀ-Ý][a-zà-ÿ']{4,}/g) || []).filter(function (w) { return !GEN.test(w); });
+        for (var q = 0; q < keys.length; q++) {
+          if (wrapFirst(body, keys[q], "mz-link", "#/" + m[1] + "/" + x.id)) { linked++; break; }
+        }
+      });
+      /* 8. link verso articoli di altre sezioni (nomi propri lunghi, al massimo 4) */
+      var curSec = cur.section || m[1];
+      fetch("../sezioni_articoli.json").then(function (r) { return r.json(); }).then(function (G) {
+        var ext = 0;
+        (G.sections || []).forEach(function (S) {
+          if (S.id === curSec || S.id === "news" || S.id === "gallery" || !S.page) return;
+          (S.articles || []).forEach(function (x) {
+            if (ext >= 4 || linked >= 8) return;
+            var ttl = it ? (x.title_it || x.title) : x.title;
+            var keys = (String(ttl).replace(/^\d+\.\s*/, "").match(/[A-ZÀ-Ý][a-zà-ÿ']{5,}/g) || []).filter(function (w) { return !GEN.test(w); });
+            for (var q = 0; q < keys.length; q++) {
+              if (wrapFirst(body, keys[q], "mz-link mz-ext", S.page + "#/" + S.id + "/" + x.id)) {
+                var el = body.querySelector('a.mz-ext[href="' + S.page + "#/" + S.id + "/" + x.id + '"]');
+                if (el) el.title = (it ? (S.title_it || S.title) : S.title) + " · " + ttl;
+                ext++; linked++; break;
+              }
+            }
+          });
+        });
+        soon();
+      }).catch(function () {});
       /* 6. in fondo all'articolo: «Da vedere dopo» con le miniature del capitolo e della sezione */
       if (!body.querySelector(".mz-after")) {
         var used = {}; used[cur.id] = 1;
@@ -248,6 +292,18 @@
     var fit = place(36) || place(22) || place(12);
     while (!fit && drop.length) { drop.shift().style.display = "none"; fit = place(22) || place(12); }
     aside.style.height = H + "px";
+    body.dataset.mzH = Math.round(H);
+    /* se il testo cambia altezza (immagini che arrivano dopo, font), ricalcola */
+    if (window.ResizeObserver && !body._mzRO) {
+      body._mzRO = new ResizeObserver(function () {
+        var k = [].slice.call(body.children).filter(function (e) { return e.offsetHeight > 0 && !e.classList.contains("mz-moved"); });
+        if (!k.length) return;
+        var h = Math.round(k[k.length - 1].getBoundingClientRect().bottom - body.getBoundingClientRect().top);
+        if (Math.abs(h - (+body.dataset.mzH || 0)) > 4) soon();
+      });
+      [].forEach.call(body.children, function (e) { body._mzRO.observe(e); });
+      body._mzRO.observe(body);
+    }
   }
 
 
@@ -261,6 +317,9 @@
     var gate = a.closest(".mla-mn-gate"), st = gate ? gate.getAttribute("style") || "" : "";
     var c = (st.match(/--c:\s*([^;]+)/) || [])[1] || "#8A3A1E", o = (st.match(/--o:\s*([^;]+)/) || [])[1];
     var ink = o && o !== "transparent" ? o : c;
+    /* colore della porta disponibile a tutta la pagina (etichette sulle foto, ecc.) */
+    document.documentElement.style.setProperty("--mz-door", c);
+    document.documentElement.style.setProperty("--mz-door-ink", /F2C200/i.test(c) ? "#1E1A17" : "#fff");
     var nm = a.querySelector("[data-mla-en]"), name = nm ? nm.getAttribute("data-mla-" + (IT() ? "it" : "en")) : a.textContent.trim();
     if (lab.dataset.done === name) return;
     lab.dataset.done = name; lab.dataset.sec = name;
@@ -281,6 +340,88 @@
   new MutationObserver(function () { var l = document.getElementById("showcaseLabel"); if (l && !l.querySelector(".mz-dot")) l.dataset.done = ""; sectionLabel(); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"], childList: true, subtree: true, characterData: false });
   addEventListener("DOMContentLoaded", sectionLabel); sectionLabel();
+
+  /* collegamento alla Biblioteca Nazionale Centrale di Roma, in fondo alla colonna sinistra (risorsa esterna, nessuna affiliazione) */
+  function bncr() {
+    var rail = document.querySelector(".rail"); if (!rail) return;
+    var it = IT(), a = rail.querySelector(".mz-bncr");
+    if (!a) {
+      a = document.createElement("a"); a.className = "mz-bncr"; a.href = "https://bncr.cultura.gov.it/";
+      a.target = "_blank"; a.rel = "noopener";
+      a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9 12 4l9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg><span><small></small><b>Biblioteca Nazionale Centrale di Roma</b></span><i aria-hidden="true">↗</i>';
+      var tree = rail.querySelector(".tree, nav, .archive-tree");
+      rail.appendChild(a);
+    }
+    a.querySelector("small").textContent = it ? "Per approfondire" : "Further research";
+    a.title = it ? "Apre il sito della Biblioteca Nazionale Centrale di Roma" : "Opens the website of the National Central Library of Rome";
+  }
+  /* link consigliati: siti di musei, archivi e biblioteche digitali attinenti alla sezione (solo collegamenti esterni) */
+  var L = {
+    ans: ["https://numismatics.org/", "American Numismatic Society", "Collezioni e banche dati di monete", "Coin collections and databases"],
+    bm: ["https://www.britishmuseum.org/collection", "British Museum", "La collezione online", "The online collection"],
+    chre: ["https://chre.ashmus.ox.ac.uk/", "Coin Hoards of the Roman Empire", "Banca dati dei ripostigli, Oxford", "Hoard database, Oxford"],
+    met: ["https://www.metmuseum.org/art/collection", "The Met", "La collezione online", "The online collection"],
+    theoi: ["https://www.theoi.com/", "Theoi Project", "Fonti e immagini del mito greco", "Sources and images of Greek myth"],
+    perseus: ["https://www.perseus.tufts.edu/hopper/", "Perseus Digital Library", "Testi classici greci e latini", "Greek and Latin classical texts"],
+    vat: ["https://www.museivaticani.va/", "Musei Vaticani", "Il sito ufficiale", "Official website"],
+    uffizi: ["https://www.uffizi.it/", "Gallerie degli Uffizi", "Il sito ufficiale", "Official website"],
+    rmos: ["https://www.ravennamosaici.it/", "Ravenna Mosaici", "I monumenti paleocristiani", "The Early Christian monuments"],
+    unesco: ["https://whc.unesco.org/en/list/788/", "UNESCO", "I monumenti paleocristiani di Ravenna", "Early Christian Monuments of Ravenna"],
+    classis: ["https://www.classisravenna.it/", "Classis Ravenna", "Museo della città e del territorio", "Museum of the city and territory"],
+    treccani: ["https://www.treccani.it/", "Treccani", "Enciclopedia e dizionari", "Encyclopaedia and dictionaries"],
+    europeana: ["https://www.europeana.eu/", "Europeana", "Il patrimonio culturale europeo in rete", "Europe's cultural heritage online"],
+    icult: ["https://www.internetculturale.it/", "Internet Culturale", "Le biblioteche italiane digitalizzate", "Italy's digitised libraries"]
+  };
+  var BY = {
+    numismatics: ["ans", "bm", "chre", "met"], mythology: ["theoi", "perseus", "vat", "uffizi"],
+    ravenna: ["rmos", "unesco", "classis", "europeana"], history: ["treccani", "europeana", "icult"], viewer: ["treccani", "europeana", "icult"],
+    art: ["uffizi", "met", "vat", "europeana"], archaeology: ["bm", "met", "europeana", "perseus"], architecture: ["europeana", "unesco", "treccani"],
+    poetry: ["icult", "perseus", "treccani"], literature: ["icult", "perseus", "treccani"], books: ["icult", "europeana", "treccani"],
+    philosophy: ["perseus", "treccani", "icult"], gonzaga: ["treccani", "europeana", "icult"]
+  };
+  function consigli() {
+    var rail = document.querySelector(".rail"); if (!rail) return;
+    var sec = (location.pathname.match(/\/([^/]+)\/(?:index\.html)?$/) || [])[1] || "";
+    var keys = BY[sec] || ["europeana", "icult", "treccani"], it = IT();
+    var box = rail.querySelector(".mz-cons");
+    if (!box) { box = document.createElement("nav"); box.className = "mz-cons"; rail.appendChild(box); }
+    box.innerHTML = '<p class="mz-cons-k"></p>';
+    box.querySelector(".mz-cons-k").textContent = it ? "Link consigliati" : "Recommended links";
+    keys.forEach(function (k) {
+      var d = L[k]; if (!d) return;
+      var a = document.createElement("a"); a.href = d[0]; a.target = "_blank"; a.rel = "noopener";
+      a.innerHTML = "<b></b><small></small>"; a.querySelector("b").textContent = d[1] + " ↗"; a.querySelector("small").textContent = it ? d[2] : d[3];
+      box.appendChild(a);
+    });
+  }
+  new MutationObserver(function () { consigli(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  addEventListener("DOMContentLoaded", consigli); setTimeout(consigli, 900);
+
+  new MutationObserver(function () { bncr(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  addEventListener("DOMContentLoaded", bncr); setTimeout(bncr, 800);
+
+  /* freccia «torna alla sezione» in fondo agli articoli lunghi */
+  var homeBtn = null;
+  function homeArrow() {
+    var inArt = !!document.querySelector("#viewMain .article-wrap .art-body");
+    var long = document.documentElement.scrollHeight > window.innerHeight * 2.2;
+    if (!homeBtn) {
+      homeBtn = document.createElement("button"); homeBtn.type = "button"; homeBtn.className = "mz-home";
+      homeBtn.addEventListener("click", function () {
+        var b = document.getElementById("btnBackIdx");
+        if (b) b.click(); else location.hash = "";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      document.body.appendChild(homeBtn);
+    }
+    var lab = document.querySelector("#showcaseLabel .mz-cur"), name = lab ? lab.textContent : "";
+    homeBtn.innerHTML = '<span aria-hidden="true">↑</span><b></b>';
+    homeBtn.querySelector("b").textContent = name || (IT() ? "Indice" : "Index");
+    homeBtn.setAttribute("aria-label", (IT() ? "Torna all'indice della sezione " : "Back to the section index ") + name);
+    homeBtn.classList.toggle("on", inArt && long && window.scrollY > window.innerHeight * 1.2);
+  }
+  addEventListener("scroll", function () { if (homeBtn) homeBtn.classList.toggle("on", !!document.querySelector("#viewMain .article-wrap .art-body") && document.documentElement.scrollHeight > window.innerHeight * 2.2 && window.scrollY > window.innerHeight * 1.2); else homeArrow(); }, { passive: true });
+  addEventListener("hashchange", function () { setTimeout(homeArrow, 400); });
 
   var t = null;
   function soon() { clearTimeout(t); t = setTimeout(layout, 120); }
